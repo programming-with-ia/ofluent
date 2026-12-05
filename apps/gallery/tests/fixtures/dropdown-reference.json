@@ -1,0 +1,89 @@
+{
+  "description": "Measured from the original DropdownMenuContent implementation, compiled/rendered in isolation with its locked dependency versions. Translation combines CSS translate and transform. Samples stop before animation-end, when Radix unmounts the closing popup.",
+  "sources": ["dropdown-menu.tsx", "popover.tsx"],
+  "versions": {
+    "react": "19.1.0",
+    "radixDropdownMenu": "2.1.13",
+    "tailwindcss": "4.1.4",
+    "twAnimateCss": "1.2.9"
+  },
+  "progress": [0, 0.25, 0.5, 0.75, 0.9],
+  "enter": {
+    "duration": 150,
+    "easing": "ease",
+    "originRatio": [0.5, 0.5],
+    "frames": [
+      {
+        "opacity": 0,
+        "scale": 0.95,
+        "x": 0,
+        "y": -4
+      },
+      {
+        "opacity": 0.408511,
+        "scale": 0.970426,
+        "x": 0,
+        "y": -0.7319199999999997
+      },
+      {
+        "opacity": 0.802403,
+        "scale": 0.99012,
+        "x": 0,
+        "y": 2.4192299999999998
+      },
+      {
+        "opacity": 0.960459,
+        "scale": 0.998023,
+        "x": 0,
+        "y": 3.683672
+      },
+      {
+        "opacity": 0.994316,
+        "scale": 0.999716,
+        "x": 0,
+        "y": 3.9545318
+      }
+    ]
+  },
+  "exit": {
+    "duration": 150,
+    "easing": "ease",
+    "originRatio": [0.5, 0.5],
+    "frames": [
+      {
+        "opacity": 1,
+        "scale": 1,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "opacity": 0.591489,
+        "scale": 0.979574,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "opacity": 0.197597,
+        "scale": 0.95988,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "opacity": 0.039541,
+        "scale": 0.951977,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "opacity": 0.00568352,
+        "scale": 0.950284,
+        "x": 0,
+        "y": 4
+      }
+    ]
+  },
+  "sourceSha256": {
+    "dropdown-menu.tsx": "f6bca2c0f1e2748a58387f7de6f484fdebfff28d8dd87e792c8ed0456b715ac0",
+    "popover.tsx": "9d1f7fccf13f1d6866f91d5276b4a1be0a1ad25c5efb759a522804e37fddd960"
+  }
+}

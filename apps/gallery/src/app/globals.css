@@ -1,0 +1,86 @@
+@import "@ofluent/ui/styles.css";
+
+@source "../";
+
+.gallery-home-hero::before {
+  content: "";
+  inset: -38px -38px -20px;
+  background: url("/GalleryHeaderImage.png") center / cover;
+  mask-image: linear-gradient(to bottom, black 50%, transparent 80%);
+  @apply absolute -z-1;
+}
+.dark .gallery-home-hero::before {
+  background-color: #020b20;
+}
+
+.demo-preview:has(.reference-preview-main),
+.demo-preview:has(> .fluent-button),
+.demo-preview:has(> .line-edit),
+.demo-preview:has(> .reference-list),
+.reference-example[data-reference="true"] .demo-preview {
+  @apply min-h-0;
+}
+
+.gallery-view {
+  @apply p-[38px] max-lg:p-7 max-md:px-5 max-md:py-6;
+}
+
+.nav-link.ofluent-indicator[aria-current="page"]:active::before {
+  transform: scaleY(0.75);
+}
+
+.gallery-view {
+  animation: reference-page-enter 200ms ease-out;
+}
+@keyframes reference-page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.nav-link[data-child-selected="true"]:not([data-panel-open])::before {
+  content: "";
+  @apply bg-primary w-1 h-1/2 left-0 top-1/4 absolute rounded-full;
+}
+
+.gallery-view.pt-0 {
+  @apply px-[34px] pt-0 pb-[34px];
+}
+
+.gallery-guide > .gallery-guide-section {
+  @apply mt-6;
+}
+
+.gallery-guide-section + .gallery-guide-section {
+  @apply mt-8;
+}
+
+.gallery-guide a {
+  @apply rounded-sm text-primary hover:underline focus-visible:outline-2 focus-visible:outline-ring focus-visible:outline-offset-2;
+}
+
+.gallery-guide :not(pre) > code {
+  @apply rounded-sm bg-foreground/5 px-1 py-0.5 font-mono text-[0.9em];
+}
+
+.nav-link[data-nested="true"] {
+  --ind-offset: 32px;
+}
+
+.reference-code {
+  @apply min-w-0 overflow-x-auto px-4 py-0 bg-transparent outline-none font-mono text-sm/5;
+}
+.reference-code [data-line] {
+  @apply inline-block w-full min-h-1 py-0.5;
+}
+.reference-code span {
+  color: var(--shiki-light);
+}
+.dark .reference-code span {
+  color: var(--shiki-dark);
+}

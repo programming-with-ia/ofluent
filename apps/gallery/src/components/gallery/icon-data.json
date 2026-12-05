@@ -1,0 +1,9012 @@
+[
+  {
+    "name": "GlobalNavButton",
+    "code": "E700",
+    "tags": ["menu", "hamburger", "line", "three", "symbol-icon"]
+  },
+  {
+    "name": "Wifi",
+    "code": "E701",
+    "tags": [
+      "wireless fidelity",
+      "connect",
+      "internet",
+      "web",
+      "connection",
+      "network",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "Bluetooth",
+    "code": "E702",
+    "tags": ["device", "connection"]
+  },
+  {
+    "name": "Connect",
+    "code": "E703",
+    "tags": ["device", "connection"]
+  },
+  {
+    "name": "InternetSharing",
+    "code": "E704",
+    "tags": ["network", "wifi", "connection", "signal", "wlan", "lan"]
+  },
+  {
+    "name": "VPN",
+    "code": "E705",
+    "tags": ["shield", "privacy", "security", "lock", "protection", "secure"]
+  },
+  {
+    "name": "Brightness",
+    "code": "E706",
+    "tags": ["sun", "light", "dark"]
+  },
+  {
+    "name": "MapPin",
+    "code": "E707",
+    "tags": [
+      "location",
+      "marker",
+      "destination",
+      "place",
+      "position",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "QuietHours",
+    "code": "E708",
+    "tags": ["night", "moon"]
+  },
+  {
+    "name": "Airplane",
+    "code": "E709",
+    "tags": ["flight", "vehicle", "travel"]
+  },
+  {
+    "name": "Tablet",
+    "code": "E70A",
+    "tags": [
+      "device",
+      "screen",
+      "physical",
+      "watch",
+      "view",
+      "video",
+      "computer",
+      "pc"
+    ]
+  },
+  {
+    "name": "QuickNote",
+    "code": "E70B",
+    "tags": ["note", "sticky note", "sketch", "reminder"]
+  },
+  {
+    "name": "RememberedDevice",
+    "code": "E70C",
+    "tags": ["device", "memory", "trusted", "saved", "access"]
+  },
+  {
+    "name": "ChevronDown",
+    "code": "E70D",
+    "tags": ["arrow", "dropdown", "direction", "expand", "contract"]
+  },
+  {
+    "name": "ChevronUp",
+    "code": "E70E",
+    "tags": ["arrow", "dropdown", "direction", "expand", "contract", "dropup"]
+  },
+  {
+    "name": "Edit",
+    "code": "E70F",
+    "tags": ["pencil", "update", "create", "draw", "symbol-icon"]
+  },
+  {
+    "name": "Add",
+    "code": "E710",
+    "tags": ["+", "plus", "addition", "new", "symbol-icon"]
+  },
+  {
+    "name": "Cancel",
+    "code": "E711",
+    "tags": ["x", "close", "stop", "exit", "abort", "reject", "symbol-icon"]
+  },
+  {
+    "name": "More",
+    "code": "E712",
+    "tags": [
+      "...",
+      "dots",
+      "overflow",
+      "menu",
+      "navigation",
+      "symbol-icon",
+      "options"
+    ]
+  },
+  {
+    "name": "Settings",
+    "code": "E713",
+    "tags": ["gear", "options", "cog", "symbol-icon", "configuration"]
+  },
+  {
+    "name": "Video",
+    "code": "E714",
+    "tags": [
+      "film",
+      "clip",
+      "media",
+      "content",
+      "camera",
+      "recording",
+      "capture",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Mail",
+    "code": "E715",
+    "tags": [
+      "envelope",
+      "email",
+      "delivery",
+      "message",
+      "letter",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "People",
+    "code": "E716",
+    "tags": [
+      "person",
+      "user",
+      "group",
+      "team",
+      "organization",
+      "contact",
+      "guest",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Phone",
+    "code": "E717",
+    "tags": [
+      "device",
+      "mobile",
+      "small screen",
+      "cellular telephone",
+      "apple",
+      "android",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Pin",
+    "code": "E718",
+    "tags": ["save", "share", "post", "favorite", "favourite", "symbol-icon"]
+  },
+  {
+    "name": "Shop",
+    "code": "E719",
+    "tags": [
+      "collection",
+      "purchase",
+      "retail",
+      "cart",
+      "online",
+      "currency",
+      "product",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Stop",
+    "code": "E71A",
+    "tags": [
+      "control",
+      "playback",
+      "start",
+      "begin",
+      "symbol-icon",
+      "media",
+      "video",
+      "audio"
+    ]
+  },
+  {
+    "name": "Link",
+    "code": "E71B",
+    "tags": ["link", "share", "web", "internet", "symbol-icon"]
+  },
+  {
+    "name": "Filter",
+    "code": "E71C",
+    "tags": ["dropdown", "sort", "line", "symbol-icon"]
+  },
+  {
+    "name": "AllApps",
+    "code": "E71D",
+    "tags": ["plugin", "square", "stack", "symbol-icon"]
+  },
+  {
+    "name": "Zoom",
+    "code": "E71E",
+    "tags": ["zoom in", "zoom out", "magnifying glass", "search", "symbol-icon"]
+  },
+  {
+    "name": "ZoomOut",
+    "code": "E71F",
+    "tags": ["zoom in", "zoom out", "magnifying glass", "search", "symbol-icon"]
+  },
+  {
+    "name": "Microphone",
+    "code": "E720",
+    "tags": ["audio", "voice", "record", "sound", "speech", "symbol-icon"]
+  },
+  {
+    "name": "Search",
+    "code": "E721",
+    "tags": ["magnifying glass", "zoom", "inspect", "review", "symbol-icon"]
+  },
+  {
+    "name": "Camera",
+    "code": "E722",
+    "tags": ["image", "photography", "picture", "symbol-icon"]
+  },
+  {
+    "name": "Attach",
+    "code": "E723",
+    "tags": ["image", "photography", "picture", "symbol-icon"]
+  },
+  {
+    "name": "Send",
+    "code": "E724",
+    "tags": ["paper plane", "mail", "message", "email", "symbol-icon"]
+  },
+  {
+    "name": "SendFill",
+    "code": "E725",
+    "tags": ["paper plane", "mail", "message", "email"]
+  },
+  {
+    "name": "WalkSolid",
+    "code": "E726",
+    "tags": [
+      "person",
+      "user",
+      "movement",
+      "step",
+      "pedestrian",
+      "journey",
+      "foot",
+      "way"
+    ]
+  },
+  {
+    "name": "InPrivate",
+    "code": "E727",
+    "tags": ["private", "mode", "browser", "person"]
+  },
+  {
+    "name": "FavoriteList",
+    "code": "E728",
+    "tags": ["star", "like", "favourite"]
+  },
+  {
+    "name": "PageSolid",
+    "code": "E729",
+    "tags": ["document", "file", "sheet", "paper", "text", "symbol-icon"]
+  },
+  {
+    "name": "Forward",
+    "code": "E72A",
+    "tags": ["arrow", "next", "send", "right", "proceed", "symbol-icon"]
+  },
+  {
+    "name": "Back",
+    "code": "E72B",
+    "tags": ["arrow", "previous", "return", "left", "rewind", "symbol-icon"]
+  },
+  {
+    "name": "Refresh",
+    "code": "E72C",
+    "tags": ["reload", "update", "restart", "circle", "sync", "symbol-icon"]
+  },
+  {
+    "name": "Share",
+    "code": "E72D",
+    "tags": ["arrow", "square", "forward", "right", "send", "symbol-icon"]
+  },
+  {
+    "name": "Lock",
+    "code": "E72E",
+    "tags": [
+      "private",
+      "security",
+      "access",
+      "protected",
+      "safety",
+      "permission",
+      "protection",
+      "secure"
+    ]
+  },
+  {
+    "name": "ReportHacked",
+    "code": "E730",
+    "tags": [
+      "!",
+      "security",
+      "alert",
+      "breach",
+      "shield",
+      "warning",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "EMI",
+    "code": "E731",
+    "tags": [
+      "company",
+      "building",
+      "office",
+      "enterprise",
+      "corporate",
+      "business"
+    ]
+  },
+  {
+    "name": "Blocked",
+    "code": "E733",
+    "tags": ["blocked", "cancel", "stop"]
+  },
+  {
+    "name": "FavoriteStar",
+    "code": "E734",
+    "tags": [
+      "star",
+      "favorite",
+      "favourite",
+      "highlight",
+      "bookmark",
+      "like",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "FavoriteStarFill",
+    "code": "E735",
+    "tags": [
+      "star",
+      "favorite",
+      "favourite",
+      "highlight",
+      "bookmark",
+      "like",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "ReadingMode",
+    "code": "E736",
+    "tags": ["read", "list", "content", "collection", "news"]
+  },
+  {
+    "name": "Favicon",
+    "code": "E737",
+    "tags": ["logo", "icon", "brand", "shortcut", "symbol"]
+  },
+  {
+    "name": "Remove",
+    "code": "E738",
+    "tags": ["-", "delete", "symbol-icon"]
+  },
+  {
+    "name": "Checkbox",
+    "code": "E739",
+    "tags": ["selection", "check", "checkmark"]
+  },
+  {
+    "name": "CheckboxComposite",
+    "code": "E73A",
+    "tags": ["selection", "check", "checkmark"]
+  },
+  {
+    "name": "CheckboxFill",
+    "code": "E73B",
+    "tags": ["selection", "check", "checkmark"]
+  },
+  {
+    "name": "CheckboxIndeterminate",
+    "code": "E73C",
+    "tags": ["selection", "check", "checkmark"]
+  },
+  {
+    "name": "CheckboxCompositeReversed",
+    "code": "E73D",
+    "tags": ["selection", "check", "checkmark"]
+  },
+  {
+    "name": "CheckMark",
+    "code": "E73E",
+    "tags": ["approval", "selected"]
+  },
+  {
+    "name": "BackToWindow",
+    "code": "E73F",
+    "tags": ["arrow", "restore", "window", "return", "symbol-icon"]
+  },
+  {
+    "name": "FullScreen",
+    "code": "E740",
+    "tags": [
+      "arrow",
+      "expand",
+      "maximize",
+      "view",
+      "screen",
+      "zoom",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "ResizeTouchLarger",
+    "code": "E741",
+    "tags": ["arrow", "expand", "grow", "touch", "increase", "size"]
+  },
+  {
+    "name": "ResizeTouchSmaller",
+    "code": "E742",
+    "tags": ["arrow", "shrink", "reduce", "decrease", "minimize", "touch"]
+  },
+  {
+    "name": "ResizeMouseSmall",
+    "code": "E743",
+    "tags": ["drag", "resize", "adjust", "pointer", "handle"]
+  },
+  {
+    "name": "ResizeMouseMedium",
+    "code": "E744",
+    "tags": ["drag", "resize", "adjust", "pointer", "handle"]
+  },
+  {
+    "name": "ResizeMouseWide",
+    "code": "E745",
+    "tags": ["drag", "resize", "adjust", "pointer", "handle"]
+  },
+  {
+    "name": "ResizeMouseTall",
+    "code": "E746",
+    "tags": ["drag", "resize", "adjust", "pointer", "handle"]
+  },
+  {
+    "name": "ResizeMouseLarge",
+    "code": "E747",
+    "tags": ["drag", "resize", "adjust", "pointer", "handle"]
+  },
+  {
+    "name": "SwitchUser",
+    "code": "E748",
+    "tags": ["person", "user", "switch", "profile", "account", "login"]
+  },
+  {
+    "name": "Print",
+    "code": "E749",
+    "tags": ["printer", "paper", "copy", "fax", "office", "ink", "symbol-icon"]
+  },
+  {
+    "name": "Up",
+    "code": "E74A",
+    "tags": ["arrow", "increase", "rise", "symbol-icon"]
+  },
+  {
+    "name": "Down",
+    "code": "E74B",
+    "tags": ["arrow", "decrease", "drop"]
+  },
+  {
+    "name": "OEM",
+    "code": "E74C",
+    "tags": ["brand", "manufacturer", "original"]
+  },
+  {
+    "name": "Delete",
+    "code": "E74D",
+    "tags": ["bin", "trash", "can", "remove", "edit", "byee", "symbol-icon"]
+  },
+  {
+    "name": "Save",
+    "code": "E74E",
+    "tags": ["floppy", "disk", "device", "old", "symbol-icon"]
+  },
+  {
+    "name": "Mute",
+    "code": "E74F",
+    "tags": ["sound", "silence", "volume", "symbol-icon"]
+  },
+  {
+    "name": "BackSpaceQWERTY",
+    "code": "E750",
+    "tags": ["delete", "backward", "remove", "keyboard"]
+  },
+  {
+    "name": "ReturnKey",
+    "code": "E751",
+    "tags": ["arrow", "enter", "submit", "keyboard"]
+  },
+  {
+    "name": "UpArrowShiftKey",
+    "code": "E752",
+    "tags": ["keyboard"]
+  },
+  {
+    "name": "Cloud",
+    "code": "E753",
+    "tags": ["storage", "upload", "download", "save", "sync", "remote"]
+  },
+  {
+    "name": "Flashlight",
+    "code": "E754",
+    "tags": ["torch", "lamp"]
+  },
+  {
+    "name": "RotationLock",
+    "code": "E755",
+    "tags": [
+      "arrow",
+      "security",
+      "access",
+      "protected",
+      "safety",
+      "permission",
+      "access",
+      "protection"
+    ]
+  },
+  {
+    "name": "CommandPrompt",
+    "code": "E756",
+    "tags": ["terminal", "console", "cmd"]
+  },
+  {
+    "name": "SIPMove",
+    "code": "E759",
+    "tags": ["sip", "move"]
+  },
+  {
+    "name": "SIPUndock",
+    "code": "E75A",
+    "tags": ["sip", "undock", "redock"]
+  },
+  {
+    "name": "SIPRedock",
+    "code": "E75B",
+    "tags": ["sip", "redock", "taskbar", "dock"]
+  },
+  {
+    "name": "EraseTool",
+    "code": "E75C",
+    "tags": ["undo", "remove", "delete", "eraser", "rubber"]
+  },
+  {
+    "name": "UnderscoreSpace",
+    "code": "E75D",
+    "tags": ["separation"]
+  },
+  {
+    "name": "GripperTool",
+    "code": "E75E",
+    "tags": ["drag", "handle"]
+  },
+  {
+    "name": "Dialpad",
+    "code": "E75F",
+    "tags": ["dots", "phone", "call", "number"]
+  },
+  {
+    "name": "PageLeft",
+    "code": "E760",
+    "tags": ["arrow", "previous", "back"]
+  },
+  {
+    "name": "PageRight",
+    "code": "E761",
+    "tags": ["arrow", "next", "forward"]
+  },
+  {
+    "name": "MultiSelect",
+    "code": "E762",
+    "tags": ["checkmark", "task", "list", "type"]
+  },
+  {
+    "name": "KeyboardLeftHanded",
+    "code": "E763",
+    "tags": ["keyboard", "type", "key", "device"]
+  },
+  {
+    "name": "KeyboardRightHanded",
+    "code": "E764",
+    "tags": ["keyboard", "type", "key", "device"]
+  },
+  {
+    "name": "KeyboardClassic",
+    "code": "E765",
+    "tags": ["keyboard", "type", "key", "device", "digital", "symbol-icon"]
+  },
+  {
+    "name": "KeyboardSplit",
+    "code": "E766",
+    "tags": ["keyboard", "type", "key", "device"]
+  },
+  {
+    "name": "Volume",
+    "code": "E767",
+    "tags": ["sound", "audio", "level", "speaker", "symbol-icon"]
+  },
+  {
+    "name": "Play",
+    "code": "E768",
+    "tags": [
+      "control",
+      "playback",
+      "start",
+      "begin",
+      "symbol-icon",
+      "media",
+      "video",
+      "audio"
+    ]
+  },
+  {
+    "name": "Pause",
+    "code": "E769",
+    "tags": [
+      "control",
+      "playback",
+      "freeze",
+      "symbol-icon",
+      "media",
+      "video",
+      "audio"
+    ]
+  },
+  {
+    "name": "ChevronLeft",
+    "code": "E76B",
+    "tags": ["arrow", "dropdown", "direction", "expand", "contract"]
+  },
+  {
+    "name": "ChevronRight",
+    "code": "E76C",
+    "tags": ["arrow", "dropdown", "direction", "expand", "contract"]
+  },
+  {
+    "name": "InkingTool",
+    "code": "E76D",
+    "tags": ["pen", "edit", "create", "draw"]
+  },
+  {
+    "name": "Emoji2",
+    "code": "E76E",
+    "tags": ["face", "smiley", "emote", "feeling", "symbol-icon"]
+  },
+  {
+    "name": "GripperBarHorizontal",
+    "code": "E76F",
+    "tags": ["drag", "handle"]
+  },
+  {
+    "name": "System",
+    "code": "E770",
+    "tags": ["rectangle", "shape"]
+  },
+  {
+    "name": "Personalize",
+    "code": "E771",
+    "tags": ["brush", "customize", "color", "colour"]
+  },
+  {
+    "name": "Devices",
+    "code": "E772",
+    "tags": ["hardware", "connections", "peripherals", "electronics", "gadgets"]
+  },
+  {
+    "name": "SearchAndApps",
+    "code": "E773",
+    "tags": ["magnifying glass", "zoom", "inspect", "review"]
+  },
+  {
+    "name": "Globe",
+    "code": "E774",
+    "tags": ["web", "world", "earth", "global", "symbol-icon"]
+  },
+  {
+    "name": "TimeLanguage",
+    "code": "E775",
+    "tags": ["clock", "region"]
+  },
+  {
+    "name": "EaseOfAccess",
+    "code": "E776",
+    "tags": ["person", "inclusive"]
+  },
+  {
+    "name": "UpdateRestore",
+    "code": "E777",
+    "tags": ["arrow", "refresh", "recover", "repair"]
+  },
+  {
+    "name": "HangUp",
+    "code": "E778",
+    "tags": ["phone", "symbol-icon"]
+  },
+  {
+    "name": "ContactInfo",
+    "code": "E779",
+    "tags": ["person", "user", "details", "symbol-icon"]
+  },
+  {
+    "name": "Unpin",
+    "code": "E77A",
+    "tags": [
+      "remove",
+      "delete",
+      "unattach",
+      "clear",
+      "disengage",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Contact",
+    "code": "E77B",
+    "tags": ["person", "user", "symbol-icon"]
+  },
+  {
+    "name": "Memo",
+    "code": "E77C",
+    "tags": [
+      "voicemail",
+      "tape",
+      "playback",
+      "audio",
+      "recording",
+      "message",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "IncomingCall",
+    "code": "E77E",
+    "tags": ["phone", "receive"]
+  },
+  {
+    "name": "Paste",
+    "code": "E77F",
+    "tags": ["clipboard", "copy", "memory", "symbol-icon"]
+  },
+  {
+    "name": "PhoneBook",
+    "code": "E780",
+    "tags": ["contacts", "directory", "list", "symbol-icon"]
+  },
+  {
+    "name": "LEDLight",
+    "code": "E781",
+    "tags": ["light", "illuminate"]
+  },
+  {
+    "name": "Error",
+    "code": "E783",
+    "tags": ["!", "exclamation", "alert"]
+  },
+  {
+    "name": "GripperBarVertical",
+    "code": "E784",
+    "tags": ["drag", "handle"]
+  },
+  {
+    "name": "Unlock",
+    "code": "E785",
+    "tags": [
+      "security",
+      "access",
+      "protected",
+      "safety",
+      "permission",
+      "protection",
+      "secure"
+    ]
+  },
+  {
+    "name": "Slideshow",
+    "code": "E786",
+    "tags": [
+      "images",
+      "presentation",
+      "gallery",
+      "photos",
+      "show",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Calendar",
+    "code": "E787",
+    "tags": ["time", "date", "planning", "symbol-icon"]
+  },
+  {
+    "name": "GripperResize",
+    "code": "E788",
+    "tags": ["triangle", "drag", "handle"]
+  },
+  {
+    "name": "Megaphone",
+    "code": "E789",
+    "tags": ["announcement", "shout"]
+  },
+  {
+    "name": "Trim",
+    "code": "E78A",
+    "tags": ["cut", "edit", "shorten", "clip", "crop", "symbol-icon"]
+  },
+  {
+    "name": "NewWindow",
+    "code": "E78B",
+    "tags": ["open", "launch", "symbol-icon"]
+  },
+  {
+    "name": "SaveLocal",
+    "code": "E78C",
+    "tags": ["floppy", "disk", "device", "old", "symbol-icon"]
+  },
+  {
+    "name": "Color",
+    "code": "E790",
+    "tags": ["theme", "palette", "art", "edit", "paint", "colour"]
+  },
+  {
+    "name": "DataSense",
+    "code": "E791",
+    "tags": ["bars"]
+  },
+  {
+    "name": "SaveAs",
+    "code": "E792",
+    "tags": ["floppy", "disk", "device", "old"]
+  },
+  {
+    "name": "Light",
+    "code": "E793",
+    "tags": ["brightness", "sun", "dark", "theme", "toggle"]
+  },
+  {
+    "name": "Effects",
+    "code": "E794",
+    "tags": ["AI", "Filters", "Visuals", "Rendering"]
+  },
+  {
+    "name": "AspectRatio",
+    "code": "E799",
+    "tags": ["aspect", "ratio", "size"]
+  },
+  {
+    "name": "Contrast",
+    "code": "E7A1",
+    "tags": ["contrast", "brightness", "black", "white"]
+  },
+  {
+    "name": "DataSenseBar",
+    "code": "E7A5",
+    "tags": ["bars"]
+  },
+  {
+    "name": "Redo",
+    "code": "E7A6",
+    "tags": ["arrow", "restore", "forward", "symbol-icon"]
+  },
+  {
+    "name": "Undo",
+    "code": "E7A7",
+    "tags": ["arrow", "revert", "back", "cancel", "symbol-icon"]
+  },
+  {
+    "name": "Crop",
+    "code": "E7A8",
+    "tags": ["cut", "symbol-icon"]
+  },
+  {
+    "name": "OpenWith",
+    "code": "E7AC",
+    "tags": [
+      "application",
+      "program",
+      "associate",
+      "file",
+      "choose",
+      "viewer",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Rotate",
+    "code": "E7AD",
+    "tags": [
+      "arrow",
+      "edit",
+      "create",
+      "canvas",
+      "horizontal",
+      "vertical",
+      "flip",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "RedEye",
+    "code": "E7B3",
+    "tags": ["blink", "pupil", "show", "hide", "password"]
+  },
+  {
+    "name": "SetlockScreen",
+    "code": "E7B5",
+    "tags": ["symbol-icon"]
+  },
+  {
+    "name": "MapPin2",
+    "code": "E7B7",
+    "tags": [
+      "location",
+      "marker",
+      "destination",
+      "place",
+      "position",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Package",
+    "code": "E7B8",
+    "tags": ["archive", "bundle", "file", "collection", "install"]
+  },
+  {
+    "name": "Warning",
+    "code": "E7BA",
+    "tags": ["!", "alert", "exclamation", "triangle", "issue"]
+  },
+  {
+    "name": "ReadingList",
+    "code": "E7BC",
+    "tags": ["read", "list", "content", "collection", "news"]
+  },
+  {
+    "name": "Education",
+    "code": "E7BE",
+    "tags": [
+      "learning",
+      "knowledge",
+      "school",
+      "study",
+      "college",
+      "university",
+      "graduation"
+    ]
+  },
+  {
+    "name": "ShoppingCart",
+    "code": "E7BF",
+    "tags": [
+      "collection",
+      "purchase",
+      "retail",
+      "online",
+      "currency",
+      "product"
+    ]
+  },
+  {
+    "name": "Train",
+    "code": "E7C0",
+    "tags": ["rail", "transport", "travel", "track", "station"]
+  },
+  {
+    "name": "Flag",
+    "code": "E7C1",
+    "tags": ["urgent", "important", "look", "symbol-icon"]
+  },
+  {
+    "name": "Move",
+    "code": "E7C2",
+    "tags": ["arrow", "drag", "handle"]
+  },
+  {
+    "name": "Page",
+    "code": "E7C3",
+    "tags": ["document", "file", "sheet", "paper", "text", "symbol-icon"]
+  },
+  {
+    "name": "TaskView",
+    "code": "E7C4",
+    "tags": ["document", "file", "sheet", "paper", "text"]
+  },
+  {
+    "name": "BrowsePhotos",
+    "code": "E7C5",
+    "tags": [
+      "magnifying glass",
+      "zoom",
+      "inspect",
+      "review",
+      "gallery",
+      "images",
+      "pictures",
+      "search",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "HalfStarLeft",
+    "code": "E7C6",
+    "tags": ["rating", "score"]
+  },
+  {
+    "name": "HalfStarRight",
+    "code": "E7C7",
+    "tags": ["rating", "score"]
+  },
+  {
+    "name": "Record",
+    "code": "E7C8",
+    "tags": ["circle", "control", "playback", "wait", "stop", "transcribe"]
+  },
+  {
+    "name": "TouchPointer",
+    "code": "E7C9",
+    "tags": ["arrow", "interact", "click", "hand", "symbol-icon"]
+  },
+  {
+    "name": "LangJPN",
+    "code": "E7DE",
+    "tags": ["language", "kanji", "japan"]
+  },
+  {
+    "name": "Ferry",
+    "code": "E7E3",
+    "tags": ["boat", "ship", "ocean", "travel"]
+  },
+  {
+    "name": "Highlight",
+    "code": "E7E6",
+    "tags": ["marker", "edit", "draw", "focus", "symbol-icon"]
+  },
+  {
+    "name": "ActionCenterNotification",
+    "code": "E7E7",
+    "tags": ["message", "alert", "reminder", "warning", "update"]
+  },
+  {
+    "name": "PowerButton",
+    "code": "E7E8",
+    "tags": ["on", "off"]
+  },
+  {
+    "name": "ResizeTouchNarrower",
+    "code": "E7EA",
+    "tags": ["arrow"]
+  },
+  {
+    "name": "ResizeTouchShorter",
+    "code": "E7EB",
+    "tags": ["arrow"]
+  },
+  {
+    "name": "DrivingMode",
+    "code": "E7EC",
+    "tags": ["car"]
+  },
+  {
+    "name": "RingerSilent",
+    "code": "E7ED",
+    "tags": ["bell", "sound", "mute", "volume"]
+  },
+  {
+    "name": "OtherUser",
+    "code": "E7EE",
+    "tags": ["person", "symbol-icon"]
+  },
+  {
+    "name": "Admin",
+    "code": "E7EF",
+    "tags": ["elevated", "permissions", "control", "rights", "symbol-icon"]
+  },
+  {
+    "name": "CC",
+    "code": "E7F0",
+    "tags": [
+      "subtitles",
+      "text",
+      "caption",
+      "speech",
+      "accessibility",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "SDCard",
+    "code": "E7F1",
+    "tags": ["storage", "memory", "external", "device"]
+  },
+  {
+    "name": "CallForwarding",
+    "code": "E7F2",
+    "tags": ["phone", "handset", "audio"]
+  },
+  {
+    "name": "SettingsDisplaySound",
+    "code": "E7F3",
+    "tags": ["volume", "sound", "audio", "device", "wave", "configuration"]
+  },
+  {
+    "name": "TVMonitor",
+    "code": "E7F4",
+    "tags": ["screen", "display", "television", "view"]
+  },
+  {
+    "name": "Speakers",
+    "code": "E7F5",
+    "tags": ["audio", "sound", "volume"]
+  },
+  {
+    "name": "Headphone",
+    "code": "E7F6",
+    "tags": ["audio", "sound", "volume", "device"]
+  },
+  {
+    "name": "DeviceLaptopPic",
+    "code": "E7F7",
+    "tags": [
+      "projection",
+      "present",
+      "presentation",
+      "view",
+      "slide",
+      "lecture"
+    ]
+  },
+  {
+    "name": "DeviceLaptopNoPic",
+    "code": "E7F8",
+    "tags": [
+      "projection",
+      "present",
+      "presentation",
+      "view",
+      "slide",
+      "lecture"
+    ]
+  },
+  {
+    "name": "DeviceMonitorRightPic",
+    "code": "E7F9",
+    "tags": [
+      "projection",
+      "present",
+      "presentation",
+      "view",
+      "slide",
+      "lecture"
+    ]
+  },
+  {
+    "name": "DeviceMonitorLeftPic",
+    "code": "E7FA",
+    "tags": [
+      "projection",
+      "present",
+      "presentation",
+      "view",
+      "slide",
+      "lecture"
+    ]
+  },
+  {
+    "name": "DeviceMonitorNoPic",
+    "code": "E7FB",
+    "tags": [
+      "projection",
+      "present",
+      "presentation",
+      "view",
+      "slide",
+      "lecture"
+    ]
+  },
+  {
+    "name": "Game",
+    "code": "E7FC",
+    "tags": ["videogame", "controller"]
+  },
+  {
+    "name": "HorizontalTabKey",
+    "code": "E7FD",
+    "tags": ["arrow", "keyboard"]
+  },
+  {
+    "name": "StreetsideSplitMinimize",
+    "code": "E802",
+    "tags": ["view", "map"]
+  },
+  {
+    "name": "StreetsideSplitExpand",
+    "code": "E803",
+    "tags": ["view", "map"]
+  },
+  {
+    "name": "Car",
+    "code": "E804",
+    "tags": ["vehicle", "transportation", "drive", "automobile", "road"]
+  },
+  {
+    "name": "Walk",
+    "code": "E805",
+    "tags": [
+      "person",
+      "user",
+      "movement",
+      "step",
+      "pedestrian",
+      "journey",
+      "foot",
+      "way"
+    ]
+  },
+  {
+    "name": "Bus",
+    "code": "E806",
+    "tags": ["vehicle", "transportation", "public", "travel"]
+  },
+  {
+    "name": "TiltUp",
+    "code": "E809",
+    "tags": ["angle", "rotate", "elevation"]
+  },
+  {
+    "name": "TiltDown",
+    "code": "E80A",
+    "tags": ["angle", "rotate", "elevation"]
+  },
+  {
+    "name": "CallControl",
+    "code": "E80B",
+    "tags": ["phone", "handset", "audio"]
+  },
+  {
+    "name": "RotateMapRight",
+    "code": "E80C",
+    "tags": [
+      "arrow",
+      "edit",
+      "create",
+      "canvas",
+      "horizontal",
+      "vertical",
+      "travel",
+      "navigation",
+      "flip"
+    ]
+  },
+  {
+    "name": "RotateMapLeft",
+    "code": "E80D",
+    "tags": [
+      "arrow",
+      "edit",
+      "create",
+      "canvas",
+      "horizontal",
+      "vertical",
+      "travel",
+      "navigation",
+      "flip"
+    ]
+  },
+  {
+    "name": "Home",
+    "code": "E80F",
+    "tags": ["house", "safety", "location", "space", "wfh", "symbol-icon"]
+  },
+  {
+    "name": "ParkingLocation",
+    "code": "E811",
+    "tags": ["car", "spot", "space"]
+  },
+  {
+    "name": "MapCompassTop",
+    "code": "E812",
+    "tags": ["triangle", "up"]
+  },
+  {
+    "name": "MapCompassBottom",
+    "code": "E813",
+    "tags": ["triangle", "down"]
+  },
+  {
+    "name": "IncidentTriangle",
+    "code": "E814",
+    "tags": ["!", "error", "warning", "alert", "exclamation", "issue"]
+  },
+  {
+    "name": "Touch",
+    "code": "E815",
+    "tags": ["finger", "tap", "gesture", "screen", "touchscreen"]
+  },
+  {
+    "name": "MapDirections",
+    "code": "E816",
+    "tags": ["travel", "navigation"]
+  },
+  {
+    "name": "StartPoint",
+    "code": "E819",
+    "tags": ["map", "travel", "navigation"]
+  },
+  {
+    "name": "StopPoint",
+    "code": "E81A",
+    "tags": ["map", "travel", "navigation"]
+  },
+  {
+    "name": "EndPoint",
+    "code": "E81B",
+    "tags": ["flag", "map", "travel", "navigation"]
+  },
+  {
+    "name": "History",
+    "code": "E81C",
+    "tags": ["clock", "time", "arrow", "back", "undo", "recent", "circle"]
+  },
+  {
+    "name": "Location",
+    "code": "E81D",
+    "tags": ["pin", "marker", "map", "travel"]
+  },
+  {
+    "name": "MapLayers",
+    "code": "E81E",
+    "tags": ["travel", "navigation"]
+  },
+  {
+    "name": "Accident",
+    "code": "E81F",
+    "tags": ["car"]
+  },
+  {
+    "name": "Work",
+    "code": "E821",
+    "tags": ["bag", "handbag", "briefcase", "office"]
+  },
+  {
+    "name": "Construction",
+    "code": "E822",
+    "tags": ["person", "user", "work"]
+  },
+  {
+    "name": "Recent",
+    "code": "E823",
+    "tags": [
+      "clock",
+      "time",
+      "history",
+      "latest",
+      "new",
+      "update",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Bank",
+    "code": "E825",
+    "tags": ["finance", "money", "account", "deposit", "institution"]
+  },
+  {
+    "name": "DownloadMap",
+    "code": "E826",
+    "tags": ["travel", "navigation"]
+  },
+  {
+    "name": "InkingToolFill2",
+    "code": "E829",
+    "tags": ["draw", "paint", "sketch"]
+  },
+  {
+    "name": "HighlightFill2",
+    "code": "E82A",
+    "tags": ["marker", "edit", "draw", "focus"]
+  },
+  {
+    "name": "EraseToolFill",
+    "code": "E82B",
+    "tags": ["undo", "remove", "delete", "eraser", "rubber"]
+  },
+  {
+    "name": "EraseToolFill2",
+    "code": "E82C",
+    "tags": ["undo", "remove", "delete", "eraser", "rubber"]
+  },
+  {
+    "name": "Dictionary",
+    "code": "E82D",
+    "tags": ["book", "reference"]
+  },
+  {
+    "name": "DictionaryAdd",
+    "code": "E82E",
+    "tags": ["+", "plus", "book", "reference"]
+  },
+  {
+    "name": "ToolTip",
+    "code": "E82F",
+    "tags": [
+      "light",
+      "lightbulb",
+      "light",
+      "illuminate",
+      "knowledge",
+      "smart",
+      "idea"
+    ]
+  },
+  {
+    "name": "ChromeBack",
+    "code": "E830",
+    "tags": ["arrow", "back", "navigate", "browser"]
+  },
+  {
+    "name": "SemanticZoom",
+    "code": "E833",
+    "tags": ["zoom", "semantic", "overview", "grid", "group"]
+  },
+  {
+    "name": "ProvisioningPackage",
+    "code": "E835",
+    "tags": ["configuration", "settings", "configuration"]
+  },
+  {
+    "name": "AddRemoteDevice",
+    "code": "E836",
+    "tags": ["connect", "remote", "pair"]
+  },
+  {
+    "name": "FolderOpen",
+    "code": "E838",
+    "tags": ["collection", "directory", "file", "storage"]
+  },
+  {
+    "name": "Ethernet",
+    "code": "E839",
+    "tags": ["cable", "network", "connection", "wired", "internet"]
+  },
+  {
+    "name": "ShareBroadband",
+    "code": "E83A",
+    "tags": ["arrow"]
+  },
+  {
+    "name": "DirectAccess",
+    "code": "E83B",
+    "tags": ["direct", "access", "database"]
+  },
+  {
+    "name": "DialUp",
+    "code": "E83C",
+    "tags": ["phone", "call", "number"]
+  },
+  {
+    "name": "DefenderApp",
+    "code": "E83D",
+    "tags": ["shield", "security", "protection", "safety"]
+  },
+  {
+    "name": "BatteryCharging9",
+    "code": "E83E",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "Battery10",
+    "code": "E83F",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "Pinned",
+    "code": "E840",
+    "tags": ["save", "share", "post", "favorite", "favourite"]
+  },
+  {
+    "name": "PinFill",
+    "code": "E841",
+    "tags": ["save", "share", "post", "favorite", "favourite"]
+  },
+  {
+    "name": "PinnedFill",
+    "code": "E842",
+    "tags": ["save", "share", "post", "favorite", "favourite"]
+  },
+  {
+    "name": "PeriodKey",
+    "code": "E843",
+    "tags": ["dot", "keyboard", "punctuation"]
+  },
+  {
+    "name": "PuncKey",
+    "code": "E844",
+    "tags": ["symbol", "keyboard", "punctuation"]
+  },
+  {
+    "name": "RevToggleKey",
+    "code": "E845",
+    "tags": ["arrow", "reverse", "keyboard"]
+  },
+  {
+    "name": "RightArrowKeyTime1",
+    "code": "E846",
+    "tags": ["navigate", "forward", "progress"]
+  },
+  {
+    "name": "RightArrowKeyTime2",
+    "code": "E847",
+    "tags": ["navigate", "forward", "progress"]
+  },
+  {
+    "name": "LeftQuote",
+    "code": "E848",
+    "tags": ["opening", "text", "symbol", "mark"]
+  },
+  {
+    "name": "RightQuote",
+    "code": "E849",
+    "tags": ["ending", "text", "symbol", "mark"]
+  },
+  {
+    "name": "DownShiftKey",
+    "code": "E84A",
+    "tags": ["abc", "lowercase"]
+  },
+  {
+    "name": "UpShiftKey",
+    "code": "E84B",
+    "tags": ["abc", "uppercase"]
+  },
+  {
+    "name": "PuncKey0",
+    "code": "E84C",
+    "tags": ["symbol", "keyboard", "punctuation"]
+  },
+  {
+    "name": "PuncKeyLeftBottom",
+    "code": "E84D",
+    "tags": ["symbol", "keyboard", "punctuation"]
+  },
+  {
+    "name": "RightArrowKeyTime3",
+    "code": "E84E",
+    "tags": ["navigate", "forward", "progress"]
+  },
+  {
+    "name": "RightArrowKeyTime4",
+    "code": "E84F",
+    "tags": ["navigate", "forward", "progress"]
+  },
+  {
+    "name": "Battery0",
+    "code": "E850",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "Battery1",
+    "code": "E851",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "Battery2",
+    "code": "E852",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "Battery3",
+    "code": "E853",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "Battery4",
+    "code": "E854",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "Battery5",
+    "code": "E855",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "Battery6",
+    "code": "E856",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "Battery7",
+    "code": "E857",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "Battery8",
+    "code": "E858",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "Battery9",
+    "code": "E859",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "BatteryCharging0",
+    "code": "E85A",
+    "tags": ["power"]
+  },
+  {
+    "name": "BatteryCharging1",
+    "code": "E85B",
+    "tags": ["power"]
+  },
+  {
+    "name": "BatteryCharging2",
+    "code": "E85C",
+    "tags": ["power"]
+  },
+  {
+    "name": "BatteryCharging3",
+    "code": "E85D",
+    "tags": ["power"]
+  },
+  {
+    "name": "BatteryCharging4",
+    "code": "E85E",
+    "tags": ["power"]
+  },
+  {
+    "name": "BatteryCharging5",
+    "code": "E85F",
+    "tags": ["power"]
+  },
+  {
+    "name": "BatteryCharging6",
+    "code": "E860",
+    "tags": ["power"]
+  },
+  {
+    "name": "BatteryCharging7",
+    "code": "E861",
+    "tags": ["power"]
+  },
+  {
+    "name": "BatteryCharging8",
+    "code": "E862",
+    "tags": ["power"]
+  },
+  {
+    "name": "BatterySaver0",
+    "code": "E863",
+    "tags": ["charge", "power", "eco friendly"]
+  },
+  {
+    "name": "BatterySaver1",
+    "code": "E864",
+    "tags": ["charge", "power", "eco friendly"]
+  },
+  {
+    "name": "BatterySaver2",
+    "code": "E865",
+    "tags": ["charge", "power", "eco friendly"]
+  },
+  {
+    "name": "BatterySaver3",
+    "code": "E866",
+    "tags": ["charge", "power", "eco friendly"]
+  },
+  {
+    "name": "BatterySaver4",
+    "code": "E867",
+    "tags": ["charge", "power", "eco friendly"]
+  },
+  {
+    "name": "BatterySaver5",
+    "code": "E868",
+    "tags": ["charge", "power", "eco friendly"]
+  },
+  {
+    "name": "BatterySaver6",
+    "code": "E869",
+    "tags": ["charge", "power", "eco friendly"]
+  },
+  {
+    "name": "BatterySaver7",
+    "code": "E86A",
+    "tags": ["charge", "power", "eco friendly"]
+  },
+  {
+    "name": "BatterySaver8",
+    "code": "E86B",
+    "tags": ["charge", "power", "eco friendly"]
+  },
+  {
+    "name": "SignalBars1",
+    "code": "E86C",
+    "tags": ["network", "connection"]
+  },
+  {
+    "name": "SignalBars2",
+    "code": "E86D",
+    "tags": ["network", "connection"]
+  },
+  {
+    "name": "SignalBars3",
+    "code": "E86E",
+    "tags": ["network", "connection"]
+  },
+  {
+    "name": "SignalBars4",
+    "code": "E86F",
+    "tags": ["network", "connection"]
+  },
+  {
+    "name": "SignalBars5",
+    "code": "E870",
+    "tags": ["network", "connection"]
+  },
+  {
+    "name": "SignalNotConnected",
+    "code": "E871",
+    "tags": ["network", "connection"]
+  },
+  {
+    "name": "Wifi1",
+    "code": "E872",
+    "tags": [
+      "wireless fidelity",
+      "connect",
+      "internet",
+      "web",
+      "connection",
+      "network",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "Wifi2",
+    "code": "E873",
+    "tags": [
+      "wireless fidelity",
+      "connect",
+      "internet",
+      "web",
+      "connection",
+      "network",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "Wifi3",
+    "code": "E874",
+    "tags": [
+      "wireless fidelity",
+      "connect",
+      "internet",
+      "web",
+      "connection",
+      "network",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "MobSIMLock",
+    "code": "E875",
+    "tags": ["security", "phone", "restricted"]
+  },
+  {
+    "name": "MobSIMMissing",
+    "code": "E876",
+    "tags": ["error", "phone", "absent"]
+  },
+  {
+    "name": "Vibrate",
+    "code": "E877",
+    "tags": ["phone", "notification", "alert", "silent", "alert"]
+  },
+  {
+    "name": "RoamingInternational",
+    "code": "E878",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "RoamingDomestic",
+    "code": "E879",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "CallForwardInternational",
+    "code": "E87A",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "CallForwardRoaming",
+    "code": "E87B",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "JpnRomanji",
+    "code": "E87C",
+    "tags": ["english", "Japanese", "transliteration", "alphabet", "language"]
+  },
+  {
+    "name": "JpnRomanjiLock",
+    "code": "E87D",
+    "tags": ["english", "Japanese", "transliteration", "alphabet", "language"]
+  },
+  {
+    "name": "JpnRomanjiShift",
+    "code": "E87E",
+    "tags": ["english", "Japanese", "transliteration", "alphabet", "language"]
+  },
+  {
+    "name": "JpnRomanjiShiftLock",
+    "code": "E87F",
+    "tags": ["Japanese", "transliteration", "alphabet", "language"]
+  },
+  {
+    "name": "StatusDataTransfer",
+    "code": "E880",
+    "tags": ["network", "connection"]
+  },
+  {
+    "name": "StatusDataTransferVPN",
+    "code": "E881",
+    "tags": ["secure", "network", "connection"]
+  },
+  {
+    "name": "StatusDualSIM2",
+    "code": "E882",
+    "tags": ["number", "connection", "network"]
+  },
+  {
+    "name": "StatusDualSIM2VPN",
+    "code": "E883",
+    "tags": ["secure", "network", "connection"]
+  },
+  {
+    "name": "StatusDualSIM1",
+    "code": "E884",
+    "tags": ["number", "network", "connection"]
+  },
+  {
+    "name": "StatusDualSIM1VPN",
+    "code": "E885",
+    "tags": ["secure", "network", "connection"]
+  },
+  {
+    "name": "StatusSGLTE",
+    "code": "E886",
+    "tags": ["network", "connection"]
+  },
+  {
+    "name": "StatusSGLTECell",
+    "code": "E887",
+    "tags": ["phone", "network", "connection"]
+  },
+  {
+    "name": "StatusSGLTEDataVPN",
+    "code": "E888",
+    "tags": ["secure", "network", "connection"]
+  },
+  {
+    "name": "StatusVPN",
+    "code": "E889",
+    "tags": ["lock", "secure", "network", "connection"]
+  },
+  {
+    "name": "WifiHotspot",
+    "code": "E88A",
+    "tags": ["connection", "network", "share", "network", "wlan", "lan"]
+  },
+  {
+    "name": "LanguageKor",
+    "code": "E88B",
+    "tags": ["korean", "transliteration", "alphabet", "language"]
+  },
+  {
+    "name": "LanguageCht",
+    "code": "E88C",
+    "tags": ["chinese", "transliteration", "alphabet", "language"]
+  },
+  {
+    "name": "LanguageChs",
+    "code": "E88D",
+    "tags": ["chinese", "transliteration", "alphabet", "language"]
+  },
+  {
+    "name": "USB",
+    "code": "E88E",
+    "tags": ["device", "universal series bus", "storage", "drive"]
+  },
+  {
+    "name": "InkingToolFill",
+    "code": "E88F",
+    "tags": ["draw", "paint", "sketch"]
+  },
+  {
+    "name": "View",
+    "code": "E890",
+    "tags": ["vision", "see", "eye", "focus", "look", "password", "symbol-icon"]
+  },
+  {
+    "name": "HighlightFill",
+    "code": "E891",
+    "tags": ["marker", "edit", "draw", "focus"]
+  },
+  {
+    "name": "Previous",
+    "code": "E892",
+    "tags": ["control", "playback", "start", "begin", "symbol-icon"]
+  },
+  {
+    "name": "Next",
+    "code": "E893",
+    "tags": ["video", "skip", "jump", "fast forward", "play", "symbol-icon"]
+  },
+  {
+    "name": "Clear",
+    "code": "E894",
+    "tags": ["x", "close", "cancel", "delete", "remove", "exit", "symbol-icon"]
+  },
+  {
+    "name": "Sync",
+    "code": "E895",
+    "tags": ["arrow", "update", "refresh", "sync", "refresh", "symbol-icon"]
+  },
+  {
+    "name": "Download",
+    "code": "E896",
+    "tags": ["arrow", "file", "save", "retrieve", "transfer", "symbol-icon"]
+  },
+  {
+    "name": "Help",
+    "code": "E897",
+    "tags": [
+      "?",
+      "question",
+      "support",
+      "guide",
+      "assistance",
+      "info",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Upload",
+    "code": "E898",
+    "tags": ["file", "send", "transfer", "cloud", "symbol-icon"]
+  },
+  {
+    "name": "Emoji",
+    "code": "E899",
+    "tags": ["face", "smiley", "emote", "feeling", "symbol-icon"]
+  },
+  {
+    "name": "TwoPage",
+    "code": "E89A",
+    "tags": ["2", "document", "file", "sheet", "paper", "text", "symbol-icon"]
+  },
+  {
+    "name": "LeaveChat",
+    "code": "E89B",
+    "tags": [
+      "exit",
+      "leave",
+      "message",
+      "conversation",
+      "disconnect",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "MailForward",
+    "code": "E89C",
+    "tags": [
+      "send",
+      "arrow",
+      "envelope",
+      "email",
+      "delivery",
+      "message",
+      "letter",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "RotateCamera",
+    "code": "E89E",
+    "tags": [
+      "image",
+      "photography",
+      "picture",
+      "flip",
+      "switch",
+      "direction",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "ClosePane",
+    "code": "E89F",
+    "tags": ["sidebar", "hide", "exit", "collapse", "symbol-icon"]
+  },
+  {
+    "name": "OpenPane",
+    "code": "E8A0",
+    "tags": ["sidebar", "expand", "menu", "show", "symbol-icon"]
+  },
+  {
+    "name": "PreviewLink",
+    "code": "E8A1",
+    "tags": ["content", "block", "symbol-icon"]
+  },
+  {
+    "name": "AttachCamera",
+    "code": "E8A2",
+    "tags": ["image", "photography", "picture", "symbol-icon"]
+  },
+  {
+    "name": "ZoomIn",
+    "code": "E8A3",
+    "tags": ["zoom out", "magnifying glass", "search", "symbol-icon"]
+  },
+  {
+    "name": "Bookmarks",
+    "code": "E8A4",
+    "tags": ["read", "list", "bullet points", "formatting", "symbol-icon"]
+  },
+  {
+    "name": "Document",
+    "code": "E8A5",
+    "tags": ["page", "file", "sheet", "paper", "text", "symbol-icon"]
+  },
+  {
+    "name": "ProtectedDocument",
+    "code": "E8A6",
+    "tags": [
+      "page",
+      "file",
+      "sheet",
+      "paper",
+      "text",
+      "secure",
+      "lock",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "OpenInNewWindow",
+    "code": "E8A7",
+    "tags": ["expand", "external", "launch", "view", "shortcut"]
+  },
+  {
+    "name": "MailFill",
+    "code": "E8A8",
+    "tags": ["email", "message", "symbol-icon"]
+  },
+  {
+    "name": "ViewAll",
+    "code": "E8A9",
+    "tags": ["list", "browse", "expand", "symbol-icon"]
+  },
+  {
+    "name": "VideoChat",
+    "code": "E8AA",
+    "tags": [
+      "call",
+      "camera",
+      "conversation",
+      "meeting",
+      "connect",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Switch",
+    "code": "E8AB",
+    "tags": [
+      "arrow",
+      "change",
+      "swap",
+      "toggle",
+      "shift",
+      "alternate",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Rename",
+    "code": "E8AC",
+    "tags": [
+      "input",
+      "text",
+      "type",
+      "info",
+      "ui",
+      "box",
+      "form",
+      "edit",
+      "change",
+      "modify",
+      "label",
+      "update",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Go",
+    "code": "E8AD",
+    "tags": ["arrow", "start", "move", "launch", "begin", "symbol-icon"]
+  },
+  {
+    "name": "SurfaceHub",
+    "code": "E8AE",
+    "tags": [
+      "device",
+      "physical",
+      "product",
+      "screen",
+      "touch screen",
+      "presentation"
+    ]
+  },
+  {
+    "name": "Remote",
+    "code": "E8AF",
+    "tags": ["cloud", "connect", "device", "symbol-icon"]
+  },
+  {
+    "name": "Click",
+    "code": "E8B0",
+    "tags": ["pointer", "tap", "press", "select", "activate", "choose"]
+  },
+  {
+    "name": "Shuffle",
+    "code": "E8B1",
+    "tags": ["arrow", "random", "mix", "rearrange", "order", "symbol-icon"]
+  },
+  {
+    "name": "Movies",
+    "code": "E8B2",
+    "tags": ["cinema", "entertainment", "video", "screen"]
+  },
+  {
+    "name": "SelectAll",
+    "code": "E8B3",
+    "tags": ["selection", "check", "checkmark", "check multiple", "symbol-icon"]
+  },
+  {
+    "name": "Orientation",
+    "code": "E8B4",
+    "tags": ["rotate", "horizontal", "vertical", "symbol-icon"]
+  },
+  {
+    "name": "Import",
+    "code": "E8B5",
+    "tags": ["arrow", "upload", "file", "add", "transfer", "symbol-icon"]
+  },
+  {
+    "name": "ImportAll",
+    "code": "E8B6",
+    "tags": [
+      "arrow",
+      "arrow",
+      "upload",
+      "file",
+      "add",
+      "transfer",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Folder",
+    "code": "E8B7",
+    "tags": ["collection", "directory", "file", "storage", "symbol-icon"]
+  },
+  {
+    "name": "Webcam",
+    "code": "E8B8",
+    "tags": ["capture", "stream", "meeting", "symbol-icon"]
+  },
+  {
+    "name": "Picture",
+    "code": "E8B9",
+    "tags": [
+      "image",
+      "photo",
+      "snapshot",
+      "portrait",
+      "frame",
+      "gallery",
+      "canvas",
+      "visual",
+      "view",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Caption",
+    "code": "E8BA",
+    "tags": [
+      "image",
+      "photo",
+      "snapshot",
+      "portrait",
+      "frame",
+      "gallery",
+      "canvas",
+      "visual",
+      "view",
+      "label",
+      "text",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "ChromeClose",
+    "code": "E8BB",
+    "tags": ["x", "exit", "cancel", "shut", "dismiss"]
+  },
+  {
+    "name": "ShowResults",
+    "code": "E8BC",
+    "tags": [
+      "list",
+      "bullet points",
+      "formatting",
+      "display",
+      "view",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Message",
+    "code": "E8BD",
+    "tags": ["chat", "message", "text", "notification", "bubble", "symbol-icon"]
+  },
+  {
+    "name": "Leaf",
+    "code": "E8BE",
+    "tags": ["nature", "eco", "environment", "sustainability", "green"]
+  },
+  {
+    "name": "CalendarDay",
+    "code": "E8BF",
+    "tags": ["time", "date", "planning", "symbol-icon"]
+  },
+  {
+    "name": "CalendarWeek",
+    "code": "E8C0",
+    "tags": ["time", "date", "planning", "symbol-icon"]
+  },
+  {
+    "name": "Characters",
+    "code": "E8C1",
+    "tags": [
+      "letters",
+      "symbols",
+      "alphabet",
+      "writing",
+      "glyphs",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "MailReplyAll",
+    "code": "E8C2",
+    "tags": [
+      "envelope",
+      "email",
+      "delivery",
+      "message",
+      "respond",
+      "letter",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Read",
+    "code": "E8C3",
+    "tags": [
+      "mail",
+      "envelope",
+      "email",
+      "delivery",
+      "message",
+      "letter",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "ShowBcc",
+    "code": "E8C4",
+    "tags": ["email", "recipient", "hidden", "symbol-icon"]
+  },
+  {
+    "name": "HideBcc",
+    "code": "E8C5",
+    "tags": ["email", "bcc", "hide", "privacy", "recipient", "symbol-icon"]
+  },
+  {
+    "name": "Cut",
+    "code": "E8C6",
+    "tags": [
+      "copy",
+      "paste",
+      "share",
+      "move",
+      "transfer",
+      "clipboard",
+      "clip",
+      "edit",
+      "trim",
+      "divide",
+      "scissors",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "PaymentCard",
+    "code": "E8C7",
+    "tags": ["currency", "money", "credit card"]
+  },
+  {
+    "name": "Copy",
+    "code": "E8C8",
+    "tags": ["share", "paste", "clipboard", "symbol-icon"]
+  },
+  {
+    "name": "Important",
+    "code": "E8C9",
+    "tags": [
+      "!",
+      "priority",
+      "highlight",
+      "urgent",
+      "attention",
+      "critical",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "MailReply",
+    "code": "E8CA",
+    "tags": [
+      "envelope",
+      "email",
+      "delivery",
+      "message",
+      "respond",
+      "letter",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Sort",
+    "code": "E8CB",
+    "tags": [
+      "arrow",
+      "arrange",
+      "order",
+      "filter",
+      "organize",
+      "organise",
+      "sequence",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "MobileTablet",
+    "code": "E8CC",
+    "tags": ["device", "screen", "physical", "watch", "view", "video", "phone"]
+  },
+  {
+    "name": "DisconnectDrive",
+    "code": "E8CD",
+    "tags": ["remove", "unmount", "eject", "symbol-icon"]
+  },
+  {
+    "name": "MapDrive",
+    "code": "E8CE",
+    "tags": ["network", "connect", "link", "symbol-icon"]
+  },
+  {
+    "name": "ContactPresence",
+    "code": "E8CF",
+    "tags": ["status", "availability", "online", "symbol-icon"]
+  },
+  {
+    "name": "Priority",
+    "code": "E8D0",
+    "tags": [
+      "!",
+      "arrow",
+      "importance",
+      "urgent",
+      "priority",
+      "focus",
+      "high",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "GotoToday",
+    "code": "E8D1",
+    "tags": [
+      "calendar",
+      "date",
+      "time",
+      "planning",
+      "jump",
+      "current",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Font",
+    "code": "E8D2",
+    "tags": ["text", "style", "size", "lettering", "typography", "symbol-icon"]
+  },
+  {
+    "name": "FontColor",
+    "code": "E8D3",
+    "tags": [
+      "text",
+      "style",
+      "size",
+      "lettering",
+      "typography",
+      "symbol-icon",
+      "colour"
+    ]
+  },
+  {
+    "name": "Contact2",
+    "code": "E8D4",
+    "tags": ["person", "user", "symbol-icon"]
+  },
+  {
+    "name": "FolderFill",
+    "code": "E8D5",
+    "tags": ["collection", "directory", "file", "storage"]
+  },
+  {
+    "name": "Audio",
+    "code": "E8D6",
+    "tags": ["music", "sound", "note", "play", "symbol-icon"]
+  },
+  {
+    "name": "Permissions",
+    "code": "E8D7",
+    "tags": ["key", "security", "password", "access", "symbol-icon"]
+  },
+  {
+    "name": "DisableUpdates",
+    "code": "E8D8",
+    "tags": [
+      "arrow",
+      "settings",
+      "off",
+      "pause",
+      "symbol-icon",
+      "configuration"
+    ]
+  },
+  {
+    "name": "Unfavorite",
+    "code": "E8D9",
+    "tags": ["star", "remove", "unlike", "delete", "symbol-icon", "unfavourite"]
+  },
+  {
+    "name": "OpenLocal",
+    "code": "E8DA",
+    "tags": ["folder", "directory", "file", "symbol-icon"]
+  },
+  {
+    "name": "Italic",
+    "code": "E8DB",
+    "tags": ["text", "style", "slant", "font", "emphasis", "symbol-icon"]
+  },
+  {
+    "name": "Underline",
+    "code": "E8DC",
+    "tags": ["text", "style", "font", "emphasis", "symbol-icon"]
+  },
+  {
+    "name": "Bold",
+    "code": "E8DD",
+    "tags": ["text", "style", "strong", "font", "emphasis", "symbol-icon"]
+  },
+  {
+    "name": "MoveToFolder",
+    "code": "E8DE",
+    "tags": ["file", "organize", "transfer", "symbol-icon"]
+  },
+  {
+    "name": "LikeDislike",
+    "code": "E8DF",
+    "tags": ["reaction", "feedback", "vote", "symbol-icon"]
+  },
+  {
+    "name": "Dislike",
+    "code": "E8E0",
+    "tags": [
+      "thumb",
+      "negative",
+      "reject",
+      "disapprove",
+      "oppose",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Like",
+    "code": "E8E1",
+    "tags": ["thumb", "positive", "approve", "favor", "agree", "symbol-icon"]
+  },
+  {
+    "name": "AlignRight",
+    "code": "E8E2",
+    "tags": ["text", "justify", "position", "symbol-icon"]
+  },
+  {
+    "name": "AlignCenter",
+    "code": "E8E3",
+    "tags": ["text", "justify", "position", "middle", "symbol-icon"]
+  },
+  {
+    "name": "AlignLeft",
+    "code": "E8E4",
+    "tags": ["text", "justify", "position", "symbol-icon"]
+  },
+  {
+    "name": "OpenFile",
+    "code": "E8E5",
+    "tags": ["document", "page", "view", "access", "symbol-icon"]
+  },
+  {
+    "name": "ClearSelection",
+    "code": "E8E6",
+    "tags": ["check", "checkmark", "check multiple", "symbol-icon"]
+  },
+  {
+    "name": "FontDecrease",
+    "code": "E8E7",
+    "tags": ["text", "size", "smaller", "reduce", "adjust", "symbol-icon"]
+  },
+  {
+    "name": "FontIncrease",
+    "code": "E8E8",
+    "tags": ["text", "size", "larger", "enlarge", "adjust", "symbol-icon"]
+  },
+  {
+    "name": "FontSize",
+    "code": "E8E9",
+    "tags": ["text", "adjust", "symbol-icon"]
+  },
+  {
+    "name": "CellPhone",
+    "code": "E8EA",
+    "tags": [
+      "device",
+      "mobile",
+      "small screen",
+      "cellular telephone",
+      "apple",
+      "android",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Reshare",
+    "code": "E8EB",
+    "tags": [
+      "arrow",
+      "repost",
+      "forward",
+      "distribute",
+      "spread",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Tag",
+    "code": "E8EC",
+    "tags": [
+      "label",
+      "price",
+      "information",
+      "detail",
+      "metadata",
+      "purchase",
+      "sort",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "RepeatOne",
+    "code": "E8ED",
+    "tags": ["arrow", "single", "loop", "song", "track", "symbol-icon"]
+  },
+  {
+    "name": "RepeatAll",
+    "code": "E8EE",
+    "tags": [
+      "arrow",
+      "loop",
+      "song",
+      "track",
+      "playlist",
+      "continuous",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Calculator",
+    "code": "E8EF",
+    "tags": [
+      "math",
+      "formulas",
+      "add",
+      "subtract",
+      "multiply",
+      "divde",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Directions",
+    "code": "E8F0",
+    "tags": ["arrow", "symbol-icon"]
+  },
+  {
+    "name": "Library",
+    "code": "E8F1",
+    "tags": [
+      "books",
+      "collection",
+      "library",
+      "archive",
+      "resources",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "ChatBubbles",
+    "code": "E8F2",
+    "tags": ["message", "text", "message", "conversation", "talk"]
+  },
+  {
+    "name": "PostUpdate",
+    "code": "E8F3",
+    "tags": ["symbol-icon"]
+  },
+  {
+    "name": "NewFolder",
+    "code": "E8F4",
+    "tags": [
+      "collection",
+      "directory",
+      "file",
+      "storage",
+      "plus",
+      "new",
+      "+",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "CalendarReply",
+    "code": "E8F5",
+    "tags": ["time", "date", "planning", "symbol-icon"]
+  },
+  {
+    "name": "UnsyncFolder",
+    "code": "E8F6",
+    "tags": [
+      "collection",
+      "directory",
+      "file",
+      "storage",
+      "disconnect",
+      "offline",
+      "remove",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "SyncFolder",
+    "code": "E8F7",
+    "tags": [
+      "collection",
+      "directory",
+      "file",
+      "storage",
+      "connect",
+      "update",
+      "refresh",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "BlockContact",
+    "code": "E8F8",
+    "tags": ["person", "user", "restrict", "privacy", "remove", "symbol-icon"]
+  },
+  {
+    "name": "SwitchApps",
+    "code": "E8F9",
+    "tags": ["change", "transition", "symbol-icon"]
+  },
+  {
+    "name": "AddFriend",
+    "code": "E8FA",
+    "tags": [
+      "person",
+      "user",
+      "connect",
+      "social",
+      "relationship",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Accept",
+    "code": "E8FB",
+    "tags": ["check", "agree", "approve", "confirm", "approve", "symbol-icon"]
+  },
+  {
+    "name": "GoToStart",
+    "code": "E8FC",
+    "tags": ["home", "begin", "windows", "navigate", "symbol-icon"]
+  },
+  {
+    "name": "BulletedList",
+    "code": "E8FD",
+    "tags": ["organize", "items", "points", "symbol-icon"]
+  },
+  {
+    "name": "Scan",
+    "code": "E8FE",
+    "tags": ["camera", "aperture", "image", "picture", "symbol-icon", "scanner"]
+  },
+  {
+    "name": "Preview",
+    "code": "E8FF",
+    "tags": [
+      "document",
+      "preview",
+      "view",
+      "file",
+      "read",
+      "page",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Group",
+    "code": "E902",
+    "tags": ["person", "user", "people", "team", "crowd", "community"]
+  },
+  {
+    "name": "ZeroBars",
+    "code": "E904",
+    "tags": ["no signal", "connection", "lost", "weak", "empty", "symbol-icon"]
+  },
+  {
+    "name": "OneBar",
+    "code": "E905",
+    "tags": [
+      "weak signal",
+      "connection",
+      "low",
+      "signal",
+      "poor",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "TwoBars",
+    "code": "E906",
+    "tags": [
+      "signal",
+      "connection",
+      "fair",
+      "moderate",
+      "average",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "ThreeBars",
+    "code": "E907",
+    "tags": [
+      "good signal",
+      "connection",
+      "strong",
+      "stable",
+      "high",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "FourBars",
+    "code": "E908",
+    "tags": [
+      "full signal",
+      "excellent",
+      "connection",
+      "strong",
+      "maximum",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "World",
+    "code": "E909",
+    "tags": ["globe", "earth", "international", "global", "symbol-icon"]
+  },
+  {
+    "name": "Comment",
+    "code": "E90A",
+    "tags": ["chat", "message", "mention", "discussion", "symbol-icon"]
+  },
+  {
+    "name": "MusicInfo",
+    "code": "E90B",
+    "tags": [
+      "musician",
+      "art",
+      "music",
+      "info",
+      "song",
+      "track",
+      "details",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "DockLeft",
+    "code": "E90C",
+    "tags": ["position", "side", "panel", "symbol-icon"]
+  },
+  {
+    "name": "DockRight",
+    "code": "E90D",
+    "tags": ["position", "side", "panel", "symbol-icon"]
+  },
+  {
+    "name": "DockBottom",
+    "code": "E90E",
+    "tags": ["position", "side", "panel", "symbol-icon"]
+  },
+  {
+    "name": "Repair",
+    "code": "E90F",
+    "tags": ["wrench", "tool", "fix", "restore", "correct", "symbol-icon"]
+  },
+  {
+    "name": "Accounts",
+    "code": "E910",
+    "tags": [
+      "@",
+      "at",
+      "email",
+      "address",
+      "symbol",
+      "communication",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "DullSound",
+    "code": "E911",
+    "tags": ["dull", "sound"]
+  },
+  {
+    "name": "Manage",
+    "code": "E912",
+    "tags": [
+      "bag",
+      "handbag",
+      "briefcase",
+      "control",
+      "organize",
+      "administer",
+      "oversee",
+      "handle",
+      "symbol-icon"
+    ]
+  },
+  {
+    "name": "Street",
+    "code": "E913",
+    "tags": ["road", "address", "location", "avenue", "way", "symbol-icon"]
+  },
+  {
+    "name": "Printer3D",
+    "code": "E914",
+    "tags": ["design", "model", "fabricate", "technology", "create"]
+  },
+  {
+    "name": "RadioBullet",
+    "code": "E915",
+    "tags": ["dot", "circle"]
+  },
+  {
+    "name": "Stopwatch",
+    "code": "E916",
+    "tags": ["time", "clock", "timer"]
+  },
+  {
+    "name": "Photo",
+    "code": "E91B",
+    "tags": [
+      "image",
+      "picture",
+      "snapshot",
+      "portrait",
+      "frame",
+      "gallery",
+      "canvas",
+      "visual",
+      "view"
+    ]
+  },
+  {
+    "name": "ActionCenter",
+    "code": "E91C",
+    "tags": [
+      "notification",
+      "message",
+      "settings",
+      "control",
+      "quick access",
+      "system",
+      "configuration"
+    ]
+  },
+  {
+    "name": "FullCircleMask",
+    "code": "E91F",
+    "tags": ["shape", "round", "border"]
+  },
+  {
+    "name": "ChromeMinimize",
+    "code": "E921",
+    "tags": ["window", "shrink", "small", "collapse", "resize"]
+  },
+  {
+    "name": "ChromeMaximize",
+    "code": "E922",
+    "tags": [
+      "window",
+      "expand",
+      "full screen",
+      "enlarge",
+      "width",
+      "height",
+      "resize",
+      "fill",
+      "fit"
+    ]
+  },
+  {
+    "name": "ChromeRestore",
+    "code": "E923",
+    "tags": ["window", "resize", "default", "revert"]
+  },
+  {
+    "name": "Annotation",
+    "code": "E924",
+    "tags": ["cut", "edit", "scissors", "mark", "highlight"]
+  },
+  {
+    "name": "BackSpaceQWERTYSm",
+    "code": "E925",
+    "tags": ["delete", "backward", "remove", "keyboard"]
+  },
+  {
+    "name": "BackSpaceQWERTYMd",
+    "code": "E926",
+    "tags": ["delete", "backward", "remove", "keyboard"]
+  },
+  {
+    "name": "Swipe",
+    "code": "E927",
+    "tags": ["gesture", "touch screen", "mobile", "tablet"]
+  },
+  {
+    "name": "Fingerprint",
+    "code": "E928",
+    "tags": ["scan", "security", "hand"]
+  },
+  {
+    "name": "Handwriting",
+    "code": "E929",
+    "tags": ["write", "pen", "gesture", "scribble", "draw"]
+  },
+  {
+    "name": "ChromeBackToWindow",
+    "code": "E92C",
+    "tags": ["arrow", "restore", "return", "minimize"]
+  },
+  {
+    "name": "ChromeFullScreen",
+    "code": "E92D",
+    "tags": ["arrow", "expand", "maximize", "window", "view"]
+  },
+  {
+    "name": "KeyboardStandard",
+    "code": "E92E",
+    "tags": ["type", "key", "device", "hardware"]
+  },
+  {
+    "name": "KeyboardDismiss",
+    "code": "E92F",
+    "tags": ["type", "key", "device", "hardware", "close", "hide", "exit"]
+  },
+  {
+    "name": "Completed",
+    "code": "E930",
+    "tags": ["check", "finished", "done", "achieved", "success"]
+  },
+  {
+    "name": "ChromeAnnotate",
+    "code": "E931",
+    "tags": ["cut", "edit", "scissors", "mark", "highlight"]
+  },
+  {
+    "name": "Label",
+    "code": "E932",
+    "tags": ["edit", "tag", "identifier", "caption", "name", "marker"]
+  },
+  {
+    "name": "IBeam",
+    "code": "E933",
+    "tags": ["cursor", "text", "select", "pointer", "edit"]
+  },
+  {
+    "name": "IBeamOutline",
+    "code": "E934",
+    "tags": ["cursor", "text", "select", "pointer", "edit"]
+  },
+  {
+    "name": "FlickDown",
+    "code": "E935",
+    "tags": ["triangle", "gesture", "swipe", "scroll", "move"]
+  },
+  {
+    "name": "FlickUp",
+    "code": "E936",
+    "tags": ["triangle", "gesture", "swipe", "scroll", "move"]
+  },
+  {
+    "name": "FlickLeft",
+    "code": "E937",
+    "tags": ["triangle", "gesture", "swipe", "scroll", "navigate"]
+  },
+  {
+    "name": "FlickRight",
+    "code": "E938",
+    "tags": ["triangle", "gesture", "swipe", "scroll", "navigate"]
+  },
+  {
+    "name": "FeedbackApp",
+    "code": "E939",
+    "tags": ["person", "user", "review", "response", "evaluation"]
+  },
+  {
+    "name": "MusicAlbum",
+    "code": "E93C",
+    "tags": ["collection", "tracks", "playlist"]
+  },
+  {
+    "name": "Streaming",
+    "code": "E93E",
+    "tags": ["media", "live", "video", "broadcast", "online"]
+  },
+  {
+    "name": "Code",
+    "code": "E943",
+    "tags": ["bracket", "slash"]
+  },
+  {
+    "name": "ReturnToWindow",
+    "code": "E944",
+    "tags": ["arrow", "restore", "back", "minimize"]
+  },
+  {
+    "name": "LightningBolt",
+    "code": "E945",
+    "tags": ["thunder", "energy", "power", "electricity", "shock", "storm"]
+  },
+  {
+    "name": "Info",
+    "code": "E946",
+    "tags": ["information", "details", "content"]
+  },
+  {
+    "name": "CalculatorMultiply",
+    "code": "E947",
+    "tags": ["x", "math", "operation", "symbol", "arithmetic"]
+  },
+  {
+    "name": "CalculatorAddition",
+    "code": "E948",
+    "tags": ["+", "math", "operation", "symbol", "arithmetic"]
+  },
+  {
+    "name": "CalculatorSubtract",
+    "code": "E949",
+    "tags": ["-", "math", "operation", "symbol", "arithmetic"]
+  },
+  {
+    "name": "CalculatorDivide",
+    "code": "E94A",
+    "tags": ["/", "math", "operation", "symbol", "arithmetic"]
+  },
+  {
+    "name": "CalculatorSquareroot",
+    "code": "E94B",
+    "tags": ["math", "operation", "symbol", "arithmetic"]
+  },
+  {
+    "name": "CalculatorPercentage",
+    "code": "E94C",
+    "tags": ["%", "math", "operation", "symbol", "arithmetic"]
+  },
+  {
+    "name": "CalculatorNegate",
+    "code": "E94D",
+    "tags": ["-", "math", "operation", "symbol", "arithmetic"]
+  },
+  {
+    "name": "CalculatorEqualTo",
+    "code": "E94E",
+    "tags": ["=", "math", "operation", "symbol", "arithmetic"]
+  },
+  {
+    "name": "CalculatorBackspace",
+    "code": "E94F",
+    "tags": ["math", "operation", "symbol", "arithmetic"]
+  },
+  {
+    "name": "Component",
+    "code": "E950",
+    "tags": [
+      "chip",
+      "semiconductor",
+      "processor",
+      "circuit",
+      "electronics",
+      "technology",
+      "hardware"
+    ]
+  },
+  {
+    "name": "DMC",
+    "code": "E951",
+    "tags": ["control", "remote", "device", "access", "operate"]
+  },
+  {
+    "name": "Dock",
+    "code": "E952",
+    "tags": ["device"]
+  },
+  {
+    "name": "MultimediaDMS",
+    "code": "E953",
+    "tags": ["server", "stream", "share", "content"]
+  },
+  {
+    "name": "MultimediaDVR",
+    "code": "E954",
+    "tags": ["record", "video", "tv", "capture"]
+  },
+  {
+    "name": "MultimediaPMP",
+    "code": "E955",
+    "tags": ["player", "portable", "music", "device"]
+  },
+  {
+    "name": "PrintfaxPrinterFile",
+    "code": "E956",
+    "tags": ["document", "page"]
+  },
+  {
+    "name": "Sensor",
+    "code": "E957",
+    "tags": ["device", "measurement", "detection", "technology", "input"]
+  },
+  {
+    "name": "StorageOptical",
+    "code": "E958",
+    "tags": ["disk", "media", "drive"]
+  },
+  {
+    "name": "Communications",
+    "code": "E95A",
+    "tags": ["cast", "connect", "wifi", "share", "wlan", "lan"]
+  },
+  {
+    "name": "Headset",
+    "code": "E95B",
+    "tags": ["audio", "sound", "volume", "device", "support", "help"]
+  },
+  {
+    "name": "Projector",
+    "code": "E95D",
+    "tags": ["screen", "display", "project", "visual", "presentation"]
+  },
+  {
+    "name": "Health",
+    "code": "E95E",
+    "tags": ["heart", "health", "medical", "care", "wellness", "fitness"]
+  },
+  {
+    "name": "Wire",
+    "code": "E95F",
+    "tags": ["plug", "electricity", "connection", "power", "cord"]
+  },
+  {
+    "name": "Webcam2",
+    "code": "E960",
+    "tags": ["camera", "capture", "stream", "meeting"]
+  },
+  {
+    "name": "Input",
+    "code": "E961",
+    "tags": ["keyboard", "mouse", "hardware"]
+  },
+  {
+    "name": "Mouse",
+    "code": "E962",
+    "tags": ["pointer", "device", "input", "click"]
+  },
+  {
+    "name": "Smartcard",
+    "code": "E963",
+    "tags": ["chip", "security", "payment"]
+  },
+  {
+    "name": "SmartcardVirtual",
+    "code": "E964",
+    "tags": ["virtual", "security", "digital", "chip"]
+  },
+  {
+    "name": "MediaStorageTower",
+    "code": "E965",
+    "tags": ["device", "backup"]
+  },
+  {
+    "name": "ReturnKeySm",
+    "code": "E966",
+    "tags": ["arrow", "enter", "submit", "keyboard"]
+  },
+  {
+    "name": "GameConsole",
+    "code": "E967",
+    "tags": ["device", "entertainment"]
+  },
+  {
+    "name": "Network",
+    "code": "E968",
+    "tags": ["remote", "network adapter", "hardware", "device"]
+  },
+  {
+    "name": "StorageNetworkWireless",
+    "code": "E969",
+    "tags": ["remote", "data", "connection"]
+  },
+  {
+    "name": "StorageTape",
+    "code": "E96A",
+    "tags": ["cassette", "backup", "media", "archival"]
+  },
+  {
+    "name": "ChevronUpSmall",
+    "code": "E96D",
+    "tags": ["arrow", "direction", "navigation"]
+  },
+  {
+    "name": "ChevronDownSmall",
+    "code": "E96E",
+    "tags": ["arrow", "direction", "navigation"]
+  },
+  {
+    "name": "ChevronLeftSmall",
+    "code": "E96F",
+    "tags": ["arrow", "direction", "navigation"]
+  },
+  {
+    "name": "ChevronRightSmall",
+    "code": "E970",
+    "tags": ["arrow", "direction", "navigation"]
+  },
+  {
+    "name": "ChevronUpMed",
+    "code": "E971",
+    "tags": ["arrow", "direction", "navigation"]
+  },
+  {
+    "name": "ChevronDownMed",
+    "code": "E972",
+    "tags": ["arrow", "direction", "navigation"]
+  },
+  {
+    "name": "ChevronLeftMed",
+    "code": "E973",
+    "tags": ["arrow", "direction", "navigation"]
+  },
+  {
+    "name": "ChevronRightMed",
+    "code": "E974",
+    "tags": ["arrow", "direction", "navigation"]
+  },
+  {
+    "name": "Devices2",
+    "code": "E975",
+    "tags": ["hardware", "connections", "peripherals", "electronics", "gadgets"]
+  },
+  {
+    "name": "ExpandTile",
+    "code": "E976",
+    "tags": ["maximize", "view", "window"]
+  },
+  {
+    "name": "PC1",
+    "code": "E977",
+    "tags": ["computer", "personal", "device", "desktop", "technology"]
+  },
+  {
+    "name": "PresenceChicklet",
+    "code": "E978",
+    "tags": ["stop", "pause", "end", "cease", "interrupt"]
+  },
+  {
+    "name": "PresenceChickletVideo",
+    "code": "E979",
+    "tags": ["camera", "image", "photography", "picture"]
+  },
+  {
+    "name": "Reply",
+    "code": "E97A",
+    "tags": ["arrow", "respond", "answer", "return"]
+  },
+  {
+    "name": "SetTile",
+    "code": "E97B",
+    "tags": ["arrow", "symbol-icon"]
+  },
+  {
+    "name": "Type",
+    "code": "E97C",
+    "tags": ["type", "orientation", "rotate", "square", "rectangle"]
+  },
+  {
+    "name": "Korean",
+    "code": "E97D",
+    "tags": ["language", "Korean", "hangul", "alphabet"]
+  },
+  {
+    "name": "HalfAlpha",
+    "code": "E97E",
+    "tags": ["letter", "character", "symbol"]
+  },
+  {
+    "name": "FullAlpha",
+    "code": "E97F",
+    "tags": ["letter", "character", "symbol"]
+  },
+  {
+    "name": "Key12On",
+    "code": "E980",
+    "tags": ["language", "Korean", "hangul"]
+  },
+  {
+    "name": "ChineseChangjie",
+    "code": "E981",
+    "tags": ["input", "method", "characters"]
+  },
+  {
+    "name": "QWERTYOn",
+    "code": "E982",
+    "tags": ["chinese"]
+  },
+  {
+    "name": "QWERTYOff",
+    "code": "E983",
+    "tags": ["chinese", "english"]
+  },
+  {
+    "name": "ChineseQuick",
+    "code": "E984",
+    "tags": ["character", "language"]
+  },
+  {
+    "name": "Japanese",
+    "code": "E985",
+    "tags": ["Kanji", "character", "language"]
+  },
+  {
+    "name": "FullHiragana",
+    "code": "E986",
+    "tags": ["japanese", "character", "language"]
+  },
+  {
+    "name": "FullKatakana",
+    "code": "E987",
+    "tags": ["japanese", "character", "language"]
+  },
+  {
+    "name": "HalfKatakana",
+    "code": "E988",
+    "tags": ["japanese", "character", "language"]
+  },
+  {
+    "name": "ChineseBoPoMoFo",
+    "code": "E989",
+    "tags": ["character", "language"]
+  },
+  {
+    "name": "ChinesePinyin",
+    "code": "E98A",
+    "tags": ["character", "language"]
+  },
+  {
+    "name": "ConstructionCone",
+    "code": "E98F",
+    "tags": ["warning", "caution", "barrier"]
+  },
+  {
+    "name": "XboxOneConsole",
+    "code": "E990",
+    "tags": ["device", "videogame", "game", "symbol-icon"]
+  },
+  {
+    "name": "Volume0",
+    "code": "E992",
+    "tags": ["sound", "audio", "level", "speaker"]
+  },
+  {
+    "name": "Volume1",
+    "code": "E993",
+    "tags": ["sound", "audio", "level", "speaker"]
+  },
+  {
+    "name": "Volume2",
+    "code": "E994",
+    "tags": ["sound", "audio", "level", "speaker"]
+  },
+  {
+    "name": "Volume3",
+    "code": "E995",
+    "tags": ["sound", "audio", "level", "speaker"]
+  },
+  {
+    "name": "BatteryUnknown",
+    "code": "E996",
+    "tags": ["charge", "power", "status"]
+  },
+  {
+    "name": "WifiAttentionOverlay",
+    "code": "E998",
+    "tags": [
+      "!",
+      "warning",
+      "wireless fidelity",
+      "connect",
+      "internet",
+      "web",
+      "connection",
+      "network",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "Robot",
+    "code": "E99A",
+    "tags": [
+      "automation",
+      "machine",
+      "technology",
+      "AI",
+      "Artificial",
+      "intelligence"
+    ]
+  },
+  {
+    "name": "TapAndSend",
+    "code": "E9A1",
+    "tags": [
+      "hand",
+      "touch",
+      "gesture",
+      "physical",
+      "paper plane",
+      "mail",
+      "message"
+    ]
+  },
+  {
+    "name": "FitPage",
+    "code": "E9A6",
+    "tags": ["resize", "view", "adjust"]
+  },
+  {
+    "name": "PasswordKeyShow",
+    "code": "E9A8",
+    "tags": ["reveal", "security", "visibility", "protection", "access"]
+  },
+  {
+    "name": "PasswordKeyHide",
+    "code": "E9A9",
+    "tags": ["conceal", "security", "visibility", "protection", "access"]
+  },
+  {
+    "name": "BidiLtr",
+    "code": "E9AA",
+    "tags": ["text", "left", "direction", "language", "alignment"]
+  },
+  {
+    "name": "BidiRtl",
+    "code": "E9AB",
+    "tags": ["text", "right", "direction", "language", "alignment"]
+  },
+  {
+    "name": "ForwardSm",
+    "code": "E9AC",
+    "tags": ["arrow", "next", "send", "right", "proceed"]
+  },
+  {
+    "name": "CommaKey",
+    "code": "E9AD",
+    "tags": ["`", "punctuation", "symbol", "character", "keyboard"]
+  },
+  {
+    "name": "DashKey",
+    "code": "E9AE",
+    "tags": ["-", "punctuation", "symbol", "character", "keyboard"]
+  },
+  {
+    "name": "DullSoundKey",
+    "code": "E9AF",
+    "tags": ["japanese"]
+  },
+  {
+    "name": "HalfDullSound",
+    "code": "E9B0",
+    "tags": ["japanese"]
+  },
+  {
+    "name": "RightDoubleQuote",
+    "code": "E9B1",
+    "tags": ["\"", "punctuation", "key", "symbol", "character", "keyboard"]
+  },
+  {
+    "name": "LeftDoubleQuote",
+    "code": "E9B2",
+    "tags": ["\"", "punctuation", "key", "symbol", "character", "keyboard"]
+  },
+  {
+    "name": "PuncKeyRightBottom",
+    "code": "E9B3",
+    "tags": [".", ","]
+  },
+  {
+    "name": "PuncKey1",
+    "code": "E9B4",
+    "tags": ["@", "&", "#", "punctuation", "symbol", "character", "keyboard"]
+  },
+  {
+    "name": "PuncKey2",
+    "code": "E9B5",
+    "tags": ["\\", "|", "/", "punctuation", "symbol", "character", "keyboard"]
+  },
+  {
+    "name": "PuncKey3",
+    "code": "E9B6",
+    "tags": ["+", "=", "-", "punctuation", "symbol", "character", "keyboard"]
+  },
+  {
+    "name": "PuncKey4",
+    "code": "E9B7",
+    "tags": [".", "*", "&", "punctuation", "symbol", "character", "keyboard"]
+  },
+  {
+    "name": "PuncKey5",
+    "code": "E9B8",
+    "tags": ["<", "^", ">", "punctuation", "symbol", "character", "keyboard"]
+  },
+  {
+    "name": "PuncKey6",
+    "code": "E9B9",
+    "tags": ["~", "punctuation", "symbol", "character", "keyboard"]
+  },
+  {
+    "name": "PuncKey9",
+    "code": "E9BA",
+    "tags": [":", ";", "_", "punctuation", "symbol", "character", "keyboard"]
+  },
+  {
+    "name": "PuncKey7",
+    "code": "E9BB",
+    "tags": ["$", "¥", "punctuation", "symbol", "character", "keyboard"]
+  },
+  {
+    "name": "PuncKey8",
+    "code": "E9BC",
+    "tags": [
+      "x",
+      "×",
+      "÷",
+      "math",
+      "punctuation",
+      "symbol",
+      "character",
+      "keyboard"
+    ]
+  },
+  {
+    "name": "Frigid",
+    "code": "E9CA",
+    "tags": ["temperature", "thermometer", "measurement", "heat"]
+  },
+  {
+    "name": "Unknown",
+    "code": "E9CE",
+    "tags": ["?", "question", "uncertain"]
+  },
+  {
+    "name": "AreaChart",
+    "code": "E9D2",
+    "tags": [
+      "graph",
+      "data",
+      "visual",
+      "analysis",
+      "statistics",
+      "representation"
+    ]
+  },
+  {
+    "name": "CheckList",
+    "code": "E9D5",
+    "tags": ["tasks", "items", "organize", "progress", "completion"]
+  },
+  {
+    "name": "Diagnostic",
+    "code": "E9D9",
+    "tags": ["analysis", "assessment", "evaluation", "rate", "heart", "beat"]
+  },
+  {
+    "name": "Equalizer",
+    "code": "E9E9",
+    "tags": ["sound", "audio", "music", "volume"]
+  },
+  {
+    "name": "Process",
+    "code": "E9F3",
+    "tags": ["arrow", "workflow", "operation"]
+  },
+  {
+    "name": "Processing",
+    "code": "E9F5",
+    "tags": ["settings", "workflow", "operation", "configuration"]
+  },
+  {
+    "name": "ReportDocument",
+    "code": "E9F9",
+    "tags": ["summary", "file", "analysis"]
+  },
+  {
+    "name": "VideoSolid",
+    "code": "EA0C",
+    "tags": ["camera", "image", "photography", "picture"]
+  },
+  {
+    "name": "MixedMediaBadge",
+    "code": "EA0D",
+    "tags": ["shield", "window"]
+  },
+  {
+    "name": "DisconnectDisplay",
+    "code": "EA14",
+    "tags": ["screen", "monitor", "remove"]
+  },
+  {
+    "name": "Shield",
+    "code": "EA18",
+    "tags": ["security", "protection", "safety"]
+  },
+  {
+    "name": "Info2",
+    "code": "EA1F",
+    "tags": ["information", "details", "content"]
+  },
+  {
+    "name": "ActionCenterAsterisk",
+    "code": "EA21",
+    "tags": ["*", "notification", "alert"]
+  },
+  {
+    "name": "Beta",
+    "code": "EA24",
+    "tags": ["symbol", "letter", "math"]
+  },
+  {
+    "name": "SaveCopy",
+    "code": "EA35",
+    "tags": ["floppy", "floppy disk", "device", "old"]
+  },
+  {
+    "name": "List",
+    "code": "EA37",
+    "tags": ["text", "line", "view", "symbol-icon"]
+  },
+  {
+    "name": "Asterisk",
+    "code": "EA38",
+    "tags": ["*", "star", "symbol", "wildcard", "mark", "notation"]
+  },
+  {
+    "name": "ErrorBadge",
+    "code": "EA39",
+    "tags": ["x", "warning", "alert", "problem", "notification"]
+  },
+  {
+    "name": "CircleRing",
+    "code": "EA3A",
+    "tags": ["shape", "geometry"]
+  },
+  {
+    "name": "CircleFill",
+    "code": "EA3B",
+    "tags": ["shape", "geometry"]
+  },
+  {
+    "name": "MergeCall",
+    "code": "EA3C",
+    "tags": ["arrow", "combine", "conference", "phone"]
+  },
+  {
+    "name": "PrivateCall",
+    "code": "EA3D",
+    "tags": ["arrow", "secure", "confidential", "phone"]
+  },
+  {
+    "name": "Record2",
+    "code": "EA3F",
+    "tags": ["circle", "control", "playback", "wait", "stop", "transcribe"]
+  },
+  {
+    "name": "AllAppsMirrored",
+    "code": "EA40",
+    "tags": ["plugin", "square", "stack"]
+  },
+  {
+    "name": "BookmarksMirrored",
+    "code": "EA41",
+    "tags": ["read", "list", "bullet points", "formatting"]
+  },
+  {
+    "name": "BulletedListMirrored",
+    "code": "EA42",
+    "tags": ["organize", "items", "points"]
+  },
+  {
+    "name": "CallForwardInternationalMirrored",
+    "code": "EA43",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "CallForwardRoamingMirrored",
+    "code": "EA44",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "ChromeBackMirrored",
+    "code": "EA47",
+    "tags": ["arrow", "back", "navigate", "browser"]
+  },
+  {
+    "name": "ClearSelectionMirrored",
+    "code": "EA48",
+    "tags": ["check", "checkmark", "check multiple"]
+  },
+  {
+    "name": "ClosePaneMirrored",
+    "code": "EA49",
+    "tags": ["sidebar", "hide", "exit", "collapse"]
+  },
+  {
+    "name": "ContactInfoMirrored",
+    "code": "EA4A",
+    "tags": ["person", "user", "details"]
+  },
+  {
+    "name": "DockRightMirrored",
+    "code": "EA4B",
+    "tags": ["position", "side", "panel"]
+  },
+  {
+    "name": "DockLeftMirrored",
+    "code": "EA4C",
+    "tags": ["position", "side", "panel"]
+  },
+  {
+    "name": "ExpandTileMirrored",
+    "code": "EA4E",
+    "tags": ["maximize", "view", "window"]
+  },
+  {
+    "name": "GoMirrored",
+    "code": "EA4F",
+    "tags": ["arrow", "start", "move", "launch", "begin"]
+  },
+  {
+    "name": "GripperResizeMirrored",
+    "code": "EA50",
+    "tags": ["triangle", "drag", "handle"]
+  },
+  {
+    "name": "HelpMirrored",
+    "code": "EA51",
+    "tags": ["?", "question", "support", "guide", "assistance", "info"]
+  },
+  {
+    "name": "ImportMirrored",
+    "code": "EA52",
+    "tags": ["arrow", "upload", "file", "add", "transfer"]
+  },
+  {
+    "name": "ImportAllMirrored",
+    "code": "EA53",
+    "tags": ["arrow", "upload", "file", "add", "transfer"]
+  },
+  {
+    "name": "LeaveChatMirrored",
+    "code": "EA54",
+    "tags": ["exit", "leave", "message", "conversation", "disconnect"]
+  },
+  {
+    "name": "ListMirrored",
+    "code": "EA55",
+    "tags": ["text", "line", "view"]
+  },
+  {
+    "name": "MailForwardMirrored",
+    "code": "EA56",
+    "tags": [
+      "send",
+      "arrow",
+      "envelope",
+      "email",
+      "delivery",
+      "message",
+      "letter"
+    ]
+  },
+  {
+    "name": "MailReplyMirrored",
+    "code": "EA57",
+    "tags": ["envelope", "email", "delivery", "message", "respond", "letter"]
+  },
+  {
+    "name": "MailReplyAllMirrored",
+    "code": "EA58",
+    "tags": ["envelope", "email", "delivery", "message", "respond", "letter"]
+  },
+  {
+    "name": "OpenPaneMirrored",
+    "code": "EA5B",
+    "tags": ["sidebar", "expand", "menu", "show"]
+  },
+  {
+    "name": "OpenWithMirrored",
+    "code": "EA5C",
+    "tags": ["application", "program", "associate", "file", "choose", "viewer"]
+  },
+  {
+    "name": "ParkingLocationMirrored",
+    "code": "EA5E",
+    "tags": ["car", "spot", "space"]
+  },
+  {
+    "name": "ResizeMouseMediumMirrored",
+    "code": "EA5F",
+    "tags": ["drag", "resize", "adjust", "pointer", "handle"]
+  },
+  {
+    "name": "ResizeMouseSmallMirrored",
+    "code": "EA60",
+    "tags": ["drag", "resize", "adjust", "pointer", "handle"]
+  },
+  {
+    "name": "ResizeMouseTallMirrored",
+    "code": "EA61",
+    "tags": ["drag", "resize", "adjust", "pointer", "handle"]
+  },
+  {
+    "name": "ResizeTouchNarrowerMirrored",
+    "code": "EA62",
+    "tags": ["arrow", "drag", "resize", "adjust", "pointer", "handle"]
+  },
+  {
+    "name": "SendMirrored",
+    "code": "EA63",
+    "tags": ["paper plane", "mail", "message", "email"]
+  },
+  {
+    "name": "SendFillMirrored",
+    "code": "EA64",
+    "tags": ["paper plane", "mail", "message", "email"]
+  },
+  {
+    "name": "ShowResultsMirrored",
+    "code": "EA65",
+    "tags": ["list", "bullet points", "formatting", "display", "view"]
+  },
+  {
+    "name": "Media",
+    "code": "EA69",
+    "tags": ["audio", "video", "content", "entertainment", "streaming"]
+  },
+  {
+    "name": "SyncError",
+    "code": "EA6A",
+    "tags": ["arrow", "!", "failure", "problem", "update"]
+  },
+  {
+    "name": "Devices3",
+    "code": "EA6C",
+    "tags": ["hardware", "connections", "peripherals", "electronics", "gadgets"]
+  },
+  {
+    "name": "SlowMotionOn",
+    "code": "EA79",
+    "tags": ["playback", "video", "effect", "speed"]
+  },
+  {
+    "name": "Lightbulb",
+    "code": "EA80",
+    "tags": ["light", "illuminate", "knowledge", "smart", "idea", "tip"]
+  },
+  {
+    "name": "StatusCircle",
+    "code": "EA81",
+    "tags": ["indicator", "circle", "check", "signal"]
+  },
+  {
+    "name": "StatusTriangle",
+    "code": "EA82",
+    "tags": ["indicator", "warning", "alert"]
+  },
+  {
+    "name": "StatusError",
+    "code": "EA83",
+    "tags": ["x", "problem", "failure", "alert"]
+  },
+  {
+    "name": "StatusWarning",
+    "code": "EA84",
+    "tags": ["!", "caution", "alert", "attention"]
+  },
+  {
+    "name": "VolumeDisabled",
+    "code": "EA85",
+    "tags": ["volume", "disabled", "audio", "speaker"]
+  },
+  {
+    "name": "Puzzle",
+    "code": "EA86",
+    "tags": ["piece", "game", "solution", "challenge"]
+  },
+  {
+    "name": "CalendarSolid",
+    "code": "EA89",
+    "tags": ["time", "date", "planning"]
+  },
+  {
+    "name": "HomeSolid",
+    "code": "EA8A",
+    "tags": ["house", "safety", "location", "space", "wfh"]
+  },
+  {
+    "name": "ParkingLocationSolid",
+    "code": "EA8B",
+    "tags": ["car", "spot", "space"]
+  },
+  {
+    "name": "ContactSolid",
+    "code": "EA8C",
+    "tags": ["person", "user", "details"]
+  },
+  {
+    "name": "ConstructionSolid",
+    "code": "EA8D",
+    "tags": ["person", "user", "work"]
+  },
+  {
+    "name": "AccidentSolid",
+    "code": "EA8E",
+    "tags": ["car"]
+  },
+  {
+    "name": "Ringer",
+    "code": "EA8F",
+    "tags": ["bell", "notification", "alert"]
+  },
+  {
+    "name": "PDF",
+    "code": "EA90",
+    "tags": ["document", "file", "portable", "format", "view"]
+  },
+  {
+    "name": "ThoughtBubble",
+    "code": "EA91",
+    "tags": ["cloud", "idea", "concept", "conversation"]
+  },
+  {
+    "name": "HeartBroken",
+    "code": "EA92",
+    "tags": ["love", "emotion", "sadness", "dislike"]
+  },
+  {
+    "name": "BatteryCharging10",
+    "code": "EA93",
+    "tags": ["power"]
+  },
+  {
+    "name": "BatterySaver9",
+    "code": "EA94",
+    "tags": ["charge", "power", "eco friendly"]
+  },
+  {
+    "name": "BatterySaver10",
+    "code": "EA95",
+    "tags": ["charge", "power", "eco friendly"]
+  },
+  {
+    "name": "CallForwardingMirrored",
+    "code": "EA97",
+    "tags": ["phone", "handset", "audio"]
+  },
+  {
+    "name": "MultiSelectMirrored",
+    "code": "EA98",
+    "tags": ["checkmark", "task", "list", "type"]
+  },
+  {
+    "name": "Broom",
+    "code": "EA99",
+    "tags": ["sweep", "clean", "brush"]
+  },
+  {
+    "name": "SignalBarsAni1",
+    "code": "EAA1",
+    "tags": ["signal", "bars", "ani1"]
+  },
+  {
+    "name": "SignalBarsAni2",
+    "code": "EAA2",
+    "tags": ["signal", "bars", "ani2"]
+  },
+  {
+    "name": "SignalBarsAni3",
+    "code": "EAA3",
+    "tags": ["signal", "bars", "ani3"]
+  },
+  {
+    "name": "EthernetAni1",
+    "code": "EAA4",
+    "tags": ["ethernet", "ani1", "internet", "connectivity"]
+  },
+  {
+    "name": "WifiAni1",
+    "code": "EAA5",
+    "tags": ["wifi", "ani1", "connectivity"]
+  },
+  {
+    "name": "WifiAni2",
+    "code": "EAA8",
+    "tags": ["wifi", "ani2", "connectivity"]
+  },
+  {
+    "name": "EmojiEdit",
+    "code": "EAAA",
+    "tags": ["emoji", "edit", "smiley"]
+  },
+  {
+    "name": "SurfaceTypecover",
+    "code": "EAAE",
+    "tags": ["surface", "typecover", "keyboard"]
+  },
+  {
+    "name": "CellFlowVertical",
+    "code": "EABB",
+    "tags": ["cell", "flow", "vertical", "wireframe"]
+  },
+  {
+    "name": "WindowsStudioEffects",
+    "code": "EABC",
+    "tags": ["windows", "studio", "effects", "ai"]
+  },
+  {
+    "name": "PortraitBlur",
+    "code": "EABE",
+    "tags": ["portrait", "blur", "filter", "photo", "video"]
+  },
+  {
+    "name": "ForwardCall",
+    "code": "EAC2",
+    "tags": ["arrow", "phone"]
+  },
+  {
+    "name": "DesktopLeafTwo",
+    "code": "EAC7",
+    "tags": ["desktop", "leaf", "two", "computer", "pc", "device", "energy"]
+  },
+  {
+    "name": "Emojiplay",
+    "code": "EAD4",
+    "tags": ["emoji", "play"]
+  },
+  {
+    "name": "EmojiBrush",
+    "code": "EAD5",
+    "tags": ["emoji", "brush"]
+  },
+  {
+    "name": "EyeTracking",
+    "code": "EAD6",
+    "tags": ["eye", "tracking", "hello", "identity"]
+  },
+  {
+    "name": "EyeTrackingText",
+    "code": "EAD7",
+    "tags": ["eye", "tracking", "text", "identity"]
+  },
+  {
+    "name": "Trackers",
+    "code": "EADF",
+    "tags": ["check", "monitor", "progress", "list"]
+  },
+  {
+    "name": "Market",
+    "code": "EAFC",
+    "tags": ["arrow", "stocks", "finance", "trading", "investment"]
+  },
+  {
+    "name": "PieSingle",
+    "code": "EB05",
+    "tags": [
+      "chart",
+      "graph",
+      "data",
+      "visual",
+      "analysis",
+      "statistics",
+      "representation"
+    ]
+  },
+  {
+    "name": "StockUp",
+    "code": "EB0F",
+    "tags": ["arrow", "increase", "growth", "rise", "market"]
+  },
+  {
+    "name": "StockDown",
+    "code": "EB11",
+    "tags": ["arrow", "decrease", "decline", "fall", "market"]
+  },
+  {
+    "name": "MobBatteryUnknownCharging",
+    "code": "EB17",
+    "tags": ["mob", "battery", "unknown", "charging", "empty"]
+  },
+  {
+    "name": "ClicktoDoOff",
+    "code": "EB19",
+    "tags": ["clickto", "do", "off", "ai", "selection"]
+  },
+  {
+    "name": "BatteryUnknownCharging",
+    "code": "EB1A",
+    "tags": ["battery", "unknown", "charging", "empty"]
+  },
+  {
+    "name": "ClicktoDo",
+    "code": "EB1D",
+    "tags": ["clickto", "do", "ai", "rectangle", "selection"]
+  },
+  {
+    "name": "GenericApp",
+    "code": "EB3B",
+    "tags": ["generic", "app", "widget", "application", "title bar", "window"]
+  },
+  {
+    "name": "Design",
+    "code": "EB3C",
+    "tags": [
+      "ruler",
+      "triangle",
+      "measurement",
+      "drafting",
+      "geometry",
+      "sketch",
+      "precision"
+    ]
+  },
+  {
+    "name": "Website",
+    "code": "EB41",
+    "tags": ["web", "internet", "site", "online", "page"]
+  },
+  {
+    "name": "Drop",
+    "code": "EB42",
+    "tags": ["water", "liquid", "spill", "paint"]
+  },
+  {
+    "name": "Radar",
+    "code": "EB44",
+    "tags": ["signal", "tracking", "detection", "monitoring"]
+  },
+  {
+    "name": "BusSolid",
+    "code": "EB47",
+    "tags": ["vehicle", "transportation", "public", "travel"]
+  },
+  {
+    "name": "FerrySolid",
+    "code": "EB48",
+    "tags": ["boat", "ship", "ocean", "travel"]
+  },
+  {
+    "name": "StartPointSolid",
+    "code": "EB49",
+    "tags": ["map", "travel", "navigation"]
+  },
+  {
+    "name": "StopPointSolid",
+    "code": "EB4A",
+    "tags": ["map", "travel", "navigation"]
+  },
+  {
+    "name": "EndPointSolid",
+    "code": "EB4B",
+    "tags": ["flag", "map", "travel", "navigation"]
+  },
+  {
+    "name": "AirplaneSolid",
+    "code": "EB4C",
+    "tags": ["flight", "vehicle", "travel"]
+  },
+  {
+    "name": "TrainSolid",
+    "code": "EB4D",
+    "tags": ["rail", "transport", "travel", "track", "station"]
+  },
+  {
+    "name": "WorkSolid",
+    "code": "EB4E",
+    "tags": ["bag", "handbag", "briefcase", "office"]
+  },
+  {
+    "name": "ReminderFill",
+    "code": "EB4F",
+    "tags": [
+      "light",
+      "illuminate",
+      "knowledge",
+      "smart",
+      "idea",
+      "tip",
+      "alert",
+      "notification",
+      "task",
+      "prompt"
+    ]
+  },
+  {
+    "name": "Reminder",
+    "code": "EB50",
+    "tags": [
+      "light",
+      "illuminate",
+      "knowledge",
+      "smart",
+      "idea",
+      "tip",
+      "alert",
+      "notification",
+      "task",
+      "prompt"
+    ]
+  },
+  {
+    "name": "Heart",
+    "code": "EB51",
+    "tags": ["love", "emotion", "like"]
+  },
+  {
+    "name": "HeartFill",
+    "code": "EB52",
+    "tags": ["love", "emotion", "like"]
+  },
+  {
+    "name": "EthernetError",
+    "code": "EB55",
+    "tags": ["x", "network", "connection", "cable"]
+  },
+  {
+    "name": "EthernetWarning",
+    "code": "EB56",
+    "tags": ["!", "network", "connection", "cable"]
+  },
+  {
+    "name": "StatusConnecting1",
+    "code": "EB57",
+    "tags": ["network", "connection", "loading"]
+  },
+  {
+    "name": "StatusConnecting2",
+    "code": "EB58",
+    "tags": ["network", "connection", "loading"]
+  },
+  {
+    "name": "StatusUnsecure",
+    "code": "EB59",
+    "tags": ["warning", "connection", "risk", "alert", "shield"]
+  },
+  {
+    "name": "WifiError0",
+    "code": "EB5A",
+    "tags": ["x", "connection", "failed", "network", "wlan", "lan"]
+  },
+  {
+    "name": "WifiError1",
+    "code": "EB5B",
+    "tags": ["x", "connection", "failed", "network", "wlan", "lan"]
+  },
+  {
+    "name": "WifiError2",
+    "code": "EB5C",
+    "tags": ["x", "connection", "failed", "network", "wlan", "lan"]
+  },
+  {
+    "name": "WifiError3",
+    "code": "EB5D",
+    "tags": ["x", "connection", "failed", "network", "wlan", "lan"]
+  },
+  {
+    "name": "WifiError4",
+    "code": "EB5E",
+    "tags": ["x", "connection", "failed", "network", "wlan", "lan"]
+  },
+  {
+    "name": "WifiWarning0",
+    "code": "EB5F",
+    "tags": ["!", "signal", "connection", "alert", "network", "wlan", "lan"]
+  },
+  {
+    "name": "WifiWarning1",
+    "code": "EB60",
+    "tags": ["!", "signal", "connection", "alert", "network", "wlan", "lan"]
+  },
+  {
+    "name": "WifiWarning2",
+    "code": "EB61",
+    "tags": ["!", "signal", "connection", "alert", "network", "wlan", "lan"]
+  },
+  {
+    "name": "WifiWarning3",
+    "code": "EB62",
+    "tags": ["!", "signal", "connection", "alert", "network", "wlan", "lan"]
+  },
+  {
+    "name": "WifiWarning4",
+    "code": "EB63",
+    "tags": ["!", "signal", "connection", "alert", "network", "wlan", "lan"]
+  },
+  {
+    "name": "Devices4",
+    "code": "EB66",
+    "tags": ["hardware", "connections", "peripherals", "electronics", "gadgets"]
+  },
+  {
+    "name": "NUIIris",
+    "code": "EB67",
+    "tags": ["eye", "password"]
+  },
+  {
+    "name": "NUIFace",
+    "code": "EB68",
+    "tags": ["emoji", "smiley"]
+  },
+  {
+    "name": "GatewayRouter",
+    "code": "EB77",
+    "tags": ["network", "connection", "internet"]
+  },
+  {
+    "name": "EditMirrored",
+    "code": "EB7E",
+    "tags": ["pencil", "update", "create", "draw"]
+  },
+  {
+    "name": "NUIFPStartSlideHand",
+    "code": "EB82",
+    "tags": ["nuifp", "start", "slide", "hand"]
+  },
+  {
+    "name": "NUIFPStartSlideAction",
+    "code": "EB83",
+    "tags": ["nuifp", "start", "slide", "action"]
+  },
+  {
+    "name": "NUIFPContinueSlideHand",
+    "code": "EB84",
+    "tags": ["nuifp", "continue", "slide", "hand"]
+  },
+  {
+    "name": "NUIFPContinueSlideAction",
+    "code": "EB85",
+    "tags": ["nuifp", "continue", "slide", "action"]
+  },
+  {
+    "name": "NUIFPRollRightHand",
+    "code": "EB86",
+    "tags": ["nuifp", "roll", "right", "hand"]
+  },
+  {
+    "name": "NUIFPRollRightHandAction",
+    "code": "EB87",
+    "tags": ["nuifp", "roll", "right", "hand", "action"]
+  },
+  {
+    "name": "NUIFPRollLeftHand",
+    "code": "EB88",
+    "tags": ["nuifp", "roll", "left", "hand"]
+  },
+  {
+    "name": "NUIFPRollLeftAction",
+    "code": "EB89",
+    "tags": ["nuifp", "roll", "left", "action"]
+  },
+  {
+    "name": "NUIFPPressHand",
+    "code": "EB8A",
+    "tags": ["nuifp", "press", "hand"]
+  },
+  {
+    "name": "NUIFPPressAction",
+    "code": "EB8B",
+    "tags": ["nuifp", "press", "action"]
+  },
+  {
+    "name": "NUIFPPressRepeatHand",
+    "code": "EB8C",
+    "tags": ["nuifp", "press", "repeat", "hand"]
+  },
+  {
+    "name": "NUIFPPressRepeatAction",
+    "code": "EB8D",
+    "tags": ["nuifp", "press", "repeat", "action"]
+  },
+  {
+    "name": "StatusErrorFull",
+    "code": "EB90",
+    "tags": ["x", "problem", "failure", "alert"]
+  },
+  {
+    "name": "TaskViewExpanded",
+    "code": "EB91",
+    "tags": ["overview", "window"]
+  },
+  {
+    "name": "Certificate",
+    "code": "EB95",
+    "tags": ["diploma", "education", "ribbon"]
+  },
+  {
+    "name": "BackSpaceQWERTYLg",
+    "code": "EB96",
+    "tags": ["delete", "backward", "remove", "keyboard"]
+  },
+  {
+    "name": "ReturnKeyLg",
+    "code": "EB97",
+    "tags": ["arrow", "enter", "submit", "keyboard"]
+  },
+  {
+    "name": "FastForward",
+    "code": "EB9D",
+    "tags": ["video", "speed", "arrow"]
+  },
+  {
+    "name": "Rewind",
+    "code": "EB9E",
+    "tags": ["control", "playback", "back"]
+  },
+  {
+    "name": "Photo2",
+    "code": "EB9F",
+    "tags": [
+      "image",
+      "picture",
+      "snapshot",
+      "portrait",
+      "frame",
+      "gallery",
+      "canvas",
+      "visual",
+      "view"
+    ]
+  },
+  {
+    "name": "MobBattery0",
+    "code": "EBA0",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBattery1",
+    "code": "EBA1",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBattery2",
+    "code": "EBA2",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBattery3",
+    "code": "EBA3",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBattery4",
+    "code": "EBA4",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBattery5",
+    "code": "EBA5",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBattery6",
+    "code": "EBA6",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBattery7",
+    "code": "EBA7",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBattery8",
+    "code": "EBA8",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBattery9",
+    "code": "EBA9",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBattery10",
+    "code": "EBAA",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBatteryCharging0",
+    "code": "EBAB",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBatteryCharging1",
+    "code": "EBAC",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBatteryCharging2",
+    "code": "EBAD",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBatteryCharging3",
+    "code": "EBAE",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBatteryCharging4",
+    "code": "EBAF",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBatteryCharging5",
+    "code": "EBB0",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBatteryCharging6",
+    "code": "EBB1",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBatteryCharging7",
+    "code": "EBB2",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBatteryCharging8",
+    "code": "EBB3",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBatteryCharging9",
+    "code": "EBB4",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBatteryCharging10",
+    "code": "EBB5",
+    "tags": ["phone", "charge", "power"]
+  },
+  {
+    "name": "MobBatterySaver0",
+    "code": "EBB6",
+    "tags": ["phone", "charge", "power", "eco friendly"]
+  },
+  {
+    "name": "MobBatterySaver1",
+    "code": "EBB7",
+    "tags": ["phone", "charge", "power", "eco friendly"]
+  },
+  {
+    "name": "MobBatterySaver2",
+    "code": "EBB8",
+    "tags": ["phone", "charge", "power", "eco friendly"]
+  },
+  {
+    "name": "MobBatterySaver3",
+    "code": "EBB9",
+    "tags": ["phone", "charge", "power", "eco friendly"]
+  },
+  {
+    "name": "MobBatterySaver4",
+    "code": "EBBA",
+    "tags": ["phone", "charge", "power", "eco friendly"]
+  },
+  {
+    "name": "MobBatterySaver5",
+    "code": "EBBB",
+    "tags": ["phone", "charge", "power", "eco friendly"]
+  },
+  {
+    "name": "MobBatterySaver6",
+    "code": "EBBC",
+    "tags": ["phone", "charge", "power", "eco friendly"]
+  },
+  {
+    "name": "MobBatterySaver7",
+    "code": "EBBD",
+    "tags": ["phone", "charge", "power", "eco friendly"]
+  },
+  {
+    "name": "MobBatterySaver8",
+    "code": "EBBE",
+    "tags": ["phone", "charge", "power", "eco friendly"]
+  },
+  {
+    "name": "MobBatterySaver9",
+    "code": "EBBF",
+    "tags": ["phone", "charge", "power", "eco friendly"]
+  },
+  {
+    "name": "MobBatterySaver10",
+    "code": "EBC0",
+    "tags": ["phone", "charge", "power", "eco friendly"]
+  },
+  {
+    "name": "DictionaryCloud",
+    "code": "EBC3",
+    "tags": [
+      "book",
+      "reference",
+      "storage",
+      "upload",
+      "download",
+      "save",
+      "sync",
+      "remote"
+    ]
+  },
+  {
+    "name": "ResetDrive",
+    "code": "EBC4",
+    "tags": ["storage", "reboot", "refresh"]
+  },
+  {
+    "name": "VolumeBars",
+    "code": "EBC5",
+    "tags": ["sound", "level", "audio"]
+  },
+  {
+    "name": "Project",
+    "code": "EBC6",
+    "tags": ["present", "presentation", "view", "slide", "lecture"]
+  },
+  {
+    "name": "AdjustHologram",
+    "code": "EBD2",
+    "tags": [
+      "3D",
+      "cube",
+      "projection",
+      "virtual",
+      "illusion",
+      "tech",
+      "interactive"
+    ]
+  },
+  {
+    "name": "CloudDownload",
+    "code": "EBD3",
+    "tags": ["storage", "upload", "save", "sync", "remote"]
+  },
+  {
+    "name": "MobWifiCallBars",
+    "code": "EBD4",
+    "tags": ["signal", "network", "wlan", "lan"]
+  },
+  {
+    "name": "MobWifiCall0",
+    "code": "EBD5",
+    "tags": [
+      "bars",
+      "signal",
+      "network",
+      "connection",
+      "communication",
+      "phone",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "MobWifiCall1",
+    "code": "EBD6",
+    "tags": [
+      "bars",
+      "signal",
+      "network",
+      "connection",
+      "communication",
+      "phone",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "MobWifiCall2",
+    "code": "EBD7",
+    "tags": [
+      "bars",
+      "signal",
+      "network",
+      "connection",
+      "communication",
+      "phone",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "MobWifiCall3",
+    "code": "EBD8",
+    "tags": [
+      "bars",
+      "signal",
+      "network",
+      "connection",
+      "communication",
+      "phone",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "MobWifiCall4",
+    "code": "EBD9",
+    "tags": [
+      "bars",
+      "signal",
+      "network",
+      "connection",
+      "communication",
+      "phone",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "Family",
+    "code": "EBDA",
+    "tags": ["people", "person", "user"]
+  },
+  {
+    "name": "LockFeedback",
+    "code": "EBDB",
+    "tags": ["message"]
+  },
+  {
+    "name": "DeviceDiscovery",
+    "code": "EBDE",
+    "tags": ["search", "scan", "connect", "network", "pair"]
+  },
+  {
+    "name": "WindDirection",
+    "code": "EBE6",
+    "tags": ["weather", "compass", "forecast", "breeze", "navigation"]
+  },
+  {
+    "name": "RightArrowKeyTime0",
+    "code": "EBE7",
+    "tags": ["navigate", "forward", "progress"]
+  },
+  {
+    "name": "Bug",
+    "code": "EBE8",
+    "tags": [
+      "error",
+      "debug",
+      "issue",
+      "problem",
+      "glitch",
+      "software",
+      "report",
+      "code"
+    ]
+  },
+  {
+    "name": "TabletMode",
+    "code": "EBFC",
+    "tags": ["touchscreen", "convertible", "device"]
+  },
+  {
+    "name": "StatusCircleLeft",
+    "code": "EBFD",
+    "tags": ["indicator", "progress"]
+  },
+  {
+    "name": "StatusTriangleLeft",
+    "code": "EBFE",
+    "tags": ["indicator", "progress", "alert", "warning"]
+  },
+  {
+    "name": "StatusErrorLeft",
+    "code": "EBFF",
+    "tags": ["x", "indicator", "progress", "problem", "issue"]
+  },
+  {
+    "name": "StatusWarningLeft",
+    "code": "EC00",
+    "tags": ["!", "indicator", "progress", "caution", "attention"]
+  },
+  {
+    "name": "MobBatteryUnknown",
+    "code": "EC02",
+    "tags": ["charge", "power", "status", "phone"]
+  },
+  {
+    "name": "NetworkTower",
+    "code": "EC05",
+    "tags": ["signal", "cell", "communication", "coverage", "internet"]
+  },
+  {
+    "name": "CityNext",
+    "code": "EC06",
+    "tags": [
+      "building",
+      "skyline",
+      "urban",
+      "metropolis",
+      "architecture",
+      "downtown"
+    ]
+  },
+  {
+    "name": "CityNext2",
+    "code": "EC07",
+    "tags": [
+      "building",
+      "skyline",
+      "urban",
+      "metropolis",
+      "architecture",
+      "downtown"
+    ]
+  },
+  {
+    "name": "Courthouse",
+    "code": "EC08",
+    "tags": ["law", "government", "justice", "court", "legal", "building"]
+  },
+  {
+    "name": "Groceries",
+    "code": "EC09",
+    "tags": ["groceries", "bag"]
+  },
+  {
+    "name": "Sustainable",
+    "code": "EC0A",
+    "tags": ["leaf", "green", "power", "eco friendly", "renewable"]
+  },
+  {
+    "name": "BuildingEnergy",
+    "code": "EC0B",
+    "tags": [
+      "sustainability",
+      "efficiency",
+      "green",
+      "power",
+      "eco friendly",
+      "renewable"
+    ]
+  },
+  {
+    "name": "ToggleFilled",
+    "code": "EC11",
+    "tags": ["switch", "on", "active"]
+  },
+  {
+    "name": "ToggleBorder",
+    "code": "EC12",
+    "tags": ["switch", "off", "inactive"]
+  },
+  {
+    "name": "SliderThumb",
+    "code": "EC13",
+    "tags": ["control", "handle", "adjust"]
+  },
+  {
+    "name": "ToggleThumb",
+    "code": "EC14",
+    "tags": ["circle", "switch", "knob", "control"]
+  },
+  {
+    "name": "MiracastLogoSmall",
+    "code": "EC15",
+    "tags": ["wireless", "display", "screen"]
+  },
+  {
+    "name": "MiracastLogoLarge",
+    "code": "EC16",
+    "tags": ["wireless", "display", "screen"]
+  },
+  {
+    "name": "PLAP",
+    "code": "EC19",
+    "tags": [
+      "lock",
+      "key",
+      "security",
+      "access",
+      "safety",
+      "permission",
+      "access",
+      "protection",
+      "password"
+    ]
+  },
+  {
+    "name": "Badge",
+    "code": "EC1B",
+    "tags": ["badge", "award", "achievement", "medal", "recognition"]
+  },
+  {
+    "name": "SignalRoaming",
+    "code": "EC1E",
+    "tags": ["triangle", "network", "coverage", "mobile"]
+  },
+  {
+    "name": "MobileLocked",
+    "code": "EC20",
+    "tags": ["security", "phone", "device", "protection", "restricted"]
+  },
+  {
+    "name": "InsiderHubApp",
+    "code": "EC24",
+    "tags": ["announcement", "beta", "program", "preview", "early access"]
+  },
+  {
+    "name": "PersonalFolder",
+    "code": "EC25",
+    "tags": ["user", "documents", "files", "storage", "private", "directory"]
+  },
+  {
+    "name": "HomeGroup",
+    "code": "EC26",
+    "tags": ["network", "sharing", "devices", "chemical", "formaldehyde"]
+  },
+  {
+    "name": "MyNetwork",
+    "code": "EC27",
+    "tags": ["connection", "devices", "shared", "local"]
+  },
+  {
+    "name": "KeyboardFull",
+    "code": "EC31",
+    "tags": ["keyboard", "type", "key", "device"]
+  },
+  {
+    "name": "Cafe",
+    "code": "EC32",
+    "tags": ["coffee", "cup", "restaurant", "beverage", "break", "snack"]
+  },
+  {
+    "name": "FormatText",
+    "code": "EC34",
+    "tags": ["format", "text", "font"]
+  },
+  {
+    "name": "MobSignal1",
+    "code": "EC37",
+    "tags": ["bar", "network", "coverage", "cellular"]
+  },
+  {
+    "name": "MobSignal2",
+    "code": "EC38",
+    "tags": ["bar", "network", "coverage", "cellular"]
+  },
+  {
+    "name": "MobSignal3",
+    "code": "EC39",
+    "tags": ["bar", "network", "coverage", "cellular"]
+  },
+  {
+    "name": "MobSignal4",
+    "code": "EC3A",
+    "tags": ["bar", "network", "coverage", "cellular"]
+  },
+  {
+    "name": "MobSignal5",
+    "code": "EC3B",
+    "tags": ["bar", "network", "coverage", "cellular"]
+  },
+  {
+    "name": "MobWifi1",
+    "code": "EC3C",
+    "tags": [
+      "wireless fidelity",
+      "connect",
+      "internet",
+      "web",
+      "connection",
+      "network",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "MobWifi2",
+    "code": "EC3D",
+    "tags": [
+      "wireless fidelity",
+      "connect",
+      "internet",
+      "web",
+      "connection",
+      "network",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "MobWifi3",
+    "code": "EC3E",
+    "tags": [
+      "wireless fidelity",
+      "connect",
+      "internet",
+      "web",
+      "connection",
+      "network",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "MobWifi4",
+    "code": "EC3F",
+    "tags": [
+      "wireless fidelity",
+      "connect",
+      "internet",
+      "web",
+      "connection",
+      "network",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "MobAirplane",
+    "code": "EC40",
+    "tags": ["flight", "vehicle", "travel"]
+  },
+  {
+    "name": "MobBluetooth",
+    "code": "EC41",
+    "tags": ["device", "connection"]
+  },
+  {
+    "name": "MobActionCenter",
+    "code": "EC42",
+    "tags": ["message", "notification"]
+  },
+  {
+    "name": "MobLocation",
+    "code": "EC43",
+    "tags": ["pin", "marker", "map", "travel"]
+  },
+  {
+    "name": "MobWifiHotspot",
+    "code": "EC44",
+    "tags": ["connection", "network", "share", "network", "wlan", "lan"]
+  },
+  {
+    "name": "LanguageJpn",
+    "code": "EC45",
+    "tags": ["japanese", "Kanji", "character", "language"]
+  },
+  {
+    "name": "MobQuietHours",
+    "code": "EC46",
+    "tags": ["moon", "night"]
+  },
+  {
+    "name": "MobDrivingMode",
+    "code": "EC47",
+    "tags": ["car"]
+  },
+  {
+    "name": "SpeedOff",
+    "code": "EC48",
+    "tags": ["disabled", "inactive", "pause", "performance"]
+  },
+  {
+    "name": "SpeedMedium",
+    "code": "EC49",
+    "tags": ["average", "moderate", "balance", "performance"]
+  },
+  {
+    "name": "SpeedHigh",
+    "code": "EC4A",
+    "tags": ["fast", "quick", "maximum", "performance"]
+  },
+  {
+    "name": "ThisPC",
+    "code": "EC4E",
+    "tags": ["computer", "device", "files", "explorer", "desktop"]
+  },
+  {
+    "name": "MusicNote",
+    "code": "EC4F",
+    "tags": ["concert", "musician", "art", "event"]
+  },
+  {
+    "name": "FileExplorer",
+    "code": "EC50",
+    "tags": ["application", "manager", "browser", "documents", "folder"]
+  },
+  {
+    "name": "FileExplorerApp",
+    "code": "EC51",
+    "tags": ["application", "manager", "browser", "documents", "folder"]
+  },
+  {
+    "name": "LeftArrowKeyTime0",
+    "code": "EC52",
+    "tags": ["navigation", "previous", "rewind"]
+  },
+  {
+    "name": "MicOff",
+    "code": "EC54",
+    "tags": ["microphone", "mute", "audio", "silent", "disabled"]
+  },
+  {
+    "name": "MicSleep",
+    "code": "EC55",
+    "tags": ["microphone", "audio", "idle", "standby", "inactive"]
+  },
+  {
+    "name": "MicError",
+    "code": "EC56",
+    "tags": ["x", "microphone", "audio", "issue", "fault", "problem"]
+  },
+  {
+    "name": "PlaybackRate1x",
+    "code": "EC57",
+    "tags": ["normal", "speed", "video", "audio", "standard"]
+  },
+  {
+    "name": "PlaybackRateOther",
+    "code": "EC58",
+    "tags": ["normal", "speed", "video", "audio", "standard"]
+  },
+  {
+    "name": "CashDrawer",
+    "code": "EC59",
+    "tags": ["register", "money", "payment", "transaction", "pointofsale"]
+  },
+  {
+    "name": "BarcodeScanner",
+    "code": "EC5A",
+    "tags": ["inventory", "product", "retail", "checkout", "pointofsale"]
+  },
+  {
+    "name": "ReceiptPrinter",
+    "code": "EC5B",
+    "tags": [
+      "paper",
+      "receiptpaper",
+      "transaction",
+      "purchase",
+      "sale",
+      "pointofsale"
+    ]
+  },
+  {
+    "name": "MagStripeReader",
+    "code": "EC5C",
+    "tags": ["card", "payment", "swipe", "transaction"]
+  },
+  {
+    "name": "CompletedSolid",
+    "code": "EC61",
+    "tags": ["check", "finished", "done", "achieved", "success"]
+  },
+  {
+    "name": "CompanionApp",
+    "code": "EC64",
+    "tags": ["check"]
+  },
+  {
+    "name": "Favicon2",
+    "code": "EC6C",
+    "tags": ["logo", "icon", "brand", "shortcut", "symbol"]
+  },
+  {
+    "name": "SwipeRevealArt",
+    "code": "EC6D",
+    "tags": ["swipe", "reveal", "art"]
+  },
+  {
+    "name": "MicOn",
+    "code": "EC71",
+    "tags": ["microphone", "audio", "active", "sound", "enabled", "recording"]
+  },
+  {
+    "name": "MicClipping",
+    "code": "EC72",
+    "tags": ["microphone", "audio", "distortion", "overload", "volume", "peak"]
+  },
+  {
+    "name": "TabletSelected",
+    "code": "EC74",
+    "tags": ["device", "touchscreen", "display", "checked"]
+  },
+  {
+    "name": "MobileSelected",
+    "code": "EC75",
+    "tags": ["phone", "smartphone", "device", "checked"]
+  },
+  {
+    "name": "LaptopSelected",
+    "code": "EC76",
+    "tags": ["notebook", "device", "portable", "checked"]
+  },
+  {
+    "name": "TVMonitorSelected",
+    "code": "EC77",
+    "tags": ["selected", "display", "screen", "checked"]
+  },
+  {
+    "name": "DeveloperTools",
+    "code": "EC7A",
+    "tags": ["debugging", "coding", "software"]
+  },
+  {
+    "name": "MobCallForwarding",
+    "code": "EC7E",
+    "tags": ["phone", "handset", "audio"]
+  },
+  {
+    "name": "MobCallForwardingMirrored",
+    "code": "EC7F",
+    "tags": ["phone", "handset", "audio"]
+  },
+  {
+    "name": "BodyCam",
+    "code": "EC80",
+    "tags": ["camera", "body", "recording", "security"]
+  },
+  {
+    "name": "PoliceCar",
+    "code": "EC81",
+    "tags": ["vehicle", "emergency", "law"]
+  },
+  {
+    "name": "UpdateStatusDot2",
+    "code": "EC83",
+    "tags": ["update", "status", "dot2"]
+  },
+  {
+    "name": "Draw",
+    "code": "EC87",
+    "tags": ["edit", "create", "pencil"]
+  },
+  {
+    "name": "DrawSolid",
+    "code": "EC88",
+    "tags": ["edit", "create", "pencil"]
+  },
+  {
+    "name": "LowerBrightness",
+    "code": "EC8A",
+    "tags": ["sun", "day"]
+  },
+  {
+    "name": "ScrollUpDown",
+    "code": "EC8F",
+    "tags": ["navigate", "vertical", "move"]
+  },
+  {
+    "name": "Uninstall",
+    "code": "EC91",
+    "tags": ["uninstall", "app", "application"]
+  },
+  {
+    "name": "DateTime",
+    "code": "EC92",
+    "tags": ["planning"]
+  },
+  {
+    "name": "HoloLens",
+    "code": "EC94",
+    "tags": ["augmented", "reality", "mixed", "virtual", "headset"]
+  },
+  {
+    "name": "CloudNotSynced",
+    "code": "EC9C",
+    "tags": ["cloud", "not", "synced", "cancel"]
+  },
+  {
+    "name": "Tiles",
+    "code": "ECA5",
+    "tags": ["grid", "layout", "dashboard", "pattern"]
+  },
+  {
+    "name": "PartyLeader",
+    "code": "ECA7",
+    "tags": ["person", "user", "Badge"]
+  },
+  {
+    "name": "AppIconDefault",
+    "code": "ECAA",
+    "tags": ["application"]
+  },
+  {
+    "name": "Calories",
+    "code": "ECAD",
+    "tags": ["fire"]
+  },
+  {
+    "name": "POI",
+    "code": "ECAF",
+    "tags": ["Point", "Interest", "location", "landmark", "destination", "map"]
+  },
+  {
+    "name": "BandBattery0",
+    "code": "ECB9",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "BandBattery1",
+    "code": "ECBA",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "BandBattery2",
+    "code": "ECBB",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "BandBattery3",
+    "code": "ECBC",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "BandBattery4",
+    "code": "ECBD",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "BandBattery5",
+    "code": "ECBE",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "BandBattery6",
+    "code": "ECBF",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "AddSurfaceHub",
+    "code": "ECC4",
+    "tags": [
+      "+",
+      "device",
+      "physical",
+      "product",
+      "screen",
+      "touch screen",
+      "presentation"
+    ]
+  },
+  {
+    "name": "DevUpdate",
+    "code": "ECC5",
+    "tags": ["arrow", "clock", "time"]
+  },
+  {
+    "name": "Unit",
+    "code": "ECC6",
+    "tags": ["ruler"]
+  },
+  {
+    "name": "AddTo",
+    "code": "ECC8",
+    "tags": ["+", "new", "create"]
+  },
+  {
+    "name": "RemoveFrom",
+    "code": "ECC9",
+    "tags": ["-", "delete"]
+  },
+  {
+    "name": "RadioBtnOff",
+    "code": "ECCA",
+    "tags": ["dot", "circle"]
+  },
+  {
+    "name": "RadioBtnOn",
+    "code": "ECCB",
+    "tags": ["dot", "circle", "selected"]
+  },
+  {
+    "name": "RadioBullet2",
+    "code": "ECCC",
+    "tags": ["dot", "circle"]
+  },
+  {
+    "name": "ExploreContent",
+    "code": "ECCD",
+    "tags": ["+", "discover", "browse", "navigate"]
+  },
+  {
+    "name": "Blocked2",
+    "code": "ECE4",
+    "tags": ["-", "rejected", "ignored", "aborted"]
+  },
+  {
+    "name": "ScrollMode",
+    "code": "ECE7",
+    "tags": ["movement", "vertical", "navigate"]
+  },
+  {
+    "name": "ZoomMode",
+    "code": "ECE8",
+    "tags": ["+", "-", "shrink", "scale"]
+  },
+  {
+    "name": "PanMode",
+    "code": "ECE9",
+    "tags": ["window", "view", "layout", "section"]
+  },
+  {
+    "name": "WiredUSB",
+    "code": "ECF0",
+    "tags": ["USB", "cable", "connection", "port"]
+  },
+  {
+    "name": "WirelessUSB",
+    "code": "ECF1",
+    "tags": ["USB", "bluetooth", "connection", "adapter", "port"]
+  },
+  {
+    "name": "USBSafeConnect",
+    "code": "ECF3",
+    "tags": ["USB", "secure", "connect", "protection"]
+  },
+  {
+    "name": "ActionCenterNotificationMirrored",
+    "code": "ED0C",
+    "tags": ["message", "alert", "reminder", "warning", "update"]
+  },
+  {
+    "name": "ActionCenterMirrored",
+    "code": "ED0D",
+    "tags": ["message", "notification", "chat"]
+  },
+  {
+    "name": "SubscriptionAdd",
+    "code": "ED0E",
+    "tags": ["+"]
+  },
+  {
+    "name": "ResetDevice",
+    "code": "ED10",
+    "tags": [
+      "factoryreset",
+      "reboot",
+      "restore",
+      "restart",
+      "settings",
+      "configuration"
+    ]
+  },
+  {
+    "name": "SubscriptionAddMirrored",
+    "code": "ED11",
+    "tags": ["+"]
+  },
+  {
+    "name": "QRCode",
+    "code": "ED14",
+    "tags": ["scanner", "barcode", "matrix"]
+  },
+  {
+    "name": "Feedback",
+    "code": "ED15",
+    "tags": ["person", "user"]
+  },
+  {
+    "name": "Hide",
+    "code": "ED1A",
+    "tags": ["eye", "password", "conceal", "view", "privacy"]
+  },
+  {
+    "name": "Subtitles",
+    "code": "ED1E",
+    "tags": ["caption", "text", "dialogue", "speech", "language", "cc"]
+  },
+  {
+    "name": "SubtitlesAudio",
+    "code": "ED1F",
+    "tags": ["caption", "text", "dialogue", "speech", "language", "cc"]
+  },
+  {
+    "name": "RestartUpdate2",
+    "code": "ED21",
+    "tags": ["restart", "update", "refresh"]
+  },
+  {
+    "name": "OpenFolderHorizontal",
+    "code": "ED25",
+    "tags": ["collection", "directory", "file", "storage"]
+  },
+  {
+    "name": "CalendarMirrored",
+    "code": "ED28",
+    "tags": ["time", "date", "planning"]
+  },
+  {
+    "name": "MobeSIM",
+    "code": "ED2A",
+    "tags": ["mobile", "network", "cellular", "status"]
+  },
+  {
+    "name": "MobeSIMNoProfile",
+    "code": "ED2B",
+    "tags": ["mobile", "network", "cellular", "status"]
+  },
+  {
+    "name": "MobeSIMLocked",
+    "code": "ED2C",
+    "tags": ["mobile", "network", "cellular", "status"]
+  },
+  {
+    "name": "MobeSIMBusy",
+    "code": "ED2D",
+    "tags": ["mobile", "network", "cellular", "status"]
+  },
+  {
+    "name": "SignalError",
+    "code": "ED2E",
+    "tags": ["x", "SIM", "mobile", "network", "cellular", "status"]
+  },
+  {
+    "name": "StreamingEnterprise",
+    "code": "ED2F",
+    "tags": ["media", "live", "video", "online", "work", "business"]
+  },
+  {
+    "name": "Headphone0",
+    "code": "ED30",
+    "tags": ["audio", "sound", "volume", "device"]
+  },
+  {
+    "name": "Headphone1",
+    "code": "ED31",
+    "tags": ["audio", "sound", "volume", "device"]
+  },
+  {
+    "name": "Headphone2",
+    "code": "ED32",
+    "tags": ["audio", "sound", "volume", "device"]
+  },
+  {
+    "name": "Headphone3",
+    "code": "ED33",
+    "tags": ["audio", "sound", "volume", "device"]
+  },
+  {
+    "name": "Apps",
+    "code": "ED35",
+    "tags": ["applications"]
+  },
+  {
+    "name": "KeyboardBrightness",
+    "code": "ED39",
+    "tags": ["keyboard", "light", "control", "adjust"]
+  },
+  {
+    "name": "KeyboardLowerBrightness",
+    "code": "ED3A",
+    "tags": ["keyboard", "light", "control", "adjust"]
+  },
+  {
+    "name": "SkipBack10",
+    "code": "ED3C",
+    "tags": ["number", "seek", "time", "navigation", "media", "video"]
+  },
+  {
+    "name": "SkipForward30",
+    "code": "ED3D",
+    "tags": ["number", "seek", "time", "navigation", "media", "video"]
+  },
+  {
+    "name": "TreeFolderFolder",
+    "code": "ED41",
+    "tags": ["collection", "directory", "file", "storage"]
+  },
+  {
+    "name": "TreeFolderFolderFill",
+    "code": "ED42",
+    "tags": ["collection", "directory", "file", "storage"]
+  },
+  {
+    "name": "TreeFolderFolderOpen",
+    "code": "ED43",
+    "tags": ["collection", "directory", "file", "storage"]
+  },
+  {
+    "name": "TreeFolderFolderOpenFill",
+    "code": "ED44",
+    "tags": ["collection", "directory", "file", "storage"]
+  },
+  {
+    "name": "MultimediaDMP",
+    "code": "ED47",
+    "tags": ["device", "playback", "streaming", "content", "network"]
+  },
+  {
+    "name": "KeyboardOneHanded",
+    "code": "ED4C",
+    "tags": ["typing", "compact", "mobile", "input", "ergonomic"]
+  },
+  {
+    "name": "Narrator",
+    "code": "ED4D",
+    "tags": [
+      "accessibility",
+      "voice",
+      "audio",
+      "screen",
+      "reader",
+      "text",
+      "assistive"
+    ]
+  },
+  {
+    "name": "EmojiTabPeople",
+    "code": "ED53",
+    "tags": ["face", "expressions", "emotions", "human"]
+  },
+  {
+    "name": "EmojiTabSmilesAnimals",
+    "code": "ED54",
+    "tags": ["face", "smiley", "cute", "pets", "happy"]
+  },
+  {
+    "name": "EmojiTabCelebrationObjects",
+    "code": "ED55",
+    "tags": ["balloon", "party", "objects", "festive", "joy"]
+  },
+  {
+    "name": "EmojiTabFoodPlants",
+    "code": "ED56",
+    "tags": ["pizza", "meals"]
+  },
+  {
+    "name": "EmojiTabTransitPlaces",
+    "code": "ED57",
+    "tags": ["car", "places", "travel", "locations", "journey"]
+  },
+  {
+    "name": "EmojiTabSymbols",
+    "code": "ED58",
+    "tags": ["shapes", "icons", "signs", "patterns"]
+  },
+  {
+    "name": "EmojiTabTextSmiles",
+    "code": "ED59",
+    "tags": ["faces", "emotions", "characters"]
+  },
+  {
+    "name": "EmojiTabFavorites",
+    "code": "ED5A",
+    "tags": ["clock", "saved", "liked", "common", "favourite"]
+  },
+  {
+    "name": "EmojiSwatch",
+    "code": "ED5B",
+    "tags": ["circle", "colors", "colours", "palette", "emoji", "design"]
+  },
+  {
+    "name": "ConnectApp",
+    "code": "ED5C",
+    "tags": ["pair", "devices"]
+  },
+  {
+    "name": "CompanionDeviceFramework",
+    "code": "ED5D",
+    "tags": ["lock", "connection", "integration"]
+  },
+  {
+    "name": "Ruler",
+    "code": "ED5E",
+    "tags": ["measure", "length", "straight", "tool", "precision"]
+  },
+  {
+    "name": "FingerInking",
+    "code": "ED5F",
+    "tags": ["touch", "draw", "handwriting", "ink", "gesture"]
+  },
+  {
+    "name": "StrokeErase",
+    "code": "ED60",
+    "tags": ["delete", "drawing", "line", "correction", "eraser", "rubber"]
+  },
+  {
+    "name": "PointErase",
+    "code": "ED61",
+    "tags": ["remove", "spot", "dot", "edit", "eraser", "rubber"]
+  },
+  {
+    "name": "ClearAllInk",
+    "code": "ED62",
+    "tags": ["reset", "erase", "drawing", "eraser", "rubber"]
+  },
+  {
+    "name": "Pencil",
+    "code": "ED63",
+    "tags": ["write", "draw", "sketch", "tool", "creative"]
+  },
+  {
+    "name": "Marker",
+    "code": "ED64",
+    "tags": ["highlight", "color", "colour", "draw", "ink", "tool"]
+  },
+  {
+    "name": "InkingCaret",
+    "code": "ED65",
+    "tags": ["text", "cursor", "writing"]
+  },
+  {
+    "name": "InkingColorOutline",
+    "code": "ED66",
+    "tags": ["circle", "border", "outline", "draw", "colour"]
+  },
+  {
+    "name": "InkingColorFill",
+    "code": "ED67",
+    "tags": ["circle", "ink", "paint", "design", "colour"]
+  },
+  {
+    "name": "HardDrive",
+    "code": "EDA2",
+    "tags": ["storage", "disk", "data", "backup", "memory"]
+  },
+  {
+    "name": "NetworkAdapter",
+    "code": "EDA3",
+    "tags": [
+      "connection",
+      "Wifi",
+      "Ethernet",
+      "internet",
+      "device",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "Touchscreen",
+    "code": "EDA4",
+    "tags": ["display", "interactive", "tablet"]
+  },
+  {
+    "name": "NetworkPrinter",
+    "code": "EDA5",
+    "tags": ["print", "wireless", "office", "device"]
+  },
+  {
+    "name": "CloudPrinter",
+    "code": "EDA6",
+    "tags": ["online", "remote", "document"]
+  },
+  {
+    "name": "KeyboardShortcut",
+    "code": "EDA7",
+    "tags": ["keys", "command"]
+  },
+  {
+    "name": "BrushSize",
+    "code": "EDA8",
+    "tags": ["draw", "tool", "paint", "editing"]
+  },
+  {
+    "name": "NarratorForward",
+    "code": "EDA9",
+    "tags": [
+      "accessibility",
+      "voice",
+      "audio",
+      "screen",
+      "reader",
+      "text",
+      "assistive"
+    ]
+  },
+  {
+    "name": "NarratorForwardMirrored",
+    "code": "EDAA",
+    "tags": [
+      "accessibility",
+      "voice",
+      "audio",
+      "screen",
+      "reader",
+      "text",
+      "assistive"
+    ]
+  },
+  {
+    "name": "SyncBadge12",
+    "code": "EDAB",
+    "tags": ["arrow", "update", "refresh", "sync", "refresh"]
+  },
+  {
+    "name": "RingerBadge12",
+    "code": "EDAC",
+    "tags": ["bell", "notification", "alert"]
+  },
+  {
+    "name": "AsteriskBadge12",
+    "code": "EDAD",
+    "tags": ["*", "star", "symbol", "wildcard", "mark", "notation"]
+  },
+  {
+    "name": "ErrorBadge12",
+    "code": "EDAE",
+    "tags": ["x", "warning", "alert", "problem", "notification"]
+  },
+  {
+    "name": "CircleRingBadge12",
+    "code": "EDAF",
+    "tags": ["shape", "geometry"]
+  },
+  {
+    "name": "CircleFillBadge12",
+    "code": "EDB0",
+    "tags": ["shape", "geometry"]
+  },
+  {
+    "name": "ImportantBadge12",
+    "code": "EDB1",
+    "tags": ["!", "priority", "highlight", "urgent", "attention", "critical"]
+  },
+  {
+    "name": "MailBadge12",
+    "code": "EDB3",
+    "tags": ["envelope", "email", "delivery", "message", "letter"]
+  },
+  {
+    "name": "PauseBadge12",
+    "code": "EDB4",
+    "tags": ["control", "playback", "freeze"]
+  },
+  {
+    "name": "PlayBadge12",
+    "code": "EDB5",
+    "tags": ["control", "playback", "start", "begin"]
+  },
+  {
+    "name": "PenWorkspace",
+    "code": "EDC6",
+    "tags": ["inking", "drawing", "stylus", "workspace"]
+  },
+  {
+    "name": "CaretLeft8",
+    "code": "EDD5",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "CaretRight8",
+    "code": "EDD6",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "CaretUp8",
+    "code": "EDD7",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "CaretDown8",
+    "code": "EDD8",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "CaretLeftSolid8",
+    "code": "EDD9",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "CaretRightSolid8",
+    "code": "EDDA",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "CaretUpSolid8",
+    "code": "EDDB",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "CaretDownSolid8",
+    "code": "EDDC",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "Strikethrough",
+    "code": "EDE0",
+    "tags": ["strikethrough", "text", "font"]
+  },
+  {
+    "name": "Export",
+    "code": "EDE1",
+    "tags": ["arrow", "share", "save", "transfer", "download", "output"]
+  },
+  {
+    "name": "ExportMirrored",
+    "code": "EDE2",
+    "tags": ["arrow", "share", "save", "transfer", "download", "output"]
+  },
+  {
+    "name": "ButtonMenu",
+    "code": "EDE3",
+    "tags": ["navigation", "hamburger", "line", "three", "options"]
+  },
+  {
+    "name": "CloudSearch",
+    "code": "EDE4",
+    "tags": [
+      "data",
+      "online",
+      "storage",
+      "magnifying glass",
+      "zoom",
+      "inspect",
+      "review"
+    ]
+  },
+  {
+    "name": "PinyinIMELogo",
+    "code": "EDE5",
+    "tags": ["pinyin", "ime", "logo"]
+  },
+  {
+    "name": "CalligraphyPen",
+    "code": "EDFB",
+    "tags": ["writing", "ink", "art", "design", "brush", "stylus"]
+  },
+  {
+    "name": "ReplyMirrored",
+    "code": "EE35",
+    "tags": ["arrow", "respond", "answer", "return"]
+  },
+  {
+    "name": "LockscreenDesktop",
+    "code": "EE3F",
+    "tags": ["desktop", "security", "privacy"]
+  },
+  {
+    "name": "TaskViewSettings",
+    "code": "EE40",
+    "tags": ["multitasking", "management", "configuration"]
+  },
+  {
+    "name": "FullHiraganaPrivateMode",
+    "code": "EE41",
+    "tags": ["full", "hiragana", "private", "mode", "shield"]
+  },
+  {
+    "name": "FullKatakanaPrivateMode",
+    "code": "EE42",
+    "tags": ["full", "katakana", "private", "mode", "shield"]
+  },
+  {
+    "name": "HalfAlphaPrivateMode",
+    "code": "EE43",
+    "tags": ["half", "alpha", "private", "mode", "shield"]
+  },
+  {
+    "name": "HalfKatakanaPrivateMode",
+    "code": "EE44",
+    "tags": ["half", "katakana", "private", "mode", "shield"]
+  },
+  {
+    "name": "FullAlphaPrivateMode",
+    "code": "EE45",
+    "tags": ["full", "alpha", "private", "mode", "shield"]
+  },
+  {
+    "name": "MiniExpand2Mirrored",
+    "code": "EE47",
+    "tags": ["maximize", "maximise", "view", "minimize", "minimise", "document"]
+  },
+  {
+    "name": "MiniContract2Mirrored",
+    "code": "EE49",
+    "tags": ["collapse", "view", "minimize", "minimise", "document"]
+  },
+  {
+    "name": "Play36",
+    "code": "EE4A",
+    "tags": ["control", "playback", "start", "begin"]
+  },
+  {
+    "name": "PenPalette",
+    "code": "EE56",
+    "tags": ["color", "colour", "drawing", "art"]
+  },
+  {
+    "name": "GuestUser",
+    "code": "EE57",
+    "tags": ["person", "login"]
+  },
+  {
+    "name": "SettingsBattery",
+    "code": "EE63",
+    "tags": ["power", "charge", "configuration"]
+  },
+  {
+    "name": "TaskbarPhone",
+    "code": "EE64",
+    "tags": ["mobile", "connect", "device"]
+  },
+  {
+    "name": "LockScreenGlance",
+    "code": "EE65",
+    "tags": ["display", "quickview", "preview", "eye"]
+  },
+  {
+    "name": "GenericScan",
+    "code": "EE6F",
+    "tags": ["device", "document", "scanner"]
+  },
+  {
+    "name": "ImageExport",
+    "code": "EE71",
+    "tags": ["picture", "share", "save"]
+  },
+  {
+    "name": "WifiEthernet",
+    "code": "EE77",
+    "tags": ["network", "connection", "internet", "wlan", "lan"]
+  },
+  {
+    "name": "ActionCenterQuiet",
+    "code": "EE79",
+    "tags": ["night", "moon"]
+  },
+  {
+    "name": "ActionCenterQuietNotification",
+    "code": "EE7A",
+    "tags": ["night", "moon"]
+  },
+  {
+    "name": "FIDOPasskey",
+    "code": "EE7E",
+    "tags": ["fido", "passkey"]
+  },
+  {
+    "name": "TrackersMirrored",
+    "code": "EE92",
+    "tags": ["check", "monitor", "progress", "list"]
+  },
+  {
+    "name": "DateTimeMirrored",
+    "code": "EE93",
+    "tags": ["clock", "planning"]
+  },
+  {
+    "name": "Wheel",
+    "code": "EE94",
+    "tags": ["wheel", "database", "circle"]
+  },
+  {
+    "name": "StopSolid",
+    "code": "EE95",
+    "tags": ["stop", "solid", "square", "rectangle", "filled"]
+  },
+  {
+    "name": "RAM",
+    "code": "EEA0",
+    "tags": ["ram", "memory", "device"]
+  },
+  {
+    "name": "CPU",
+    "code": "EEA1",
+    "tags": ["cpu", "processor"]
+  },
+  {
+    "name": "VirtualMachineGroup",
+    "code": "EEA3",
+    "tags": ["cloud", "computing"]
+  },
+  {
+    "name": "ButtonView2",
+    "code": "EECA",
+    "tags": ["interface", "UI", "toggle"]
+  },
+  {
+    "name": "PenWorkspaceMirrored",
+    "code": "EF15",
+    "tags": ["inking", "drawing", "stylus", "workspace"]
+  },
+  {
+    "name": "PenPaletteMirrored",
+    "code": "EF16",
+    "tags": ["color", "colour", "drawing", "art"]
+  },
+  {
+    "name": "StrokeEraseMirrored",
+    "code": "EF17",
+    "tags": ["delete", "drawing", "line", "correction", "eraser", "rubber"]
+  },
+  {
+    "name": "PointEraseMirrored",
+    "code": "EF18",
+    "tags": ["remove", "spot", "dot", "edit", "eraser", "rubber"]
+  },
+  {
+    "name": "ClearAllInkMirrored",
+    "code": "EF19",
+    "tags": ["reset", "erase", "drawing", "eraser", "rubber"]
+  },
+  {
+    "name": "BackgroundToggle",
+    "code": "EF1F",
+    "tags": ["switch", "mode", "settings", "configuration"]
+  },
+  {
+    "name": "Marquee",
+    "code": "EF20",
+    "tags": ["capture", "screenshot", "screen", "snapshot", "image"]
+  },
+  {
+    "name": "ChromeCloseContrast",
+    "code": "EF2C",
+    "tags": ["x", "exit", "cancel", "shut", "dismiss"]
+  },
+  {
+    "name": "ChromeMinimizeContrast",
+    "code": "EF2D",
+    "tags": ["-", "window", "shrink", "small", "collapse", "resize", "minimise"]
+  },
+  {
+    "name": "ChromeMaximizeContrast",
+    "code": "EF2E",
+    "tags": [
+      "window",
+      "expand",
+      "full screen",
+      "enlarge",
+      "width",
+      "height",
+      "resize",
+      "fill",
+      "fit",
+      "maximise"
+    ]
+  },
+  {
+    "name": "ChromeRestoreContrast",
+    "code": "EF2F",
+    "tags": ["window", "resize", "default", "revert"]
+  },
+  {
+    "name": "TrafficLight",
+    "code": "EF31",
+    "tags": ["signal", "control", "stop", "road"]
+  },
+  {
+    "name": "Replay",
+    "code": "EF3B",
+    "tags": ["arrow", "repeat"]
+  },
+  {
+    "name": "Eyedropper",
+    "code": "EF3C",
+    "tags": ["color", "colour", "picker", "sample", "paint", "tool"]
+  },
+  {
+    "name": "LineDisplay",
+    "code": "EF3D",
+    "tags": [
+      "screen",
+      "output",
+      "visual",
+      "price",
+      "checkout",
+      "transaction",
+      "purchase",
+      "receipt"
+    ]
+  },
+  {
+    "name": "PINPad",
+    "code": "EF3E",
+    "tags": ["payment", "transaction", "security", "card"]
+  },
+  {
+    "name": "SignatureCapture",
+    "code": "EF3F",
+    "tags": ["authentication", "verification", "agreement", "document"]
+  },
+  {
+    "name": "ChipCardCreditCardReader",
+    "code": "EF40",
+    "tags": ["payment", "transaction", "secure", "banking"]
+  },
+  {
+    "name": "MarketDown",
+    "code": "EF42",
+    "tags": ["arrow", "decrease", "decline", "fall", "stock"]
+  },
+  {
+    "name": "PlayerSettings",
+    "code": "EF58",
+    "tags": ["person", "user", "configuration"]
+  },
+  {
+    "name": "TextEdit",
+    "code": "EF60",
+    "tags": ["text", "edit", "font"]
+  },
+  {
+    "name": "LandscapeOrientation",
+    "code": "EF6B",
+    "tags": ["screen", "display", "view", "horizontal", "wide"]
+  },
+  {
+    "name": "Flow",
+    "code": "EF90",
+    "tags": [
+      "movement",
+      "stream",
+      "direction",
+      "process",
+      "continuity",
+      "sequence",
+      "fluid"
+    ]
+  },
+  {
+    "name": "Touchpad",
+    "code": "EFA5",
+    "tags": [
+      "input",
+      "gesture",
+      "control",
+      "navigation",
+      "interface",
+      "trackpad",
+      "device"
+    ]
+  },
+  {
+    "name": "Speech",
+    "code": "EFA9",
+    "tags": ["person", "user", "audio", "talking"]
+  },
+  {
+    "name": "AppIconDefaultAdd",
+    "code": "EFDA",
+    "tags": ["app", "icon", "default", "add", "application"]
+  },
+  {
+    "name": "CRMScheduleReports",
+    "code": "EFFF",
+    "tags": ["crm", "schedule", "reports"]
+  },
+  {
+    "name": "KnowledgeArticle",
+    "code": "F000",
+    "tags": ["page", "document"]
+  },
+  {
+    "name": "Relationship",
+    "code": "F003",
+    "tags": [
+      "data",
+      "link",
+      "connection",
+      "association",
+      "schema",
+      "model",
+      "structure",
+      "dependency"
+    ]
+  },
+  {
+    "name": "ZipFolder",
+    "code": "F012",
+    "tags": [
+      "compress",
+      "archive",
+      "zip",
+      "package",
+      "file",
+      "storage",
+      "extract"
+    ]
+  },
+  {
+    "name": "PortraitLight",
+    "code": "F06C",
+    "tags": ["portrait", "light", "filter", "photo", "video"]
+  },
+  {
+    "name": "DefaultAPN",
+    "code": "F080",
+    "tags": [
+      "network",
+      "settings",
+      "connection",
+      "mobile",
+      "provider",
+      "internet",
+      "configuration"
+    ]
+  },
+  {
+    "name": "UserAPN",
+    "code": "F081",
+    "tags": [
+      "person",
+      "network",
+      "settings",
+      "connection",
+      "mobile",
+      "provider",
+      "internet",
+      "configuration"
+    ]
+  },
+  {
+    "name": "DoublePinyin",
+    "code": "F085",
+    "tags": ["alphabet", "translation"]
+  },
+  {
+    "name": "BlueLight",
+    "code": "F08C",
+    "tags": ["brightness", "sun", "dark"]
+  },
+  {
+    "name": "CaretSolidLeft",
+    "code": "F08D",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "CaretSolidDown",
+    "code": "F08E",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "CaretSolidRight",
+    "code": "F08F",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "CaretSolidUp",
+    "code": "F090",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "ButtonA",
+    "code": "F093",
+    "tags": ["button", "a", "controller", "xbox"]
+  },
+  {
+    "name": "ButtonB",
+    "code": "F094",
+    "tags": ["button", "b", "controller", "xbox"]
+  },
+  {
+    "name": "ButtonY",
+    "code": "F095",
+    "tags": ["button", "y", "controller", "xbox"]
+  },
+  {
+    "name": "ButtonX",
+    "code": "F096",
+    "tags": ["button x", "controller", "xbox"]
+  },
+  {
+    "name": "ArrowUp8",
+    "code": "F0AD",
+    "tags": ["arrow", "up"]
+  },
+  {
+    "name": "ArrowDown8",
+    "code": "F0AE",
+    "tags": ["arrow", "down"]
+  },
+  {
+    "name": "ArrowRight8",
+    "code": "F0AF",
+    "tags": ["arrow", "right"]
+  },
+  {
+    "name": "ArrowLeft8",
+    "code": "F0B0",
+    "tags": ["arrow", "left"]
+  },
+  {
+    "name": "QuarentinedItems",
+    "code": "F0B2",
+    "tags": [
+      "security",
+      "protection",
+      "virus",
+      "malware",
+      "threat",
+      "files",
+      "safety"
+    ]
+  },
+  {
+    "name": "QuarentinedItemsMirrored",
+    "code": "F0B3",
+    "tags": [
+      "security",
+      "protection",
+      "virus",
+      "malware",
+      "threat",
+      "files",
+      "safety"
+    ]
+  },
+  {
+    "name": "Protractor",
+    "code": "F0B4",
+    "tags": ["measurement", "angle", "geometry", "tool", "math"]
+  },
+  {
+    "name": "ChecklistMirrored",
+    "code": "F0B5",
+    "tags": ["tasks", "items", "organize", "progress", "completion"]
+  },
+  {
+    "name": "StatusCircle7",
+    "code": "F0B6",
+    "tags": ["indicator", "circle", "check", "signal"]
+  },
+  {
+    "name": "StatusCheckmark7",
+    "code": "F0B7",
+    "tags": [
+      "verification",
+      "confirmation",
+      "success",
+      "approval",
+      "completed",
+      "done"
+    ]
+  },
+  {
+    "name": "StatusErrorCircle7",
+    "code": "F0B8",
+    "tags": ["x", "problem", "failure", "alert"]
+  },
+  {
+    "name": "Connected",
+    "code": "F0B9",
+    "tags": [
+      "network",
+      "connection",
+      "online",
+      "linked",
+      "paired",
+      "access",
+      "communication",
+      "status"
+    ]
+  },
+  {
+    "name": "PencilFill",
+    "code": "F0C6",
+    "tags": ["write", "draw", "sketch", "tool", "creative"]
+  },
+  {
+    "name": "CalligraphyFill",
+    "code": "F0C7",
+    "tags": ["writing", "ink", "pen", "art", "design", "brush", "stylus"]
+  },
+  {
+    "name": "QuarterStarLeft",
+    "code": "F0CA",
+    "tags": ["rating", "score", "evaluation", "feedback", "review"]
+  },
+  {
+    "name": "QuarterStarRight",
+    "code": "F0CB",
+    "tags": ["rating", "score", "evaluation", "feedback", "review"]
+  },
+  {
+    "name": "ThreeQuarterStarLeft",
+    "code": "F0CC",
+    "tags": ["rating", "score", "evaluation", "feedback", "review"]
+  },
+  {
+    "name": "ThreeQuarterStarRight",
+    "code": "F0CD",
+    "tags": ["rating", "score", "evaluation", "feedback", "review"]
+  },
+  {
+    "name": "QuietHoursBadge12",
+    "code": "F0CE",
+    "tags": ["moon", "night"]
+  },
+  {
+    "name": "BackMirrored",
+    "code": "F0D2",
+    "tags": ["arrow", "previous", "return", "left", "rewind"]
+  },
+  {
+    "name": "ForwardMirrored",
+    "code": "F0D3",
+    "tags": ["arrow", "next", "send", "right", "proceed"]
+  },
+  {
+    "name": "ChromeBackContrast",
+    "code": "F0D5",
+    "tags": ["arrow", "back", "navigate", "browser"]
+  },
+  {
+    "name": "ChromeBackContrastMirrored",
+    "code": "F0D6",
+    "tags": ["arrow", "back", "navigate", "browser"]
+  },
+  {
+    "name": "ChromeBackToWindowContrast",
+    "code": "F0D7",
+    "tags": ["arrow", "back", "navigate", "browser"]
+  },
+  {
+    "name": "ChromeFullScreenContrast",
+    "code": "F0D8",
+    "tags": ["arrow", "expand", "maximize", "maximise", "window", "view"]
+  },
+  {
+    "name": "GridView",
+    "code": "F0E2",
+    "tags": [
+      "layout",
+      "design",
+      "display",
+      "structure",
+      "applications",
+      "menu",
+      "apps",
+      "programs"
+    ]
+  },
+  {
+    "name": "ClipboardList",
+    "code": "F0E3",
+    "tags": ["copy", "paste", "data", "items", "records"]
+  },
+  {
+    "name": "ClipboardListMirrored",
+    "code": "F0E4",
+    "tags": ["copy", "paste", "data", "items", "records"]
+  },
+  {
+    "name": "OutlineQuarterStarLeft",
+    "code": "F0E5",
+    "tags": ["rating", "score", "evaluation", "feedback", "review"]
+  },
+  {
+    "name": "OutlineQuarterStarRight",
+    "code": "F0E6",
+    "tags": ["rating", "score", "evaluation", "feedback", "review"]
+  },
+  {
+    "name": "OutlineHalfStarLeft",
+    "code": "F0E7",
+    "tags": ["rating", "score", "evaluation", "feedback", "review"]
+  },
+  {
+    "name": "OutlineHalfStarRight",
+    "code": "F0E8",
+    "tags": ["rating", "score", "evaluation", "feedback", "review"]
+  },
+  {
+    "name": "OutlineThreeQuarterStarLeft",
+    "code": "F0E9",
+    "tags": ["rating", "score", "evaluation", "feedback", "review"]
+  },
+  {
+    "name": "OutlineThreeQuarterStarRight",
+    "code": "F0EA",
+    "tags": ["rating", "score", "evaluation", "feedback", "review"]
+  },
+  {
+    "name": "SpatialVolume0",
+    "code": "F0EB",
+    "tags": ["volume", "sound", "audio", "mute"]
+  },
+  {
+    "name": "SpatialVolume1",
+    "code": "F0EC",
+    "tags": ["volume", "sound", "audio", "low"]
+  },
+  {
+    "name": "SpatialVolume2",
+    "code": "F0ED",
+    "tags": ["volume", "sound", "audio", "medium"]
+  },
+  {
+    "name": "SpatialVolume3",
+    "code": "F0EE",
+    "tags": ["volume", "sound", "audio", "hight"]
+  },
+  {
+    "name": "ApplicationGuard",
+    "code": "F0EF",
+    "tags": ["defender", "shield", "security", "protection", "safety"]
+  },
+  {
+    "name": "ProjectToDeviceSettings",
+    "code": "F0F6",
+    "tags": ["project", "cast", "device", "display", "settings", "wireless"]
+  },
+  {
+    "name": "OutlineStarLeftHalf",
+    "code": "F0F7",
+    "tags": ["rating", "score", "evaluation", "feedback", "review"]
+  },
+  {
+    "name": "OutlineStarRightHalf",
+    "code": "F0F8",
+    "tags": ["rating", "score", "evaluation", "feedback", "review"]
+  },
+  {
+    "name": "ChromeAnnotateContrast",
+    "code": "F0F9",
+    "tags": ["rating", "score", "evaluation", "feedback", "review"]
+  },
+  {
+    "name": "DefenderBadge12",
+    "code": "F0FB",
+    "tags": ["shield", "security", "protection", "safety"]
+  },
+  {
+    "name": "DetachablePC",
+    "code": "F103",
+    "tags": ["device", "laptop", "tablet", "removable", "portable", "screen"]
+  },
+  {
+    "name": "LeftStick",
+    "code": "F108",
+    "tags": [
+      "controller",
+      "gamepad",
+      "joystick",
+      "input",
+      "navigation",
+      "buttons",
+      "gaming"
+    ]
+  },
+  {
+    "name": "RightStick",
+    "code": "F109",
+    "tags": [
+      "controller",
+      "gamepad",
+      "joystick",
+      "input",
+      "navigation",
+      "buttons",
+      "gaming"
+    ]
+  },
+  {
+    "name": "TriggerLeft",
+    "code": "F10A",
+    "tags": [
+      "controller",
+      "gamepad",
+      "joystick",
+      "input",
+      "navigation",
+      "buttons",
+      "gaming"
+    ]
+  },
+  {
+    "name": "TriggerRight",
+    "code": "F10B",
+    "tags": [
+      "controller",
+      "gamepad",
+      "joystick",
+      "input",
+      "navigation",
+      "buttons",
+      "gaming"
+    ]
+  },
+  {
+    "name": "BumperLeft",
+    "code": "F10C",
+    "tags": [
+      "controller",
+      "gamepad",
+      "joystick",
+      "input",
+      "navigation",
+      "buttons",
+      "gaming"
+    ]
+  },
+  {
+    "name": "BumperRight",
+    "code": "F10D",
+    "tags": [
+      "controller",
+      "gamepad",
+      "joystick",
+      "input",
+      "navigation",
+      "buttons",
+      "gaming"
+    ]
+  },
+  {
+    "name": "Dpad",
+    "code": "F10E",
+    "tags": [
+      "controller",
+      "gamepad",
+      "joystick",
+      "input",
+      "navigation",
+      "buttons",
+      "gaming"
+    ]
+  },
+  {
+    "name": "EnglishPunctuation",
+    "code": "F110",
+    "tags": ["symbol", "character", "keyboard"]
+  },
+  {
+    "name": "ChinesePunctuation",
+    "code": "F111",
+    "tags": ["symbol", "character", "keyboard"]
+  },
+  {
+    "name": "ReadOutLoud",
+    "code": "F112",
+    "tags": ["read", "out", "loud"]
+  },
+  {
+    "name": "ProjectToDevice",
+    "code": "F117",
+    "tags": ["project", "device", "share", "screen"]
+  },
+  {
+    "name": "HMD",
+    "code": "F119",
+    "tags": ["headset", "VR", "virtual", "display", "device"]
+  },
+  {
+    "name": "CtrlSpatialRight",
+    "code": "F11B",
+    "tags": ["ctrl", "spatial", "right", "controller"]
+  },
+  {
+    "name": "TaskManagerApp",
+    "code": "F120",
+    "tags": ["task", "manager", "app", "performance"]
+  },
+  {
+    "name": "PaginationDotOutline10",
+    "code": "F126",
+    "tags": ["circle"]
+  },
+  {
+    "name": "PaginationDotSolid10",
+    "code": "F127",
+    "tags": ["circle"]
+  },
+  {
+    "name": "StrokeErase2",
+    "code": "F128",
+    "tags": ["delete", "drawing", "line", "correction", "eraser", "rubber"]
+  },
+  {
+    "name": "SmallErase",
+    "code": "F129",
+    "tags": ["delete", "drawing", "correction", "eraser", "rubber"]
+  },
+  {
+    "name": "LargeErase",
+    "code": "F12A",
+    "tags": ["delete", "drawing", "correction", "eraser", "rubber"]
+  },
+  {
+    "name": "FolderHorizontal",
+    "code": "F12B",
+    "tags": ["collection", "directory", "file", "storage"]
+  },
+  {
+    "name": "MicrophoneListening",
+    "code": "F12E",
+    "tags": ["audio", "active", "sound", "enabled", "recording"]
+  },
+  {
+    "name": "StatusExclamationCircle7",
+    "code": "F12F",
+    "tags": ["!", "indicator", "progress", "caution", "attention"]
+  },
+  {
+    "name": "Video360",
+    "code": "F131",
+    "tags": ["immersive", "VR", "panorama"]
+  },
+  {
+    "name": "GiftboxOpen",
+    "code": "F133",
+    "tags": ["present", "unpack"]
+  },
+  {
+    "name": "StatusCircleOuter",
+    "code": "F136",
+    "tags": ["status", "circle", "outer", "filled"]
+  },
+  {
+    "name": "StatusCircleInner",
+    "code": "F137",
+    "tags": ["status", "circle", "inner", "filled"]
+  },
+  {
+    "name": "StatusCircleRing",
+    "code": "F138",
+    "tags": ["status", "circle", "ring"]
+  },
+  {
+    "name": "StatusTriangleOuter",
+    "code": "F139",
+    "tags": ["status", "triangle", "outer", "filled"]
+  },
+  {
+    "name": "StatusTriangleInner",
+    "code": "F13A",
+    "tags": ["status", "triangle", "inner", "filled"]
+  },
+  {
+    "name": "StatusTriangleExclamation",
+    "code": "F13B",
+    "tags": ["!", "indicator", "progress", "caution", "attention"]
+  },
+  {
+    "name": "StatusCircleExclamation",
+    "code": "F13C",
+    "tags": ["!", "indicator", "progress", "caution", "attention"]
+  },
+  {
+    "name": "StatusCircleErrorX",
+    "code": "F13D",
+    "tags": ["x", "problem", "failure", "alert"]
+  },
+  {
+    "name": "StatusCircleCheckmark",
+    "code": "F13E",
+    "tags": [
+      "verification",
+      "confirmation",
+      "success",
+      "approval",
+      "completed",
+      "done"
+    ]
+  },
+  {
+    "name": "StatusCircleInfo",
+    "code": "F13F",
+    "tags": ["information", "details", "content"]
+  },
+  {
+    "name": "StatusCircleBlock",
+    "code": "F140",
+    "tags": ["restrict", "stop", "cancel", "end"]
+  },
+  {
+    "name": "StatusCircleBlock2",
+    "code": "F141",
+    "tags": ["restrict"]
+  },
+  {
+    "name": "StatusCircleQuestionMark",
+    "code": "F142",
+    "tags": ["?", "help", "support", "guide", "assistance", "info"]
+  },
+  {
+    "name": "StatusCircleSync",
+    "code": "F143",
+    "tags": ["arrow"]
+  },
+  {
+    "name": "Dial1",
+    "code": "F146",
+    "tags": ["number"]
+  },
+  {
+    "name": "Dial2",
+    "code": "F147",
+    "tags": ["number"]
+  },
+  {
+    "name": "Dial3",
+    "code": "F148",
+    "tags": ["number"]
+  },
+  {
+    "name": "Dial4",
+    "code": "F149",
+    "tags": ["number"]
+  },
+  {
+    "name": "Dial5",
+    "code": "F14A",
+    "tags": ["number"]
+  },
+  {
+    "name": "Dial6",
+    "code": "F14B",
+    "tags": ["number"]
+  },
+  {
+    "name": "Dial7",
+    "code": "F14C",
+    "tags": ["number"]
+  },
+  {
+    "name": "Dial8",
+    "code": "F14D",
+    "tags": ["number"]
+  },
+  {
+    "name": "Dial9",
+    "code": "F14E",
+    "tags": ["number"]
+  },
+  {
+    "name": "Dial10",
+    "code": "F14F",
+    "tags": ["number"]
+  },
+  {
+    "name": "Dial11",
+    "code": "F150",
+    "tags": ["number"]
+  },
+  {
+    "name": "Dial12",
+    "code": "F151",
+    "tags": ["number"]
+  },
+  {
+    "name": "Dial13",
+    "code": "F152",
+    "tags": ["number"]
+  },
+  {
+    "name": "Dial14",
+    "code": "F153",
+    "tags": ["number"]
+  },
+  {
+    "name": "Dial15",
+    "code": "F154",
+    "tags": ["number"]
+  },
+  {
+    "name": "Dial16",
+    "code": "F155",
+    "tags": ["number"]
+  },
+  {
+    "name": "DialShape1",
+    "code": "F156",
+    "tags": ["stack", "overlap", "levels", "structure"]
+  },
+  {
+    "name": "DialShape2",
+    "code": "F157",
+    "tags": ["pyramid", "3D", "geometry", "structure"]
+  },
+  {
+    "name": "DialShape3",
+    "code": "F158",
+    "tags": ["cube", "3D", "geometry", "block"]
+  },
+  {
+    "name": "DialShape4",
+    "code": "F159",
+    "tags": ["octahedron", "3D", "geometry", "shape", "polygon"]
+  },
+  {
+    "name": "ClosedCaptionsInternational",
+    "code": "F15F",
+    "tags": ["text", "dialogue", "speech", "language", "cc", "subtitles"]
+  },
+  {
+    "name": "TollSolid",
+    "code": "F161",
+    "tags": ["payment", "road", "fee", "bridge"]
+  },
+  {
+    "name": "TrafficCongestionSolid",
+    "code": "F163",
+    "tags": ["car", "jam", "road", "delay"]
+  },
+  {
+    "name": "ExploreContentSingle",
+    "code": "F164",
+    "tags": ["+", "discover", "browse", "navigate"]
+  },
+  {
+    "name": "CollapseContent",
+    "code": "F165",
+    "tags": ["-", "shrink", "small", "hide", "resize"]
+  },
+  {
+    "name": "CollapseContentSingle",
+    "code": "F166",
+    "tags": ["-", "shrink", "small", "hide", "resize"]
+  },
+  {
+    "name": "InfoSolid",
+    "code": "F167",
+    "tags": ["information", "details", "content"]
+  },
+  {
+    "name": "GroupList",
+    "code": "F168",
+    "tags": ["items", "collection", "organization"]
+  },
+  {
+    "name": "CaretBottomRightSolidCenter8",
+    "code": "F169",
+    "tags": ["triangle"]
+  },
+  {
+    "name": "ProgressRingDots",
+    "code": "F16A",
+    "tags": ["loading", "indicator", "status", "waiting"]
+  },
+  {
+    "name": "Checkbox14",
+    "code": "F16B",
+    "tags": ["selection", "check", "checkmark"]
+  },
+  {
+    "name": "CheckboxComposite14",
+    "code": "F16C",
+    "tags": ["selection", "check", "checkmark"]
+  },
+  {
+    "name": "CheckboxIndeterminateCombo14",
+    "code": "F16D",
+    "tags": ["selection", "check", "checkmark"]
+  },
+  {
+    "name": "CheckboxIndeterminateCombo",
+    "code": "F16E",
+    "tags": ["selection", "check", "checkmark"]
+  },
+  {
+    "name": "StatusPause7",
+    "code": "F175",
+    "tags": ["halted", "interrupted", "delay", "standby"]
+  },
+  {
+    "name": "CharacterAppearance",
+    "code": "F17F",
+    "tags": ["font", "style", "text", "lettering", "typography"]
+  },
+  {
+    "name": "Lexicon",
+    "code": "F180",
+    "tags": ["person", "user", "book"]
+  },
+  {
+    "name": "ScreenTime",
+    "code": "F182",
+    "tags": ["clock", "monitor", "usage", "device"]
+  },
+  {
+    "name": "HeadlessDevice",
+    "code": "F191",
+    "tags": ["server", "device", "remote", "management", "network"]
+  },
+  {
+    "name": "NetworkSharing",
+    "code": "F193",
+    "tags": ["printer", "folder", "connection"]
+  },
+  {
+    "name": "Beaker",
+    "code": "F196",
+    "tags": ["beaker", "test", "experiment", "lab"]
+  },
+  {
+    "name": "EyeGaze",
+    "code": "F19D",
+    "tags": ["focus", "tracking", "vision"]
+  },
+  {
+    "name": "ToggleLeft",
+    "code": "F19E",
+    "tags": ["switch", "off", "inactive"]
+  },
+  {
+    "name": "ToggleRight",
+    "code": "F19F",
+    "tags": ["switch", "off", "inactive"]
+  },
+  {
+    "name": "WindowsInsider",
+    "code": "F1AD",
+    "tags": ["program", "beta", "preview"]
+  },
+  {
+    "name": "PowerButtonUpdate2",
+    "code": "F1B1",
+    "tags": ["power", "button", "update", "shutdown"]
+  },
+  {
+    "name": "ChromeSwitch",
+    "code": "F1CB",
+    "tags": ["arrow", "change", "swap", "toggle", "shift", "alternate"]
+  },
+  {
+    "name": "ChromeSwitchContast",
+    "code": "F1CC",
+    "tags": ["arrow", "change", "swap", "toggle", "shift", "alternate"]
+  },
+  {
+    "name": "StatusCheckmark",
+    "code": "F1D8",
+    "tags": [
+      "verification",
+      "confirmation",
+      "success",
+      "approval",
+      "completed",
+      "done"
+    ]
+  },
+  {
+    "name": "StatusCheckmarkLeft",
+    "code": "F1D9",
+    "tags": [
+      "verification",
+      "confirmation",
+      "success",
+      "approval",
+      "completed",
+      "done"
+    ]
+  },
+  {
+    "name": "MobQuietHoursSolid",
+    "code": "F1DB",
+    "tags": [
+      "quiet hours",
+      "focus",
+      "do not disturb",
+      "moon",
+      "night",
+      "mobile"
+    ]
+  },
+  {
+    "name": "LeafTwo",
+    "code": "F1E8",
+    "tags": ["leaf", "energy", "battery"]
+  },
+  {
+    "name": "KeyboardLeftAligned",
+    "code": "F20C",
+    "tags": ["position", "layout", "left-align", "design"]
+  },
+  {
+    "name": "KeyboardRightAligned",
+    "code": "F20D",
+    "tags": ["position", "layout", "right-align", "design"]
+  },
+  {
+    "name": "KeyboardSettings",
+    "code": "F210",
+    "tags": [
+      "preferences",
+      "adjust",
+      "controls",
+      "configuration",
+      "customization",
+      "configuration"
+    ]
+  },
+  {
+    "name": "NetworkPhysical",
+    "code": "F211",
+    "tags": ["connection", "hardware", "cable", "data", "wireless"]
+  },
+  {
+    "name": "IOT",
+    "code": "F22C",
+    "tags": [
+      "internet",
+      "devices",
+      "network",
+      "automation",
+      "sensors",
+      "connectivity",
+      "smart",
+      "chemical",
+      "formaldehyde"
+    ]
+  },
+  {
+    "name": "UnknownMirrored",
+    "code": "F22E",
+    "tags": ["?", "question", "uncertain"]
+  },
+  {
+    "name": "GridViewSmall",
+    "code": "F232",
+    "tags": ["grid", "view", "small", "square"]
+  },
+  {
+    "name": "ViewDashboard",
+    "code": "F246",
+    "tags": ["interface", "data", "visualization", "monitoring"]
+  },
+  {
+    "name": "ExploitProtectionSettings",
+    "code": "F259",
+    "tags": ["security", "configuration", "defense"]
+  },
+  {
+    "name": "KeyboardNarrow",
+    "code": "F260",
+    "tags": ["compact", "size", "layout", "space-saving", "design"]
+  },
+  {
+    "name": "Keyboard12Key",
+    "code": "F261",
+    "tags": ["numeric", "layout", "compact", "keypad", "numbers"]
+  },
+  {
+    "name": "KeyboardDock",
+    "code": "F26B",
+    "tags": ["attachment", "mount", "position", "connection", "setup"]
+  },
+  {
+    "name": "KeyboardUndock",
+    "code": "F26C",
+    "tags": ["detachment", "release", "disconnection", "mobile"]
+  },
+  {
+    "name": "KeyboardLeftDock",
+    "code": "F26D",
+    "tags": ["attachment", "position", "alignment", "setup"]
+  },
+  {
+    "name": "KeyboardRightDock",
+    "code": "F26E",
+    "tags": ["attachment", "position", "alignment", "setup"]
+  },
+  {
+    "name": "Ear",
+    "code": "F270",
+    "tags": ["hearing", "sound", "audio", "earphone", "listening"]
+  },
+  {
+    "name": "PointerHand",
+    "code": "F271",
+    "tags": ["cursor", "click", "select", "interaction", "gesture", "touch"]
+  },
+  {
+    "name": "Bullseye",
+    "code": "F272",
+    "tags": [
+      "goal",
+      "target",
+      "objective",
+      "achievement",
+      "focus",
+      "precision",
+      "aim",
+      "success"
+    ]
+  },
+  {
+    "name": "Earbudsingle",
+    "code": "F27C",
+    "tags": ["earbuds", "audio"]
+  },
+  {
+    "name": "HearingAid",
+    "code": "F27F",
+    "tags": ["hearing", "aid"]
+  },
+  {
+    "name": "MobSnooze",
+    "code": "F285",
+    "tags": ["mob", "snooze"]
+  },
+  {
+    "name": "DocumentApproval",
+    "code": "F28B",
+    "tags": [
+      "page",
+      "file",
+      "sheet",
+      "paper",
+      "text",
+      "verification",
+      "confirmation",
+      "success",
+      "approval",
+      "completed",
+      "done"
+    ]
+  },
+  {
+    "name": "MobNotificationBell",
+    "code": "F2A3",
+    "tags": ["mob", "notification", "bell"]
+  },
+  {
+    "name": "MobNotificationBellFilled",
+    "code": "F2A5",
+    "tags": ["mob", "notification", "bell", "filled"]
+  },
+  {
+    "name": "MobSnoozeFilled",
+    "code": "F2A8",
+    "tags": ["mob", "snooze", "filled"]
+  },
+  {
+    "name": "LocaleLanguage",
+    "code": "F2B7",
+    "tags": [
+      "region",
+      "localization",
+      "translation",
+      "culture",
+      "setting",
+      "preferences"
+    ]
+  },
+  {
+    "name": "BulletedList2",
+    "code": "F2C7",
+    "tags": ["bulleted", "list"]
+  },
+  {
+    "name": "BulletedList2Mirrored",
+    "code": "F2C8",
+    "tags": ["bulleted", "list", "mirrored"]
+  },
+  {
+    "name": "CirclePause",
+    "code": "F2D9",
+    "tags": ["circle", "pause", "stop"]
+  },
+  {
+    "name": "PassiveAuthentication",
+    "code": "F32A",
+    "tags": [
+      "security",
+      "verification",
+      "identity",
+      "login",
+      "access",
+      "privacy",
+      "checkmark"
+    ]
+  },
+  {
+    "name": "ColorSolid",
+    "code": "F354",
+    "tags": ["palette", "theme", "colour"]
+  },
+  {
+    "name": "NetworkOffline",
+    "code": "F384",
+    "tags": ["connection", "status", "signal"]
+  },
+  {
+    "name": "NetworkConnected",
+    "code": "F385",
+    "tags": ["connection", "status", "online", "signal"]
+  },
+  {
+    "name": "NetworkConnectedCheckmark",
+    "code": "F386",
+    "tags": ["connection", "status", "online", "signal"]
+  },
+  {
+    "name": "NFCBadge",
+    "code": "F39B",
+    "tags": ["nfc", "badge", "connectivity"]
+  },
+  {
+    "name": "SignOut",
+    "code": "F3B1",
+    "tags": [
+      "logout",
+      "exit",
+      "disconnect",
+      "leave",
+      "account",
+      "session",
+      "user"
+    ]
+  },
+  {
+    "name": "StatusInfo",
+    "code": "F3CC",
+    "tags": ["information", "details", "content"]
+  },
+  {
+    "name": "StatusInfoLeft",
+    "code": "F3CD",
+    "tags": ["information", "details", "content"]
+  },
+  {
+    "name": "NearbySharing",
+    "code": "F3E2",
+    "tags": ["transfer", "devices", "connect", "send", "bluetooth"]
+  },
+  {
+    "name": "CtrlSpatialLeft",
+    "code": "F3E7",
+    "tags": ["ctrl", "spatial", "left", "controller"]
+  },
+  {
+    "name": "InteractiveDashboard",
+    "code": "F404",
+    "tags": ["interface", "data", "visualization", "monitoring"]
+  },
+  {
+    "name": "DeclineCall",
+    "code": "F405",
+    "tags": ["phone", "reject", "phone", "communication", "hang up", "contact"]
+  },
+  {
+    "name": "ClippingTool",
+    "code": "F406",
+    "tags": [
+      "cut",
+      "scissors",
+      "crop",
+      "capture",
+      "screenshot",
+      "screen",
+      "snapshot",
+      "image"
+    ]
+  },
+  {
+    "name": "RectangularClipping",
+    "code": "F407",
+    "tags": ["capture", "screenshot", "screen", "snapshot", "image"]
+  },
+  {
+    "name": "FreeFormClipping",
+    "code": "F408",
+    "tags": ["capture", "screenshot", "screen", "snapshot", "image"]
+  },
+  {
+    "name": "CopyTo",
+    "code": "F413",
+    "tags": ["share", "paste", "clipboard"]
+  },
+  {
+    "name": "IDBadge",
+    "code": "F427",
+    "tags": ["person", "user"]
+  },
+  {
+    "name": "BatterySaver",
+    "code": "F432",
+    "tags": ["battery", "saver"]
+  },
+  {
+    "name": "DynamicLock",
+    "code": "F439",
+    "tags": [
+      "private",
+      "security",
+      "access",
+      "protected",
+      "safety",
+      "permission",
+      "access",
+      "protection"
+    ]
+  },
+  {
+    "name": "PenTips",
+    "code": "F45E",
+    "tags": ["stylus", "writing", "touch", "input", "tool"]
+  },
+  {
+    "name": "PenTipsMirrored",
+    "code": "F45F",
+    "tags": ["stylus", "writing", "touch", "input", "tool"]
+  },
+  {
+    "name": "HWPJoin",
+    "code": "F460",
+    "tags": ["combine", "merge", "stroke"]
+  },
+  {
+    "name": "HWPInsert",
+    "code": "F461",
+    "tags": ["insert", "add", "place", "input"]
+  },
+  {
+    "name": "HWPStrikeThrough",
+    "code": "F462",
+    "tags": ["delete", "edit", "mark"]
+  },
+  {
+    "name": "HWPScratchOut",
+    "code": "F463",
+    "tags": ["erase", "remove", "delete", "correction", "eraser", "rubber"]
+  },
+  {
+    "name": "HWPSplit",
+    "code": "F464",
+    "tags": ["divide", "separate", "line"]
+  },
+  {
+    "name": "HWPNewLine",
+    "code": "F465",
+    "tags": ["enter", "continue", "paragraph", "space"]
+  },
+  {
+    "name": "HWPOverwrite",
+    "code": "F466",
+    "tags": ["replace", "modify", "edit", "correction"]
+  },
+  {
+    "name": "MobWifiWarning1",
+    "code": "F473",
+    "tags": ["!", "connection", "network", "share", "network", "wlan", "lan"]
+  },
+  {
+    "name": "MobWifiWarning2",
+    "code": "F474",
+    "tags": ["!", "connection", "network", "share", "network", "wlan", "lan"]
+  },
+  {
+    "name": "MobWifiWarning3",
+    "code": "F475",
+    "tags": ["!", "connection", "network", "share", "network", "wlan", "lan"]
+  },
+  {
+    "name": "MobWifiWarning4",
+    "code": "F476",
+    "tags": [
+      "!",
+      "connection",
+      "network",
+      "share",
+      "network",
+      "alert",
+      "exclamation",
+      "triangle",
+      "issue",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "MicLocationCombo",
+    "code": "F47F",
+    "tags": ["microphone", "audio"]
+  },
+  {
+    "name": "Globe2",
+    "code": "F49A",
+    "tags": ["world", "earth", "international", "global"]
+  },
+  {
+    "name": "SpecialEffectSize",
+    "code": "F4A5",
+    "tags": [
+      "stars",
+      "shine",
+      "twinkle",
+      "glitter",
+      "sparkle",
+      "glow",
+      "magic",
+      "AI"
+    ]
+  },
+  {
+    "name": "GIF",
+    "code": "F4A9",
+    "tags": [
+      "animation",
+      "image",
+      "loop",
+      "graphic",
+      "motion",
+      "picture",
+      "media"
+    ]
+  },
+  {
+    "name": "Sticker2",
+    "code": "F4AA",
+    "tags": [
+      "emoji",
+      "expression",
+      "decoration",
+      "image",
+      "note",
+      "sticky",
+      "smiley",
+      "face"
+    ]
+  },
+  {
+    "name": "Snooze",
+    "code": "F4BD",
+    "tags": ["snooze", "alarm", "alert", "mute"]
+  },
+  {
+    "name": "SurfaceHubSelected",
+    "code": "F4BE",
+    "tags": [
+      "checked",
+      "device",
+      "physical",
+      "product",
+      "screen",
+      "touch screen",
+      "presentation"
+    ]
+  },
+  {
+    "name": "HoloLensSelected",
+    "code": "F4BF",
+    "tags": ["augmented", "reality", "mixed", "virtual", "headset", "checked"]
+  },
+  {
+    "name": "Earbud",
+    "code": "F4C0",
+    "tags": ["sound", "audio", "music", "volume"]
+  },
+  {
+    "name": "MixVolumes",
+    "code": "F4C3",
+    "tags": ["sound", "audio", "music", "Equalizer"]
+  },
+  {
+    "name": "Safe",
+    "code": "F540",
+    "tags": ["security", "protection", "lock", "fireproof", "valuable", "bank"]
+  },
+  {
+    "name": "LaptopSecure",
+    "code": "F552",
+    "tags": ["protection", "shield", "security", "device", "privacy"]
+  },
+  {
+    "name": "PrintDefault",
+    "code": "F56D",
+    "tags": [
+      "checked",
+      "printer",
+      "document",
+      "settings",
+      "paper",
+      "output",
+      "device",
+      "configuration"
+    ]
+  },
+  {
+    "name": "PageMirrored",
+    "code": "F56E",
+    "tags": ["document", "file", "sheet", "paper", "text"]
+  },
+  {
+    "name": "LandscapeOrientationMirrored",
+    "code": "F56F",
+    "tags": ["screen", "display", "view", "horizontal", "wide"]
+  },
+  {
+    "name": "ColorOff",
+    "code": "F570",
+    "tags": ["palette", "theme", "colour"]
+  },
+  {
+    "name": "PrintAllPages",
+    "code": "F571",
+    "tags": [
+      "printer",
+      "document",
+      "settings",
+      "paper",
+      "output",
+      "device",
+      "configuration"
+    ]
+  },
+  {
+    "name": "PrintCustomRange",
+    "code": "F572",
+    "tags": [
+      "printer",
+      "document",
+      "settings",
+      "paper",
+      "output",
+      "device",
+      "configuration"
+    ]
+  },
+  {
+    "name": "PageMarginPortraitNarrow",
+    "code": "F573",
+    "tags": ["layout", "document", "balanced"]
+  },
+  {
+    "name": "PageMarginPortraitNormal",
+    "code": "F574",
+    "tags": ["layout", "document", "balanced"]
+  },
+  {
+    "name": "PageMarginPortraitModerate",
+    "code": "F575",
+    "tags": ["layout", "document", "balanced"]
+  },
+  {
+    "name": "PageMarginPortraitWide",
+    "code": "F576",
+    "tags": ["layout", "document", "balanced"]
+  },
+  {
+    "name": "PageMarginLandscapeNarrow",
+    "code": "F577",
+    "tags": ["layout", "document", "balanced"]
+  },
+  {
+    "name": "PageMarginLandscapeNormal",
+    "code": "F578",
+    "tags": ["layout", "document", "balanced"]
+  },
+  {
+    "name": "PageMarginLandscapeModerate",
+    "code": "F579",
+    "tags": ["layout", "document", "balanced"]
+  },
+  {
+    "name": "PageMarginLandscapeWide",
+    "code": "F57A",
+    "tags": ["layout", "document", "balanced"]
+  },
+  {
+    "name": "CollateLandscape",
+    "code": "F57B",
+    "tags": ["document", "pages", "layout", "orientation", "printing"]
+  },
+  {
+    "name": "CollatePortrait",
+    "code": "F57C",
+    "tags": ["document", "pages", "layout", "orientation", "printing"]
+  },
+  {
+    "name": "CollatePortraitSeparated",
+    "code": "F57D",
+    "tags": ["document", "pages", "layout", "orientation", "printing"]
+  },
+  {
+    "name": "DuplexLandscapeOneSided",
+    "code": "F57E",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "DuplexLandscapeOneSidedMirrored",
+    "code": "F57F",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "DuplexLandscapeTwoSidedLongEdge",
+    "code": "F580",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "DuplexLandscapeTwoSidedLongEdgeMirrored",
+    "code": "F581",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "DuplexLandscapeTwoSidedShortEdge",
+    "code": "F582",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "DuplexLandscapeTwoSidedShortEdgeMirrored",
+    "code": "F583",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "DuplexPortraitOneSided",
+    "code": "F584",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "DuplexPortraitOneSidedMirrored",
+    "code": "F585",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "DuplexPortraitTwoSidedLongEdge",
+    "code": "F586",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "DuplexPortraitTwoSidedLongEdgeMirrored",
+    "code": "F587",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "DuplexPortraitTwoSidedShortEdge",
+    "code": "F588",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "DuplexPortraitTwoSidedShortEdgeMirrored",
+    "code": "F589",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "PPSOneLandscape",
+    "code": "F58A",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "PPSTwoLandscape",
+    "code": "F58B",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "PPSTwoPortrait",
+    "code": "F58C",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "PPSFourLandscape",
+    "code": "F58D",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "PPSFourPortrait",
+    "code": "F58E",
+    "tags": ["pages", "printing", "layout", "orientation"]
+  },
+  {
+    "name": "HolePunchOff",
+    "code": "F58F",
+    "tags": ["pages", "printing", "layout", "orientation"]
+  },
+  {
+    "name": "HolePunchPortraitLeft",
+    "code": "F590",
+    "tags": ["binding", "document", "paper", "office"]
+  },
+  {
+    "name": "HolePunchPortraitRight",
+    "code": "F591",
+    "tags": ["binding", "document", "paper", "office"]
+  },
+  {
+    "name": "HolePunchPortraitTop",
+    "code": "F592",
+    "tags": ["binding", "document", "paper", "office"]
+  },
+  {
+    "name": "HolePunchPortraitBottom",
+    "code": "F593",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "HolePunchLandscapeLeft",
+    "code": "F594",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "HolePunchLandscapeRight",
+    "code": "F595",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "HolePunchLandscapeTop",
+    "code": "F596",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "HolePunchLandscapeBottom",
+    "code": "F597",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingOff",
+    "code": "F598",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingPortraitTopLeft",
+    "code": "F599",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingPortraitTopRight",
+    "code": "F59A",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingPortraitBottomRight",
+    "code": "F59B",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingPortraitTwoLeft",
+    "code": "F59C",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingPortraitTwoRight",
+    "code": "F59D",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingPortraitTwoTop",
+    "code": "F59E",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingPortraitTwoBottom",
+    "code": "F59F",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingPortraitBookBinding",
+    "code": "F5A0",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingLandscapeTopLeft",
+    "code": "F5A1",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingLandscapeTopRight",
+    "code": "F5A2",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingLandscapeBottomLeft",
+    "code": "F5A3",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingLandscapeBottomRight",
+    "code": "F5A4",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingLandscapeTwoLeft",
+    "code": "F5A5",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingLandscapeTwoRight",
+    "code": "F5A6",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingLandscapeTwoTop",
+    "code": "F5A7",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingLandscapeTwoBottom",
+    "code": "F5A8",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StaplingLandscapeBookBinding",
+    "code": "F5A9",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "StatusDataTransferRoaming",
+    "code": "F5AA",
+    "tags": ["connection", "mobile", "network", "signal"]
+  },
+  {
+    "name": "MobSIMError",
+    "code": "F5AB",
+    "tags": ["x", "problem", "failure", "alert"]
+  },
+  {
+    "name": "CollateLandscapeSeparated",
+    "code": "F5AC",
+    "tags": ["document", "pages", "layout", "orientation", "printing"]
+  },
+  {
+    "name": "PPSOnePortrait",
+    "code": "F5AD",
+    "tags": ["printing", "pages", "layout", "orientation"]
+  },
+  {
+    "name": "StaplingPortraitBottomLeft",
+    "code": "F5AE",
+    "tags": ["binding", "document", "paper"]
+  },
+  {
+    "name": "PlaySolid",
+    "code": "F5B0",
+    "tags": ["control", "playback", "start", "begin"]
+  },
+  {
+    "name": "RepeatOff",
+    "code": "F5E7",
+    "tags": ["arrow", "audio", "music", "playback", "control", "media"]
+  },
+  {
+    "name": "Set",
+    "code": "F5ED",
+    "tags": ["configuration", "settings", "option", "control", "adjustment"]
+  },
+  {
+    "name": "SetSolid",
+    "code": "F5EE",
+    "tags": ["configuration", "settings", "option", "control", "adjustment"]
+  },
+  {
+    "name": "FuzzyReading",
+    "code": "F5EF",
+    "tags": ["blurred", "unclear", "vision", "focus", "interpretation"]
+  },
+  {
+    "name": "VerticalBattery0",
+    "code": "F5F2",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBattery1",
+    "code": "F5F3",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBattery2",
+    "code": "F5F4",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBattery3",
+    "code": "F5F5",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBattery4",
+    "code": "F5F6",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBattery5",
+    "code": "F5F7",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBattery6",
+    "code": "F5F8",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBattery7",
+    "code": "F5F9",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBattery8",
+    "code": "F5FA",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBattery9",
+    "code": "F5FB",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBattery10",
+    "code": "F5FC",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBatteryCharging0",
+    "code": "F5FD",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBatteryCharging1",
+    "code": "F5FE",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBatteryCharging2",
+    "code": "F5FF",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBatteryCharging3",
+    "code": "F600",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBatteryCharging4",
+    "code": "F601",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBatteryCharging5",
+    "code": "F602",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBatteryCharging6",
+    "code": "F603",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBatteryCharging7",
+    "code": "F604",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBatteryCharging8",
+    "code": "F605",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBatteryCharging9",
+    "code": "F606",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBatteryCharging10",
+    "code": "F607",
+    "tags": ["charge", "power"]
+  },
+  {
+    "name": "VerticalBatteryUnknown",
+    "code": "F608",
+    "tags": ["charge", "power", "status"]
+  },
+  {
+    "name": "SIMError",
+    "code": "F618",
+    "tags": ["problem", "connection", "mobile", "network", "issue"]
+  },
+  {
+    "name": "SIMMissing",
+    "code": "F619",
+    "tags": ["absent", "connection", "mobile", "network", "problem"]
+  },
+  {
+    "name": "SIMLock",
+    "code": "F61A",
+    "tags": ["security", "mobile", "network", "protection", "restriction"]
+  },
+  {
+    "name": "eSIM",
+    "code": "F61B",
+    "tags": ["virtual", "SIM", "mobile", "connection", "network", "technology"]
+  },
+  {
+    "name": "eSIMNoProfile",
+    "code": "F61C",
+    "tags": ["missing", "mobile", "network", "connection", "problem"]
+  },
+  {
+    "name": "eSIMLocked",
+    "code": "F61D",
+    "tags": ["security", "mobile", "network", "restriction", "protection"]
+  },
+  {
+    "name": "eSIMBusy",
+    "code": "F61E",
+    "tags": ["active", "mobile", "network", "connection", "status"]
+  },
+  {
+    "name": "NoiseCancelation",
+    "code": "F61F",
+    "tags": ["sound", "quiet", "audio", "filter", "technology"]
+  },
+  {
+    "name": "NoiseCancelationOff",
+    "code": "F620",
+    "tags": ["sound", "quiet", "audio", "filter", "technology"]
+  },
+  {
+    "name": "MusicSharing",
+    "code": "F623",
+    "tags": ["audio", "streaming", "sound", "media", "connect"]
+  },
+  {
+    "name": "MusicSharingOff",
+    "code": "F624",
+    "tags": ["audio", "streaming", "sound", "media", "disconnect"]
+  },
+  {
+    "name": "CircleShapeSolid",
+    "code": "F63C",
+    "tags": ["circle", "shape", "solid"]
+  },
+  {
+    "name": "WifiCallBars",
+    "code": "F657",
+    "tags": ["signal", "network", "connection", "communication", "wlan", "lan"]
+  },
+  {
+    "name": "WifiCall0",
+    "code": "F658",
+    "tags": [
+      "bars",
+      "signal",
+      "network",
+      "connection",
+      "communication",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "WifiCall1",
+    "code": "F659",
+    "tags": [
+      "bars",
+      "signal",
+      "network",
+      "connection",
+      "communication",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "WifiCall2",
+    "code": "F65A",
+    "tags": [
+      "bars",
+      "signal",
+      "network",
+      "connection",
+      "communication",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "WifiCall3",
+    "code": "F65B",
+    "tags": [
+      "bars",
+      "signal",
+      "network",
+      "connection",
+      "communication",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "WifiCall4",
+    "code": "F65C",
+    "tags": [
+      "bars",
+      "signal",
+      "network",
+      "connection",
+      "communication",
+      "wlan",
+      "lan"
+    ]
+  },
+  {
+    "name": "Pen",
+    "code": "F67B",
+    "tags": ["pen", "ink", "write"]
+  },
+  {
+    "name": "TextSelect",
+    "code": "F683",
+    "tags": ["text", "select"]
+  },
+  {
+    "name": "TextNavigate",
+    "code": "F684",
+    "tags": ["text", "navigate", "pan"]
+  },
+  {
+    "name": "PinyinIMELogo2",
+    "code": "F698",
+    "tags": ["pinyin", "ime"]
+  },
+  {
+    "name": "UserRemove",
+    "code": "F69B",
+    "tags": ["user", "remove", "person", "cancel"]
+  },
+  {
+    "name": "CHTLanguageBar",
+    "code": "F69E",
+    "tags": [
+      "input",
+      "keyboard",
+      "settings",
+      "switch",
+      "selection",
+      "configuration"
+    ]
+  },
+  {
+    "name": "ComposeMode",
+    "code": "F6A9",
+    "tags": ["create", "writing", "email", "message", "text", "draft"]
+  },
+  {
+    "name": "ExpressiveInputEntry",
+    "code": "F6B8",
+    "tags": ["heart"]
+  },
+  {
+    "name": "EmojiTabMoreSymbols",
+    "code": "F6BA",
+    "tags": ["keyboard", "expression", "characters", "emoticons", "input"]
+  },
+  {
+    "name": "WebSearch",
+    "code": "F6FA",
+    "tags": ["browser", "internet", "query", "find", "explore", "online"]
+  },
+  {
+    "name": "Kiosk",
+    "code": "F712",
+    "tags": [
+      "machine",
+      "interactive",
+      "self service",
+      "display",
+      "screen",
+      "stand",
+      "service"
+    ]
+  },
+  {
+    "name": "RTTLogo",
+    "code": "F714",
+    "tags": ["telecommunication", "relay", "service", "call"]
+  },
+  {
+    "name": "VoiceCall",
+    "code": "F715",
+    "tags": [
+      "phone",
+      "communication",
+      "phone",
+      "audio",
+      "telephone",
+      "talk",
+      "voicechat"
+    ]
+  },
+  {
+    "name": "GoToMessage",
+    "code": "F716",
+    "tags": ["chat", "notification", "communication", "app", "jump", "shortcut"]
+  },
+  {
+    "name": "ReturnToCall",
+    "code": "F71A",
+    "tags": [
+      "arrow",
+      "communication",
+      "phone",
+      "resume",
+      "connect",
+      "audio",
+      "ongoing"
+    ]
+  },
+  {
+    "name": "StartPresenting",
+    "code": "F71C",
+    "tags": ["share", "screen", "display", "show", "presentation", "startshare"]
+  },
+  {
+    "name": "StopPresenting",
+    "code": "F71D",
+    "tags": ["share", "screen", "end", "presentation", "finish", "shareend"]
+  },
+  {
+    "name": "ProductivityMode",
+    "code": "F71E",
+    "tags": [
+      "focus",
+      "efficiency",
+      "work",
+      "task",
+      "performance",
+      "organization"
+    ]
+  },
+  {
+    "name": "WarningSolid",
+    "code": "F736",
+    "tags": ["warning", "solid", "error"]
+  },
+  {
+    "name": "SetHistoryStatus",
+    "code": "F738",
+    "tags": ["clock", "update", "record", "track", "log", "change"]
+  },
+  {
+    "name": "SetHistoryStatus2",
+    "code": "F739",
+    "tags": ["clock", "update", "record", "track", "log", "change"]
+  },
+  {
+    "name": "Keyboardsettings20",
+    "code": "F73D",
+    "tags": [
+      "preferences",
+      "adjust",
+      "controls",
+      "configuration",
+      "customization"
+    ]
+  },
+  {
+    "name": "OneHandedRight20",
+    "code": "F73E",
+    "tags": ["keyboard", "phone", "gesture", "adjustment", "mode", "easy"]
+  },
+  {
+    "name": "OneHandedLeft20",
+    "code": "F73F",
+    "tags": ["keyboard", "phone", "gesture", "adjustment", "mode", "easy"]
+  },
+  {
+    "name": "Split20",
+    "code": "F740",
+    "tags": ["keyboard", "phone", "gesture", "adjustment", "mode", "easy"]
+  },
+  {
+    "name": "Full20",
+    "code": "F741",
+    "tags": ["keyboard", "phone", "gesture", "adjustment", "mode", "easy"]
+  },
+  {
+    "name": "Handwriting20",
+    "code": "F742",
+    "tags": ["pen", "input", "write", "stylus", "note", "draw", "sketch"]
+  },
+  {
+    "name": "ChevronLeft20",
+    "code": "F743",
+    "tags": ["arrow", "direction", "navigation"]
+  },
+  {
+    "name": "ChevronLeft32",
+    "code": "F744",
+    "tags": ["arrow", "direction", "navigation"]
+  },
+  {
+    "name": "ChevronRight20",
+    "code": "F745",
+    "tags": ["arrow", "direction", "navigation"]
+  },
+  {
+    "name": "ChevronRight32",
+    "code": "F746",
+    "tags": ["arrow", "direction", "navigation"]
+  },
+  {
+    "name": "Event12",
+    "code": "F763",
+    "tags": [
+      "calendar",
+      "date",
+      "schedule",
+      "meeting",
+      "reminder",
+      "occasion",
+      "activity"
+    ]
+  },
+  {
+    "name": "MicOff2",
+    "code": "F781",
+    "tags": ["microphone", "mute", "audio", "silent", "disabled"]
+  },
+  {
+    "name": "DeliveryOptimization",
+    "code": "F785",
+    "tags": ["network", "update", "performance", "data", "speed", "efficiency"]
+  },
+  {
+    "name": "CancelMedium",
+    "code": "F78A",
+    "tags": ["x", "close", "stop", "exit", "abort", "reject"]
+  },
+  {
+    "name": "SearchMedium",
+    "code": "F78B",
+    "tags": ["magnifying glass", "zoom", "inspect", "review"]
+  },
+  {
+    "name": "AcceptMedium",
+    "code": "F78C",
+    "tags": ["check", "agree", "approve", "confirm", "approve"]
+  },
+  {
+    "name": "RevealPasswordMedium",
+    "code": "F78D",
+    "tags": ["security", "visibility", "protection", "access"]
+  },
+  {
+    "name": "DeleteWord",
+    "code": "F7AD",
+    "tags": ["remove", "text", "edit", "backspace", "typing", "content"]
+  },
+  {
+    "name": "DeleteWordFill",
+    "code": "F7AE",
+    "tags": ["remove", "text", "edit", "backspace", "typing", "content"]
+  },
+  {
+    "name": "DeleteLines",
+    "code": "F7AF",
+    "tags": ["remove", "text", "edit", "backspace", "content", "clear"]
+  },
+  {
+    "name": "DeleteLinesFill",
+    "code": "F7B0",
+    "tags": ["remove", "text", "edit", "backspace", "content", "clear"]
+  },
+  {
+    "name": "InstertWords",
+    "code": "F7B1",
+    "tags": ["text", "add", "edit", "content", "typing", "keyboard"]
+  },
+  {
+    "name": "InstertWordsFill",
+    "code": "F7B2",
+    "tags": ["text", "add", "edit", "content", "typing", "keyboard"]
+  },
+  {
+    "name": "JoinWords",
+    "code": "F7B3",
+    "tags": ["combine", "text", "merge", "edit", "content", "typing"]
+  },
+  {
+    "name": "JoinWordsFill",
+    "code": "F7B4",
+    "tags": ["combine", "text", "merge", "edit", "content", "typing"]
+  },
+  {
+    "name": "OverwriteWords",
+    "code": "F7B5",
+    "tags": ["text", "replace", "edit", "content", "typing", "keyboard"]
+  },
+  {
+    "name": "OverwriteWordsFill",
+    "code": "F7B6",
+    "tags": ["text", "replace", "edit", "content", "typing", "keyboard"]
+  },
+  {
+    "name": "AddNewLine",
+    "code": "F7B7",
+    "tags": ["text", "insert", "edit", "content", "paragraph"]
+  },
+  {
+    "name": "AddNewLineFill",
+    "code": "F7B8",
+    "tags": ["text", "insert", "edit", "content", "paragraph"]
+  },
+  {
+    "name": "OverwriteWordsKorean",
+    "code": "F7B9",
+    "tags": ["text", "replace", "edit", "content", "typing"]
+  },
+  {
+    "name": "OverwriteWordsFillKorean",
+    "code": "F7BA",
+    "tags": ["text", "replace", "edit", "content", "typing"]
+  },
+  {
+    "name": "EducationIcon",
+    "code": "F7BB",
+    "tags": ["pencil", "write"]
+  },
+  {
+    "name": "LearningTools",
+    "code": "F7DB",
+    "tags": ["learning", "tools", "book"]
+  },
+  {
+    "name": "Task",
+    "code": "F7EC",
+    "tags": ["task", "clipboard"]
+  },
+  {
+    "name": "WindowSnipping",
+    "code": "F7ED",
+    "tags": ["screenshot", "capture", "image", "edit", "select", "tool"]
+  },
+  {
+    "name": "VideoCapture",
+    "code": "F7EE",
+    "tags": ["record", "camera", "film", "content", "media", "capture"]
+  },
+  {
+    "name": "StatusSecured",
+    "code": "F809",
+    "tags": ["lock", "security", "protected", "safe", "encrypted", "access"]
+  },
+  {
+    "name": "NarratorApp",
+    "code": "F83B",
+    "tags": [
+      "accessibility",
+      "voice",
+      "screen reader",
+      "assistive",
+      "text to speech",
+      "reading"
+    ]
+  },
+  {
+    "name": "PowerButtonUpdate",
+    "code": "F83D",
+    "tags": [
+      "on",
+      "off",
+      "restart",
+      "settings",
+      "system",
+      "computer",
+      "device",
+      "configuration"
+    ]
+  },
+  {
+    "name": "RestartUpdate",
+    "code": "F83E",
+    "tags": [
+      "arrow",
+      "refresh",
+      "system",
+      "refresh",
+      "reboot",
+      "settings",
+      "install",
+      "software",
+      "configuration"
+    ]
+  },
+  {
+    "name": "UpdateStatusDot",
+    "code": "F83F",
+    "tags": ["notification", "install", "progress", "indicator", "software"]
+  },
+  {
+    "name": "Eject",
+    "code": "F847",
+    "tags": [
+      "remove",
+      "disk",
+      "media",
+      "device",
+      "hardware",
+      "storage",
+      "button"
+    ]
+  },
+  {
+    "name": "Spelling",
+    "code": "F87B",
+    "tags": [
+      "check",
+      "text",
+      "correction",
+      "language",
+      "grammar",
+      "proofreading",
+      "editor"
+    ]
+  },
+  {
+    "name": "SpellingKorean",
+    "code": "F87C",
+    "tags": [
+      "check",
+      "text",
+      "correction",
+      "language",
+      "grammar",
+      "proofreading",
+      "editor"
+    ]
+  },
+  {
+    "name": "SpellingSerbian",
+    "code": "F87D",
+    "tags": [
+      "check",
+      "text",
+      "correction",
+      "language",
+      "grammar",
+      "proofreading",
+      "editor"
+    ]
+  },
+  {
+    "name": "SpellingChinese",
+    "code": "F87E",
+    "tags": [
+      "abc",
+      "check",
+      "text",
+      "correction",
+      "language",
+      "grammar",
+      "proofreading",
+      "editor"
+    ]
+  },
+  {
+    "name": "FolderSelect",
+    "code": "F89A",
+    "tags": ["file", "directory", "choose", "browse", "system", "storage"]
+  },
+  {
+    "name": "SmartScreen",
+    "code": "F8A5",
+    "tags": ["protection", "security", "filter", "safe", "web", "browser"]
+  },
+  {
+    "name": "ExploitProtection",
+    "code": "F8A6",
+    "tags": [
+      "security",
+      "vulnerability",
+      "threat",
+      "shield",
+      "software",
+      "defense"
+    ]
+  },
+  {
+    "name": "AddBold",
+    "code": "F8AA",
+    "tags": ["+", "plus", "addition", "new"]
+  },
+  {
+    "name": "SubtractBold",
+    "code": "F8AB",
+    "tags": ["-"]
+  },
+  {
+    "name": "BackSolidBold",
+    "code": "F8AC",
+    "tags": ["arrow", "previous", "return", "left", "rewind"]
+  },
+  {
+    "name": "ForwardSolidBold",
+    "code": "F8AD",
+    "tags": ["arrow", "next", "send", "right", "proceed"]
+  },
+  {
+    "name": "PauseBold",
+    "code": "F8AE",
+    "tags": ["control", "playback", "freeze"]
+  },
+  {
+    "name": "ClickSolid",
+    "code": "F8AF",
+    "tags": ["pointer", "tap", "press", "select", "activate", "choose"]
+  },
+  {
+    "name": "SettingsSolid",
+    "code": "F8B0",
+    "tags": ["gear", "options", "cog", "configuration"]
+  },
+  {
+    "name": "MicrophoneSolidBold",
+    "code": "F8B1",
+    "tags": ["audio", "voice", "record", "sound", "speech"]
+  },
+  {
+    "name": "SpeechSolidBold",
+    "code": "F8B2",
+    "tags": ["person", "user", "audio", "talking"]
+  },
+  {
+    "name": "ClickedOutLoudSolidBold",
+    "code": "F8B3",
+    "tags": ["sound", "audio", "action", "press", "interaction", "notification"]
+  },
+  {
+    "name": "VPNOverlay",
+    "code": "F8C0",
+    "tags": ["vpn"]
+  },
+  {
+    "name": "VPNRoamingOverly",
+    "code": "F8C1",
+    "tags": ["vpn", "roaming"]
+  },
+  {
+    "name": "WifiVPN3",
+    "code": "F8C2",
+    "tags": ["wifi", "vpn"]
+  },
+  {
+    "name": "WifiVPN4",
+    "code": "F8C3",
+    "tags": ["wifi", "vpn"]
+  },
+  {
+    "name": "WifiVPN5",
+    "code": "F8C4",
+    "tags": ["wifi", "vpn"]
+  },
+  {
+    "name": "SignalBarsVPN2",
+    "code": "F8C5",
+    "tags": ["signal", "bars", "vpn"]
+  },
+  {
+    "name": "SignalBarsVPN3",
+    "code": "F8C6",
+    "tags": ["signal", "bars", "vpn"]
+  },
+  {
+    "name": "SignalBarsVPN4",
+    "code": "F8C7",
+    "tags": ["signal", "bars", "vpn"]
+  },
+  {
+    "name": "SignalBarsVPN5",
+    "code": "F8C8",
+    "tags": ["signal", "bars", "vpn"]
+  },
+  {
+    "name": "SignalBarsVPNRoaming3",
+    "code": "F8C9",
+    "tags": ["signal", "bars", "vpn", "roaming"]
+  },
+  {
+    "name": "SignalBarsVPNRoaming4",
+    "code": "F8CA",
+    "tags": ["signal", "bars", "vpn", "roaming"]
+  },
+  {
+    "name": "SignalBarsVPNRoaming5",
+    "code": "F8CB",
+    "tags": ["signal", "bars", "vpn", "roaming"]
+  },
+  {
+    "name": "EthernetVPN",
+    "code": "F8CC",
+    "tags": ["ethernet", "vpn", "internet", "computer", "pc"]
+  }
+]

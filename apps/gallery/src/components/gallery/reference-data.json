@@ -1,0 +1,600 @@
+{
+  "navigation": [
+    {
+      "label": "Home",
+      "value": "home"
+    },
+    {
+      "label": "Introduction",
+      "value": "introduction"
+    },
+    {
+      "label": "Installation",
+      "value": "installation"
+    },
+    {
+      "label": "Theming",
+      "value": "theming"
+    },
+    "Components",
+    {
+      "label": "All",
+      "value": "all"
+    },
+    {
+      "label": "Basic input",
+      "value": "basic-input",
+      "nodes": [
+        {
+          "label": "Button",
+          "value": "basic-input.button"
+        },
+        {
+          "label": "DropDownButton",
+          "value": "basic-input.dropdownbutton"
+        },
+        {
+          "label": "RepeatButton",
+          "value": "basic-input.repeatbutton",
+          "disabled": false
+        },
+        {
+          "label": "ToggleButton",
+          "value": "basic-input.togglebutton"
+        },
+        {
+          "label": "SplitButton",
+          "value": "basic-input.splitbutton"
+        },
+        {
+          "label": "ToggleSplitButton",
+          "value": "basic-input.togglesplitbutton",
+          "disabled": false
+        },
+        {
+          "label": "CheckBox",
+          "value": "basic-input.checkbox"
+        },
+        {
+          "label": "ColorPicker",
+          "value": "basic-input.colorpicker",
+          "disabled": true
+        },
+        {
+          "label": "ComboBox",
+          "value": "basic-input.combobox"
+        },
+        {
+          "label": "RadioButton",
+          "value": "basic-input.radiobutton"
+        },
+        {
+          "label": "RatingControl",
+          "value": "basic-input.ratingcontrol"
+        },
+        {
+          "label": "Slider",
+          "value": "basic-input.slider"
+        },
+        {
+          "label": "ToggleSwitch",
+          "value": "basic-input.toggleswitch"
+        }
+      ]
+    },
+    {
+      "label": "Collections",
+      "value": "collections",
+      "nodes": [
+        {
+          "label": "FlipView",
+          "value": "collections.flipview",
+          "disabled": false
+        },
+        {
+          "label": "ListBox",
+          "value": "collections.listbox",
+          "disabled": true
+        },
+        {
+          "label": "ListView",
+          "value": "collections.listview"
+        },
+        {
+          "label": "TreeView",
+          "value": "collections.treeview",
+          "disabled": true
+        },
+        {
+          "label": "TableView",
+          "value": "collections.tableview"
+        }
+      ]
+    },
+    {
+      "label": "Date & time",
+      "value": "date-and-time",
+      "selectable": false,
+      "nodes": [
+        {
+          "label": "CalendarDatePicker",
+          "value": "date-and-time.calendardatepicker",
+          "disabled": true
+        },
+        {
+          "label": "CalendarView",
+          "value": "date-and-time.calendarview"
+        },
+        {
+          "label": "DatePicker",
+          "value": "date-and-time.datepicker",
+          "disabled": true
+        },
+        {
+          "label": "TimePicker",
+          "value": "date-and-time.timepicker",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "label": "Dialogs & flyouts",
+      "value": "dialogs-and-flyouts",
+      "nodes": [
+        {
+          "label": "ContentDialog",
+          "value": "dialogs-and-flyouts.contentdialog"
+        },
+        {
+          "label": "Flyout",
+          "value": "dialogs-and-flyouts.flyout"
+        },
+        {
+          "label": "TeachingTip",
+          "value": "dialogs-and-flyouts.teachingtip",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "label": "Menus & toolbars",
+      "value": "menus-and-toolbars",
+      "disabled": true
+    },
+    {
+      "label": "Layout",
+      "value": "layout",
+      "nodes": [
+        {
+          "label": "Expander",
+          "value": "layout.expander"
+        }
+      ]
+    },
+    {
+      "label": "Navigation",
+      "value": "navigation",
+      "nodes": [
+        {
+          "label": "BreadcrumbBar",
+          "value": "navigation.breadcrumbbar",
+          "disabled": false
+        },
+        {
+          "label": "PipsPager",
+          "value": "navigation.pipspager"
+        },
+        {
+          "label": "NavigationView",
+          "value": "navigation.navigationview",
+          "disabled": true
+        },
+        {
+          "label": "Tabs",
+          "value": "navigation.tabs"
+        }
+      ]
+    },
+    {
+      "label": "Status & info",
+      "value": "status-and-info",
+      "selectable": false,
+      "disabled": true,
+      "nodes": [
+        {
+          "label": "InfoBadge",
+          "value": "status-and-info.infobadge",
+          "disabled": false
+        },
+        {
+          "label": "InfoBar",
+          "value": "status-and-info.infobar",
+          "disabled": false
+        },
+        {
+          "label": "ProgressBar",
+          "value": "status-and-info.progressbar",
+          "disabled": false
+        },
+        {
+          "label": "ProgressRing",
+          "value": "status-and-info.progressring",
+          "disabled": false
+        },
+        {
+          "label": "ToolTip",
+          "value": "status-and-info.tooltip",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "label": "Text",
+      "value": "text",
+      "nodes": [
+        {
+          "label": "AutoSuggestBox",
+          "value": "text.autosuggestbox",
+          "disabled": false
+        },
+        {
+          "label": "SpinBox",
+          "value": "text.numberbox"
+        },
+        {
+          "label": "TextBox",
+          "value": "text.textbox"
+        }
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "label": "Recently added samples",
+      "cardsData": [
+        {
+          "label": "AnnotatedScrollBar",
+          "desc": "A control that extends a regular vertical scrollbar's functionality for easy navigation through large collections.",
+          "src": "ControlImages/AnnotatedScrollBar.png"
+        },
+        {
+          "label": "FilePicker",
+          "desc": "Access files and folders through the file pickers.",
+          "src": "ControlImages/FilePicker.png"
+        },
+        {
+          "label": "ScratchPad",
+          "desc": "Scratch pad for testing simple XAML markup.",
+          "src": "ControlImages/ScratchPad.png"
+        },
+        {
+          "label": "CaptureElement",
+          "desc": "A sample for doing a camera preview.",
+          "src": "ControlImages/CaptureElement.png"
+        },
+        {
+          "label": "ItemsView",
+          "desc": "A control that presents a collection of items using various layouts.",
+          "src": "ControlImages/ItemsView.png"
+        },
+        {
+          "label": "ScrollView",
+          "desc": "A container control that lets the user pan and zoom its content.",
+          "src": "ControlImages/ScrollView.png"
+        },
+        {
+          "label": "Clipboard",
+          "desc": "Copy and paste to and from the system Clipboard.",
+          "src": "ControlImages/Clipboard.png"
+        },
+        {
+          "label": "MapControl",
+          "desc": "Displays a symbolic map of the Earth.",
+          "src": "ControlImages/MapControl.png"
+        },
+        {
+          "label": "SelectorBar",
+          "desc": "Presents information from a small set of different sources. The user can pick one of them.",
+          "src": "ControlImages/Pivot.png"
+        }
+      ]
+    },
+    {
+      "label": "Recently updated samples",
+      "cardsData": [
+        {
+          "label": "AnimatedIcon",
+          "desc": "An element that displays and controls an icon that animates when the user interacts with the control.",
+          "src": "ControlImages/AnimatedIcon.png"
+        },
+        {
+          "label": "Button",
+          "desc": "A control that responds to user input and raises a Click event.",
+          "src": "ControlImages/Button.png"
+        },
+        {
+          "label": "InfoBar",
+          "desc": "An inline message to display app-wide status change information.",
+          "src": "ControlImages/InfoBar.png"
+        },
+        {
+          "label": "RichTextBlock",
+          "desc": "A control that displays formatted text, hyperlinks, inline images, and other rich content.",
+          "src": "ControlImages/RichTextBlock.png"
+        },
+        {
+          "label": "SplitButton",
+          "desc": "A two-part button that displays a flyout when its secondary part is clicked.",
+          "src": "ControlImages/SplitButton.png"
+        },
+        {
+          "label": "TitleBar",
+          "desc": "An example showing a custom UIElement used as the titlebar for the app's window.",
+          "src": "ControlImages/TitleBar.png"
+        },
+        {
+          "label": "AutoSuggestBox",
+          "desc": "A control to provide suggestions as a user is typing.",
+          "src": "ControlImages/AutoSuggestBox.png"
+        },
+        {
+          "label": "CheckBox",
+          "desc": "A control that a user can select or clear.",
+          "src": "ControlImages/Checkbox.png"
+        },
+        {
+          "label": "ListView",
+          "desc": "A control that presents a collection of items in a vertical list.",
+          "src": "ControlImages/ListView.png"
+        },
+        {
+          "label": "ScrollViewer",
+          "desc": "A container control that lets the user pan and zoom its content.",
+          "src": "ControlImages/ScrollViewer.png"
+        },
+        {
+          "label": "SplitView",
+          "desc": "A container that has 2 content areas, with multiple display options for the pane.",
+          "src": "ControlImages/SplitView.png"
+        },
+        {
+          "label": "BreadcrumbBar",
+          "desc": "Shows the trail of navigation taken to the current location.",
+          "src": "ControlImages/BreadcrumbBar.png"
+        },
+        {
+          "label": "ContentDialog",
+          "desc": "A dialog box that can be customized to contain any XAML content.",
+          "src": "ControlImages/ContentDialog.png"
+        },
+        {
+          "label": "RichEditBox",
+          "desc": "A rich text editing control that supports formatted text, hyperlinks, and other rich content.",
+          "src": "ControlImages/RichEditBox.png"
+        },
+        {
+          "label": "Slider",
+          "desc": "A control that lets the user select from a range of values by moving a Thumb control along a track.",
+          "src": "ControlImages/Slider.png"
+        },
+        {
+          "label": "SwipeControl",
+          "desc": "Touch gesture for quick menu actions on items.",
+          "src": "ControlImages/SwipeControl.png"
+        }
+      ]
+    }
+  ],
+  "components": [
+    {
+      "id": "button",
+      "usage": {
+        "imports": "import { Button } from \"@ofluent/ui/button\";",
+        "use": "<Button variant={\"secondary\"}>Standard button</Button>"
+      },
+      "title": "Button",
+      "description": "The Button control provides a Click event to respond to user input from a touch, mouse, keyboard, stylus, or other input device. You can put different kinds of content in a button, such as text or an image, or you can restyle a button to give it a new look.",
+      "installation": true,
+      "examples": [
+        {
+          "name": "A simple Button with text content"
+        },
+        {
+          "name": "All type of buttons"
+        }
+      ]
+    },
+    {
+      "id": "checkbox",
+      "title": "CheckBox",
+      "description": "CheckBox controls let the user select a combination of binary options. In contrast, RadioButton controls allow the user to select from mutually exclusive options. The indeterminate state is used to indicate that an option is set for some, but not all, child options. Don't allow users to set an indeterminate state directly to indicate a third option.",
+      "usage": {
+        "imports": "import { Checkbox } from \"@ofluent/ui/checkbox\";",
+        "use": "<Checkbox label=\"Show Password\" />"
+      },
+      "installation": true,
+      "examples": [
+        {
+          "name": "Simple ToggleButton"
+        }
+      ]
+    },
+    {
+      "id": "comboBox",
+      "title": "ComboBox",
+      "description": "Use a ComboBox when you need to conserve on-screen space and when users select only one option at a time. A ComboBox shows only the currently selected item.",
+      "usage": {
+        "imports": "import {\n  Select,\n  SelectContent,\n  SelectItem,\n  SelectTrigger,\n  SelectValue,\n} from \"@ofluent/ui/select\";",
+        "use": "<Select>\n  <SelectTrigger className=\"w-fit min-w-40\">\n    <SelectValue />\n  </SelectTrigger>\n  <SelectContent>\n    <SelectItem value=\"blue\">Blue</SelectItem>\n    <SelectItem value=\"green\">Green</SelectItem>\n    <SelectItem value=\"red\">Red</SelectItem>\n    <SelectItem value=\"yellow\">Yellow</SelectItem>\n  </SelectContent>\n</Select>"
+      },
+      "installation": true,
+      "examples": [
+        {
+          "name": "A ComboBox with items defined inline and its width set"
+        }
+      ]
+    },
+    {
+      "id": "dialog",
+      "usage": {
+        "imports": "import { Button } from \"@ofluent/ui/button\";\nimport {\n  Dialog,\n  DialogBody,\n  DialogDescription,\n  DialogFooter,\n  DialogHeader,\n  DialogContent,\n  DialogTitle,\n  DialogTrigger,\n  DialogClose,\n} from \"@ofluent/ui/dialog\";",
+        "use": "\n<Dialog>\n  <DialogTrigger render={<Button variant=\"secondary\" />}>TriggerContent</DialogTrigger>\n  <DialogContent className=\"sm:max-w-[425px]\">\n    <DialogBody>\n      <DialogHeader>\n        <DialogTitle>Title</DialogTitle>\n        <DialogDescription>\n          description.\n        </DialogDescription>\n      </DialogHeader>\n      <div className=\"\">&lt;content&gt;</div>\n    </DialogBody>\n    <DialogFooter>\n      <DialogClose render={<Button />}>Save</DialogClose>\n      <DialogClose render={<Button variant=\"secondary\" />}>Cancel</DialogClose>\n    </DialogFooter>\n  </DialogContent>\n</Dialog>"
+      },
+      "title": "ContentDialog",
+      "description": "Use a ContentDialog to show relavant information or to provide a modal dialog experience that can show content.",
+      "installation": true,
+      "examples": [
+        {
+          "name": "A basic content dialog with content"
+        },
+        {
+          "name": "Content dialog with Titlebar"
+        }
+      ]
+    },
+    {
+      "id": "dropDownButton",
+      "usage": {
+        "imports": "import { Button } from \"@ofluent/ui/button\";",
+        "use": "<Button variant={\"secondary\"}>Standard button</Button>"
+      },
+      "title": "DropDownButton",
+      "description": "A control that drops down a flyout of choices from which one can be chosen.",
+      "installation": true,
+      "examples": [
+        {
+          "name": "Simple DropDownButton"
+        },
+        {
+          "name": "DropDownButton Advance"
+        },
+        {
+          "name": "DropDownButton with Icons"
+        }
+      ]
+    },
+    {
+      "id": "listView",
+      "usage": {
+        "imports": "",
+        "use": ""
+      },
+      "title": "ListView",
+      "description": "The ListView lets you show a collection of items in a list that scrolls vertically.",
+      "installation": true,
+      "examples": [
+        {
+          "name": "Basic ListView with Simple DataTemplate"
+        },
+        {
+          "name": "Basic ListView with Custom Child Elements"
+        }
+      ]
+    },
+    {
+      "id": "radio",
+      "title": "RadioButton",
+      "description": "Use RadioButtons to let a user choose between mutually exclusive, related options. Generally contained within a RadioButtons group control.",
+      "usage": {
+        "imports": "import {\n  RadioGroup,\n  RadioGroupItemPlus,\n} from \"@ofluent/ui/radio-group\";",
+        "use": "<RadioGroup>\n  <RadioGroupItemPlus value=\"option-1\">Option 1</RadioGroupItemPlus>\n  <RadioGroupItemPlus value=\"option-2\">Option 2</RadioGroupItemPlus>\n</RadioGroup>"
+      },
+      "installation": true,
+      "examples": [
+        {
+          "name": "A group of RadioButton controls in a RadioButtons group"
+        }
+      ]
+    },
+    {
+      "id": "switch",
+      "usage": {
+        "imports": "import { Switch } from \"@ofluent/ui/switch\";",
+        "use": "<Switch />"
+      },
+      "title": "ToggleSwitch",
+      "description": "Use ToggleSwitch controls to present users with exactly two mutually exclusive options (like on/off), where choosing an option results in an immediate commit. A toggle switch should have a single label.",
+      "installation": true,
+      "examples": [
+        {
+          "name": "A simple ToggleSwitch"
+        }
+      ]
+    },
+    {
+      "id": "table",
+      "usage": {
+        "imports": "",
+        "use": ""
+      },
+      "title": "TableView",
+      "description": "The TableView displays items using standard HTML table elements letting you organize data in rows.",
+      "installation": true,
+      "examples": [
+        {
+          "name": "Basic TableView with Simple DataTemplate"
+        }
+      ]
+    },
+    {
+      "id": "tabs",
+      "usage": {
+        "imports": "import { Pivot, Tabs, TabsContent } from \"@ofluent/ui/tabs\";",
+        "use": "<Tabs defaultValue=\"powderblue\" className=\"w-[400px]\">\n  <Pivot.TabsList animated={false}>\n    <Pivot.TabsTrigger value=\"powderblue\">\n      PowderBlue\n    </Pivot.TabsTrigger>\n  </Pivot.TabsList>\n  <TabsContent value=\"powderblue\">\n    PowderBlue is the current-tab\n  </TabsContent>\n</Tabs>"
+      },
+      "title": "Tabs",
+      "description": "Switch between related panels with a Pivot, a segmented text control, or segmented icon tools.",
+      "installation": true,
+      "examples": [
+        {
+          "name": "Pivot navigation"
+        },
+        {
+          "name": "Segmented tabs"
+        },
+        {
+          "name": "Toggle tabs"
+        }
+      ]
+    },
+    {
+      "id": "textBox",
+      "usage": {
+        "imports": "import { LineEdit } from \"@ofluent/ui/line-edit\";",
+        "use": "<LineEdit placeholder=\"Name\" />"
+      },
+      "title": "TextBox",
+      "description": "Use a TextBox to let a user enter simple text input in your app. You can add a header and placeholder text to let the user know what the TextBox is for, and you can customize it in other ways.",
+      "installation": true,
+      "examples": [
+        {
+          "name": "A simple TextBox"
+        },
+        {
+          "name": "1with clear button"
+        },
+        {
+          "name": "Password input"
+        },
+        {
+          "name": "Multiline text area"
+        }
+      ]
+    },
+    {
+      "id": "toggleButton",
+      "usage": {
+        "imports": "import { Toggle } from \"@ofluent/ui/toggle\";",
+        "use": "<Toggle>ToggleButton</Toggle>"
+      },
+      "title": "ToggleButton",
+      "description": "A ToggleButton looks like a Button, but works like a CheckBox. It typically has two states, checked (on) or unchecked (off).",
+      "installation": true,
+      "examples": [
+        {
+          "name": "Simple ToggleButton"
+        }
+      ]
+    }
+  ]
+}

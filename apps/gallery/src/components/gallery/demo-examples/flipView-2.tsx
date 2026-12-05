@@ -1,0 +1,39 @@
+"use client";
+import { FlipView, FlipViewItem } from "@ofluent/ui/flip-view";
+import {
+  type AutoSidebarFields,
+  Showcase,
+  useAutoSidebarFields,
+} from "../demo-helpers";
+
+const config = [
+  { type: "toggle", key: "disabled", label: "Disable control", value: false },
+] as const satisfies AutoSidebarFields[];
+
+export default function Demo() {
+  const { options, rendered } = useAutoSidebarFields(config);
+  return (
+    <>
+      <Showcase.PreviewMain>
+        <FlipView
+          aria-label="Vertical photos"
+          orientation="vertical"
+          disabled={options.disabled}
+        >
+          {["cliff", "grapes", "rainier", "sunset", "valley"].map((name) => (
+            <FlipViewItem key={name} label={name}>
+              <img
+                src={`/SampleMedia/${name}.jpg`}
+                alt={name}
+                draggable={false}
+              />
+            </FlipViewItem>
+          ))}
+        </FlipView>
+      </Showcase.PreviewMain>
+      <Showcase.PreviewPanel className="flex flex-col gap-4 text-sm">
+        {rendered}
+      </Showcase.PreviewPanel>
+    </>
+  );
+}
