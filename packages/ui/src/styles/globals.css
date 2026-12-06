@@ -272,17 +272,31 @@
   font-display: block;
 }
 .ofluent-indicator {
-  @apply relative;
-}
-.ofluent-indicator:where(
+  &:not(tr),
+  &:is(tr) > td:first-child {
+    @apply relative;
+  }
+
+  &:where(
     [aria-current="page"],
     [aria-selected="true"],
     [data-selected]:not([data-selected="false"])
-  )::before {
-  content: "";
-  left: var(--ind-offset, 0px);
-  height: 45%;
-  @apply absolute top-1/4 w-0.75 rounded-full bg-primary;
+  ) {
+    &:not(tr)::before,
+    &:is(tr) > td:first-child::before {
+      content: "";
+      left: var(--ind-offset, 0px);
+      height: 45%;
+      @apply absolute top-1/4 w-0.75 rounded-full bg-primary;
+    }
+
+    &:active {
+      &:not(tr)::before,
+      &:is(tr) > td:first-child::before {
+        @apply scale-y-75;
+      }
+    }
+  }
 }
 .fluent-radio {
   transition: color 150ms;

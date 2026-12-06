@@ -176,7 +176,7 @@ export function ComponentPage({ id }: { id: string }) {
       ? 'const items = [\n  { value: "blue", label: "Blue" },\n  { value: "green", label: "Green" },\n  { value: "red", label: "Red" },\n  { value: "yellow", label: "Yellow" },\n];\n\n<ComboBox aria-label="Colors" options={items} defaultValue="red" />'
       : (referenceUsage?.use ?? code);
   return (
-    <article className="gallery-view pt-0">
+    <article className="gallery-view pt-0 [contain:inline-size]">
       <DocsHeader title={component.title}>
         <DocumentationLinks embla={id === "flipView"} />
       </DocsHeader>

@@ -1,5 +1,6 @@
 "use client";
 import { List, ListItem, useList } from "@ofluent/ui/collection";
+import { ScrollArea } from "@ofluent/ui/scroll-area";
 import { useEffect, useMemo } from "react";
 import { Showcase } from "../demo-helpers";
 
@@ -24,15 +25,16 @@ export default function Demo() {
 
   return (
     <Showcase.PreviewMain>
-      <div
+      <ScrollArea
         id="listview"
-        {...list.forContainer}
-        className="no-scrollbar max-h-96 max-w-md min-w-sm scroll-py-1 scroll-pt-11 overflow-auto rounded-md border"
+        viewportProps={list.forContainer}
+        viewportClassName="scroll-py-1 scroll-pt-11"
+        className="h-96 w-full max-w-md min-w-0 rounded-md border"
       >
         <List
           As="table"
           // data-alternating-row
-          className="fluent-table table min-w-full table-auto select-none"
+          className="fluent-table table w-full min-w-sm table-auto select-none"
         >
           <thead className="z-10">
             <tr
@@ -58,7 +60,7 @@ export default function Demo() {
             ))}
           </tbody>
         </List>
-      </div>
+      </ScrollArea>
     </Showcase.PreviewMain>
   );
 }

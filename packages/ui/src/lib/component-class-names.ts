@@ -6,7 +6,7 @@ export const dropdownMenuItemBaseClassNames =
   "fluent-menu-item relative flex items-center gap-3 text-[14px] outline-none cursor-default data-disabled:opacity-40 min-h-8 rounded-sm py-1.5 select-none data-highlighted:not-data-disabled:bg-foreground/6 active:not-data-disabled:bg-foreground/4 active:not-data-disabled:text-foreground/80 data-selected:bg-foreground/[6.5%] data-checked:bg-foreground/[6.5%]";
 
 export const listItemBaseClassNames =
-  "ofluent-indicator relative cursor-default rounded text-sm outline-none select-none data-disabled:opacity-40 hover:not-data-disabled:not-aria-selected:bg-foreground/5 data-highlighted:not-data-disabled:not-aria-selected:bg-foreground/5 active:not-data-disabled:bg-foreground/4 active:not-data-disabled:text-foreground/80 aria-selected:bg-foreground/8 aria-selected:hover:bg-foreground/4 aria-selected:active:not-data-disabled:bg-foreground/6 aria-selected:active:before:scale-y-75";
+  "ofluent-indicator relative cursor-default rounded text-sm outline-none select-none data-disabled:opacity-40 hover:not-data-disabled:not-aria-selected:bg-foreground/5 data-highlighted:not-data-disabled:not-aria-selected:bg-foreground/5 active:not-data-disabled:bg-foreground/4 active:not-data-disabled:text-foreground/80 aria-selected:bg-foreground/8 aria-selected:hover:bg-foreground/4 aria-selected:active:not-data-disabled:bg-foreground/6";
 
 export const dropdownMenuPopupBaseClassNames =
   "isolate border rounded-lg bg-popover text-popover-foreground p-1 outline-none border-scheme/25 opacity-100 data-starting-style:opacity-0 data-ending-style:opacity-0";
