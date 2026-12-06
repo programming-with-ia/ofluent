@@ -62,7 +62,9 @@ export function AccordionContent({
           : props.style),
       })}
     >
-      <div className={cn("p-4", className)}>{children}</div>
+      <div className={cn("fluent-accordion-content p-4", className)}>
+        {children}
+      </div>
     </Primitive.Panel>
   );
 }

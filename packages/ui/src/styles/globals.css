@@ -321,6 +321,10 @@
 .fluent-flyout.spin-box-flyout {
   @apply p-1.5;
 }
+.fluent-popup .fluent-scroll-area,
+.fluent-flyout.spin-box-flyout .fluent-scroll-area {
+  @apply -mr-1.5 pr-1.5;
+}
 .fluent-flyout[data-starting-style] {
   transform: translate(var(--flyout-enter-x), var(--flyout-enter-y));
 }
@@ -392,7 +396,15 @@
   scale: 0.95;
 }
 .fluent-accordion-panel {
-  transition: height 200ms ease-out;
+  transition: height 150ms ease-out;
+}
+.fluent-accordion-content {
+  transform: translateY(0);
+  transition: transform 150ms ease-out;
+}
+.fluent-accordion-panel[data-starting-style] > .fluent-accordion-content,
+.fluent-accordion-panel[data-ending-style] > .fluent-accordion-content {
+  transform: translateY(-100%);
 }
 .fluent-slider-thumb::before {
   content: "";
@@ -457,13 +469,13 @@ input::-ms-reveal {
   transition:
     opacity 150ms,
     translate 150ms;
-  @apply relative isolate max-h-[var(--available-height)] overflow-x-hidden overflow-y-auto p-1.5 rounded-[7px] text-popover-foreground opacity-100 outline-none;
+  @apply relative isolate flex flex-col max-h-[var(--available-height)] overflow-visible bg-transparent p-1.5 rounded-[7px] text-popover-foreground opacity-100 outline-none;
 }
 .reference-select-background {
   transform: scaleY(1);
   transform-origin: var(--transform-origin);
   animation: reference-select-background-enter 200ms ease-out forwards;
-  @apply absolute -z-1 inset-0 border border-solid border-scheme/15 rounded-[7px] bg-popover;
+  @apply pointer-events-none absolute -z-1 inset-0 border border-solid border-scheme/15 rounded-[7px] bg-popover;
 }
 .reference-select-popup:has(
     .reference-select-list > [data-selected]:first-child
@@ -527,6 +539,9 @@ input::-ms-reveal {
 .reference-popup-clip .reference-popup-slide {
   translate: none;
   @apply overflow-y-auto pointer-events-auto opacity-100 transform-none transition-none animate-none;
+}
+.reference-popup-clip .reference-popup-slide[data-ending-style] {
+  transform: none;
 }
 .reference-popup-slide[data-side="top"] {
   --popup-enter-y: 50%;

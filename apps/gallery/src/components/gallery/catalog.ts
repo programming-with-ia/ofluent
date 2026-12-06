@@ -2,6 +2,22 @@ import reference from "./reference-data.json";
 
 export const extraComponents = [
   {
+    id: "settingsControls",
+    title: "Settings controls",
+    description:
+      "Organize preferences with settings cards, expandable rows, and labeled groups.",
+    usage: {
+      imports:
+        'import { SettingsCard, SettingsExpander, SettingsGroup, SettingsPanelRow } from "@ofluent/ui/settings";\nimport { Switch } from "@ofluent/ui/switch";',
+      use: '<SettingsGroup header="Preferences">\n  <SettingsCard header="Notifications" description="Receive app updates.">\n    <Switch aria-label="Notifications" />\n  </SettingsCard>\n</SettingsGroup>',
+    },
+    examples: [
+      { name: "Cards with controls, actions, and navigation" },
+      { name: "Expandable settings with an independent header control" },
+      { name: "App rows with options menus" },
+    ],
+  },
+  {
     id: "calendarView",
     title: "CalendarView",
     description:

@@ -28,6 +28,9 @@ import ratingControlExample1 from "./demo-examples/ratingControl-1";
 import ratingControlExample2 from "./demo-examples/ratingControl-2";
 import repeatButtonExample0 from "./demo-examples/repeatButton-0";
 import scrollbarExample0 from "./demo-examples/scrollbar-0";
+import settingsControlsExample0 from "./demo-examples/settingsControls-0";
+import settingsControlsExample1 from "./demo-examples/settingsControls-1";
+import settingsControlsExample2 from "./demo-examples/settingsControls-2";
 import sliderExample0 from "./demo-examples/slider-0";
 import sliderExample1 from "./demo-examples/slider-1";
 import sliderExample2 from "./demo-examples/slider-2";
@@ -41,6 +44,11 @@ import toggleSplitButtonExample1 from "./demo-examples/toggleSplitButton-1";
 import toolTipExample0 from "./demo-examples/toolTip-0";
 
 const examples: Record<string, ComponentType<{ disabled?: boolean }>[]> = {
+  settingsControls: [
+    settingsControlsExample0,
+    settingsControlsExample1,
+    settingsControlsExample2,
+  ],
   calendarView: [calendarViewExample0, calendarViewExample1],
   pipsPager: [pipsPagerExample0, pipsPagerExample1],
   flipView: [flipViewExample0, flipViewExample1, flipViewExample2],

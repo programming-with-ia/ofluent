@@ -1,14 +1,14 @@
 export const installationPrompt = `Install OFluent components into my existing project.
 
-Repository: <GITHUB_URL>
+Repository: https://github.com/programming-with-ia/ofluent
 Existing local OFluent checkout, if available: <LOCAL_PATH_OR_LEAVE_BLANK>
 Components to install: <COMPONENTS_OR_DESCRIBE_THE_UI_YOU_NEED>
 
 1. Inspect my project first. Read its instructions and identify the app directory, framework, React version, package manager, TypeScript aliases, Tailwind version, global stylesheet, and theme setup. Preserve existing work and follow the project's conventions. If the requested components are unclear, ask which ones I need.
 
 2. Use the local OFluent checkout if I supplied one, and verify that it contains packages/ui/src. Otherwise, clone the repository into a separate reference directory using:
-   git clone --depth 1 <GITHUB_URL> <REFERENCE_DIRECTORY>
-   Replace the placeholders before running the command. If the repository URL is still missing and no usable local checkout exists, ask me for one. Do not clone over my application or an existing directory. Read the source from the checkout; do not move or delete its files.
+   git clone --depth 1 https://github.com/programming-with-ia/ofluent <REFERENCE_DIRECTORY>
+   Choose a separate reference directory before running the command. Do not clone over my application or an existing directory. Read the source from the checkout; do not move or delete its files.
 
 3. Copy the requested components from packages/ui/src/components into components/ofluent/, or src/components/ofluent/ if my app uses src/. Follow their imports recursively and copy the supporting components, helpers, icons, and assets they actually need. Keep supporting lib files and icon modules under the same ofluent directory, preserving the source structure where practical. Copy only the requested UI code and its dependencies. Exclude gallery demos, local reference checkouts, and node_modules. Preserve applicable license notices.
 

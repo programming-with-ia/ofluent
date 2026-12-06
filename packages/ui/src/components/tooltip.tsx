@@ -55,7 +55,7 @@ export function TooltipContent({
           {...props}
           data-slot="tooltip-content"
           className={cn(
-            "elevation-16 max-w-[min(320px,var(--available-width))] rounded-[4px] border border-solid border-(--tooltip-border) [background:var(--tooltip-background)] text-[color:var(--tooltip-foreground)] pt-1.5 px-2.25 pb-2 text-[12px] leading-4.5 [overflow-wrap:anywhere] opacity-100 transition-opacity duration-150 ease-[ease] data-starting-style:opacity-0 data-ending-style:opacity-0 data-instant:transition-none supports-[backdrop-filter:blur(20px)]:[background:var(--tooltip-acrylic)] supports-[backdrop-filter:blur(20px)]:[backdrop-filter:blur(20px)_saturate(150%)]",
+            "elevation-16 max-w-[min(320px,var(--available-width))] rounded-[4px] border border-solid border-(--tooltip-border) [background:var(--tooltip-background)] text-[color:var(--tooltip-foreground)] pt-1.5 px-2.25 pb-2 text-[12px] leading-4.5 wrap-anywhere opacity-100 transition-opacity duration-150 ease-[ease] data-starting-style:opacity-0 data-ending-style:opacity-0 data-instant:transition-none supports-[backdrop-filter:blur(20px)]:[background:var(--tooltip-acrylic)] supports-[backdrop-filter:blur(20px)]:[backdrop-filter:blur(20px)_saturate(150%)]",
             className,
           )}
         />

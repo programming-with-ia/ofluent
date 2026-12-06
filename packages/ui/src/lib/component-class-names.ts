@@ -1,3 +1,4 @@
+//! remove all not-data-disabled:* if possible only
 export const checkboxRadioControlClassNames =
   "bg-scheme/8 relative inline-flex size-5 shrink-0 items-center justify-center border outline-none data-checked:bg-primary data-disabled:pointer-events-none focus-visible:outline-2 focus-visible:outline-solid focus-visible:outline-opposite focus-visible:outline-offset-2";
 

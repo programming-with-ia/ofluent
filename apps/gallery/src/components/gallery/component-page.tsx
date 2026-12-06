@@ -70,7 +70,7 @@ function Example({
             <ComponentDemo id={id} index={index} />
           )}
         </div>
-        <Accordion>
+        <Accordion className="min-w-0 [contain:inline-size]">
           <AccordionItem
             value="source"
             className="rounded-none border-0 border-t border-scheme/15"
@@ -85,7 +85,7 @@ function Example({
                   </Pivot.TabsList>
                   <TabsContent
                     value="tsx"
-                    className="no-scrollbar max-h-72 overflow-y-auto text-sm select-text"
+                    className="no-scrollbar min-w-0 max-h-72 overflow-auto text-sm select-text"
                   >
                     <CodeBlock
                       code={code}
@@ -128,6 +128,7 @@ export function ComponentPage({ id }: { id: string }) {
     referenceSource[id as keyof typeof referenceSource]?.[0] ??
     '<EditableComboBox aria-label="Choose a font" items={["Arial", "Segoe UI"]} />';
   const fileById: Record<string, string> = {
+    settingsControls: "settings",
     calendarView: "calendar-view",
     pipsPager: "pips-pager",
     breadcrumbBar: "breadcrumb-bar",

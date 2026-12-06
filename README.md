@@ -1,5 +1,7 @@
 # OFluent
 
+[Source repository](https://github.com/programming-with-ia/ofluent) · [Report a bug or request a component](https://github.com/programming-with-ia/ofluent/issues/new)
+
 OFluent is an independent React component library inspired by WinUI 3 and the WinUI 3 Gallery. It is not affiliated with or endorsed by Microsoft.
 
 OFluent uses Base UI headless primitives, React components, and Tailwind CSS. It is currently under development. Copy components into your project using the coding-agent prompt on the Installation page.
@@ -36,6 +38,8 @@ The shared stylesheet scans UI sources for Tailwind utilities; the gallery style
 Use the pnpm version pinned in `package.json`.
 
 ```sh
+git clone https://github.com/programming-with-ia/ofluent
+cd ofluent
 pnpm install
 pnpm dev
 ```

@@ -2,24 +2,29 @@
   "navigation": [
     {
       "label": "Home",
-      "value": "home"
+      "value": "home",
+      "tags": ["overview", "start"]
     },
     {
       "label": "Introduction",
-      "value": "introduction"
+      "value": "introduction",
+      "tags": ["getting started", "about"]
     },
     {
       "label": "Installation",
-      "value": "installation"
+      "value": "installation",
+      "tags": ["setup", "install", "package"]
     },
     {
       "label": "Theming",
-      "value": "theming"
+      "value": "theming",
+      "tags": ["theme", "colors", "dark mode", "appearance"]
     },
     "Components",
     {
       "label": "All",
-      "value": "all"
+      "value": "all",
+      "tags": ["components", "catalog"]
     },
     {
       "label": "Basic input",
@@ -27,60 +32,74 @@
       "nodes": [
         {
           "label": "Button",
-          "value": "basic-input.button"
+          "value": "basic-input.button",
+          "tags": ["basic input", "click", "action"]
         },
         {
           "label": "DropDownButton",
-          "value": "basic-input.dropdownbutton"
+          "value": "basic-input.dropdownbutton",
+          "tags": ["basic input", "dropdown", "menu"]
         },
         {
           "label": "RepeatButton",
           "value": "basic-input.repeatbutton",
-          "disabled": false
+          "disabled": false,
+          "tags": ["basic input", "hold", "repeat"]
         },
         {
           "label": "ToggleButton",
-          "value": "basic-input.togglebutton"
+          "value": "basic-input.togglebutton",
+          "tags": ["basic input", "toggle", "pressed"]
         },
         {
           "label": "SplitButton",
-          "value": "basic-input.splitbutton"
+          "value": "basic-input.splitbutton",
+          "tags": ["basic input", "split", "menu", "action"]
         },
         {
           "label": "ToggleSplitButton",
           "value": "basic-input.togglesplitbutton",
-          "disabled": false
+          "disabled": false,
+          "tags": ["basic input", "toggle", "split", "menu"]
         },
         {
           "label": "CheckBox",
-          "value": "basic-input.checkbox"
+          "value": "basic-input.checkbox",
+          "tags": ["basic input", "check", "selection"]
         },
         {
           "label": "ColorPicker",
           "value": "basic-input.colorpicker",
-          "disabled": true
+          "disabled": true,
+          "tags": ["basic input", "color", "palette"]
         },
         {
           "label": "ComboBox",
-          "value": "basic-input.combobox"
+          "value": "basic-input.combobox",
+          "tags": ["basic input", "select", "dropdown"]
         },
         {
           "label": "RadioButton",
-          "value": "basic-input.radiobutton"
+          "value": "basic-input.radiobutton",
+          "tags": ["basic input", "radio", "selection"]
         },
         {
           "label": "RatingControl",
-          "value": "basic-input.ratingcontrol"
+          "value": "basic-input.ratingcontrol",
+          "tags": ["basic input", "rating", "stars"]
         },
         {
           "label": "Slider",
-          "value": "basic-input.slider"
+          "value": "basic-input.slider",
+          "tags": ["basic input", "range", "value"]
         },
         {
           "label": "ToggleSwitch",
-          "value": "basic-input.toggleswitch"
+          "value": "basic-input.toggleswitch",
+          "tags": ["basic input", "switch", "toggle", "on off"]
         }
-      ]
+      ],
+      "tags": ["basic input"]
     },
     {
       "label": "Collections",
@@ -89,27 +108,33 @@
         {
           "label": "FlipView",
           "value": "collections.flipview",
-          "disabled": false
+          "disabled": false,
+          "tags": ["collections", "carousel", "images"]
         },
         {
           "label": "ListBox",
           "value": "collections.listbox",
-          "disabled": true
+          "disabled": true,
+          "tags": ["collections", "list", "selection"]
         },
         {
           "label": "ListView",
-          "value": "collections.listview"
+          "value": "collections.listview",
+          "tags": ["collections", "list", "collection"]
         },
         {
           "label": "TreeView",
           "value": "collections.treeview",
-          "disabled": true
+          "disabled": true,
+          "tags": ["collections", "tree", "hierarchy"]
         },
         {
           "label": "TableView",
-          "value": "collections.tableview"
+          "value": "collections.tableview",
+          "tags": ["collections", "table", "rows"]
         }
-      ]
+      ],
+      "tags": ["collections"]
     },
     {
       "label": "Date & time",
@@ -119,23 +144,28 @@
         {
           "label": "CalendarDatePicker",
           "value": "date-and-time.calendardatepicker",
-          "disabled": true
+          "disabled": true,
+          "tags": ["date & time", "calendardatepicker"]
         },
         {
           "label": "CalendarView",
-          "value": "date-and-time.calendarview"
+          "value": "date-and-time.calendarview",
+          "tags": ["date & time", "calendar", "date"]
         },
         {
           "label": "DatePicker",
           "value": "date-and-time.datepicker",
-          "disabled": true
+          "disabled": true,
+          "tags": ["date & time", "date", "picker"]
         },
         {
           "label": "TimePicker",
           "value": "date-and-time.timepicker",
-          "disabled": true
+          "disabled": true,
+          "tags": ["date & time", "time", "picker"]
         }
-      ]
+      ],
+      "tags": ["date & time"]
     },
     {
       "label": "Dialogs & flyouts",
@@ -143,23 +173,28 @@
       "nodes": [
         {
           "label": "ContentDialog",
-          "value": "dialogs-and-flyouts.contentdialog"
+          "value": "dialogs-and-flyouts.contentdialog",
+          "tags": ["dialogs & flyouts", "dialog", "modal"]
         },
         {
           "label": "Flyout",
-          "value": "dialogs-and-flyouts.flyout"
+          "value": "dialogs-and-flyouts.flyout",
+          "tags": ["dialogs & flyouts", "popover", "popup"]
         },
         {
           "label": "TeachingTip",
           "value": "dialogs-and-flyouts.teachingtip",
-          "disabled": false
+          "disabled": false,
+          "tags": ["dialogs & flyouts", "tip", "onboarding"]
         }
-      ]
+      ],
+      "tags": ["dialogs & flyouts"]
     },
     {
       "label": "Menus & toolbars",
       "value": "menus-and-toolbars",
-      "disabled": true
+      "disabled": true,
+      "tags": ["menus & toolbars"]
     },
     {
       "label": "Layout",
@@ -167,9 +202,11 @@
       "nodes": [
         {
           "label": "Expander",
-          "value": "layout.expander"
+          "value": "layout.expander",
+          "tags": ["layout", "accordion", "collapse"]
         }
-      ]
+      ],
+      "tags": ["layout"]
     },
     {
       "label": "Navigation",
@@ -178,22 +215,27 @@
         {
           "label": "BreadcrumbBar",
           "value": "navigation.breadcrumbbar",
-          "disabled": false
+          "disabled": false,
+          "tags": ["navigation", "breadcrumb", "path"]
         },
         {
           "label": "PipsPager",
-          "value": "navigation.pipspager"
+          "value": "navigation.pipspager",
+          "tags": ["navigation", "pagination", "pages"]
         },
         {
           "label": "NavigationView",
           "value": "navigation.navigationview",
-          "disabled": true
+          "disabled": true,
+          "tags": ["navigation", "navigationview"]
         },
         {
           "label": "Tabs",
-          "value": "navigation.tabs"
+          "value": "navigation.tabs",
+          "tags": ["navigation", "pivot", "tab", "panels"]
         }
-      ]
+      ],
+      "tags": ["navigation"]
     },
     {
       "label": "Status & info",
@@ -204,29 +246,35 @@
         {
           "label": "InfoBadge",
           "value": "status-and-info.infobadge",
-          "disabled": false
+          "disabled": false,
+          "tags": ["status & info", "badge", "count"]
         },
         {
           "label": "InfoBar",
           "value": "status-and-info.infobar",
-          "disabled": false
+          "disabled": false,
+          "tags": ["status & info", "alert", "message"]
         },
         {
           "label": "ProgressBar",
           "value": "status-and-info.progressbar",
-          "disabled": false
+          "disabled": false,
+          "tags": ["status & info", "progress", "loading"]
         },
         {
           "label": "ProgressRing",
           "value": "status-and-info.progressring",
-          "disabled": false
+          "disabled": false,
+          "tags": ["status & info", "spinner", "loading"]
         },
         {
           "label": "ToolTip",
           "value": "status-and-info.tooltip",
-          "disabled": false
+          "disabled": false,
+          "tags": ["status & info", "hint", "hover"]
         }
-      ]
+      ],
+      "tags": ["status & info"]
     },
     {
       "label": "Text",
@@ -235,17 +283,21 @@
         {
           "label": "AutoSuggestBox",
           "value": "text.autosuggestbox",
-          "disabled": false
+          "disabled": false,
+          "tags": ["text", "autocomplete", "search", "suggestions"]
         },
         {
           "label": "SpinBox",
-          "value": "text.numberbox"
+          "value": "text.numberbox",
+          "tags": ["text", "number", "spinbox", "numeric"]
         },
         {
           "label": "TextBox",
-          "value": "text.textbox"
+          "value": "text.textbox",
+          "tags": ["text", "input", "line edit"]
         }
-      ]
+      ],
+      "tags": ["text"]
     }
   ],
   "collections": [
@@ -595,6 +647,48 @@
           "name": "Simple ToggleButton"
         }
       ]
+    }
+  ],
+  "searchItems": [
+    {
+      "label": "Elevation",
+      "value": "elevation",
+      "tags": ["shadow", "depth", "layers"]
+    },
+    {
+      "label": "Iconography",
+      "value": "iconography",
+      "tags": ["icons", "symbols", "segoe"]
+    },
+    {
+      "label": "Settings",
+      "value": "settings",
+      "tags": ["preferences", "theme", "appearance"]
+    },
+    {
+      "label": "Settings controls",
+      "value": "settingsControls",
+      "tags": ["preferences", "cards", "groups"]
+    },
+    {
+      "label": "Cards",
+      "value": "cards",
+      "tags": ["card", "container", "content"]
+    },
+    {
+      "label": "Expander",
+      "value": "accordion",
+      "tags": ["accordion", "expand", "collapse"]
+    },
+    {
+      "label": "ScrollView",
+      "value": "scrollbar",
+      "tags": ["scroll", "scrollbar", "overflow"]
+    },
+    {
+      "label": "AutoSuggestBox",
+      "value": "autoSuggestBox",
+      "tags": ["autocomplete", "search", "suggestions"]
     }
   ]
 }

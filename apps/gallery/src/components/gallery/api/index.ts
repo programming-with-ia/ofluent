@@ -20,6 +20,7 @@ import { radioApi } from "./radio";
 import { ratingControlApi } from "./ratingControl";
 import { repeatButtonApi } from "./repeatButton";
 import { scrollbarApi } from "./scrollbar";
+import { settingsControlsApi } from "./settingsControls";
 import { sliderApi } from "./slider";
 import { spinBoxApi } from "./spinBox";
 import { splitButtonApi } from "./splitButton";
@@ -34,6 +35,7 @@ import { toolTipApi } from "./toolTip";
 import type { ApiReference } from "./types";
 
 export const apiReferences = {
+  settingsControls: settingsControlsApi,
   button: buttonApi,
   checkbox: checkboxApi,
   comboBox: comboBoxApi,
