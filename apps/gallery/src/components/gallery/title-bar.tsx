@@ -2,6 +2,7 @@
 import { Button } from "@ofluent/ui/button";
 import { SegoeIcon } from "@ofluent/ui/segoe-icon";
 import * as TitleBar from "@ofluent/ui/title-bar";
+import Image from "next/image";
 import { useTheme } from "next-themes";
 
 export function GalleryTitleBar({ onMenuClick }: { onMenuClick: () => void }) {
@@ -17,7 +18,15 @@ export function GalleryTitleBar({ onMenuClick }: { onMenuClick: () => void }) {
       >
         <SegoeIcon icon="GlobalNavigationButton" />
       </Button>
-      <TitleBar.Icon className="rounded-full bg-primary" />
+      <TitleBar.Icon className="shrink-0">
+        <Image
+          src="/ofluent-logo.png"
+          alt=""
+          width={20}
+          height={20}
+          unoptimized
+        />
+      </TitleBar.Icon>
       <TitleBar.Title>OFluent Gallery</TitleBar.Title>
       <TitleBar.Buttons>
         <Button

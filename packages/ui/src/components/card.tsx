@@ -9,7 +9,7 @@ const cardFocusClassNames =
 
 const cardInfoCardClassNames = clsxLite(
   cardFocusClassNames,
-  "info-card hover:bg-card-transparent-hover active:bg-card-transparent-active relative flex min-h-22 items-center gap-6 border border-solid border-background rounded-sm py-3.5 px-5 bg-card-transparent",
+  "info-card hover:bg-card-transparent-hover active:bg-card-transparent-active relative flex h-24 items-start gap-4 border border-solid border-background rounded-lg p-2 bg-card-transparent max-[640px]:h-30",
 );
 
 export function Card({ className, ...props }: ComponentProps<"div">) {
@@ -72,6 +72,7 @@ export type GalleryCardProps = {
   src?: string;
   icon?: ReactNode;
   href?: string;
+  disabled?: boolean;
   className?: string;
 };
 export function TileCard({
@@ -87,28 +88,32 @@ export function TileCard({
       href={href}
       className={cn(
         cardFocusClassNames,
-        "tile-card hover:bg-card-transparent-active active:bg-card-transparent relative flex min-h-55.5 flex-col gap-1 border border-solid border-border rounded-[7px] p-6 bg-card outline-none flex-[0_0_224px]",
+        "tile-card hover:bg-card-transparent-active active:bg-card-transparent relative grid h-43 grid-rows-[36px_minmax(0,1fr)] gap-4 border border-solid border-border rounded-lg p-6 bg-card outline-none flex-[0_0_232px]",
         className,
       )}
     >
-      {src ? (
-        <Image
-          src={`/${src.replace(/^\//, "")}`}
-          width={56}
-          height={56}
-          alt=""
-          className="size-14 object-contain"
-        />
-      ) : (
-        icon
-      )}
-      <span title={label} className="mt-3 truncate text-lg leading-snug">
-        {label}
-      </span>
-      <p className="text-xs text-card-foreground">{desc}</p>
+      <div className="size-9 [&>svg]:size-full [&>svg]:text-4xl">
+        {src ? (
+          <Image
+            src={`/${src.replace(/^\//, "")}`}
+            width={36}
+            height={36}
+            alt=""
+            className="size-full object-contain"
+          />
+        ) : (
+          icon
+        )}
+      </div>
+      <div className="flex min-w-0 flex-col gap-1">
+        <span title={label} className="text-sm font-semibold text-foreground">
+          {label}
+        </span>
+        <p className="text-xs text-muted-foreground">{desc}</p>
+      </div>
       <SegoeIcon
         icon="OpenInNewWindow"
-        className="absolute right-3 bottom-3 text-sm"
+        className="absolute right-3 bottom-3 text-sm text-muted-foreground"
       />
     </Link>
   );
@@ -119,6 +124,7 @@ export function InfoCard({
   src,
   icon,
   href,
+  disabled,
   className,
 }: GalleryCardProps) {
   const content = (
@@ -126,26 +132,42 @@ export function InfoCard({
       {src ? (
         <Image
           src={`/${src.replace(/^\//, "")}`}
-          width={48}
-          height={48}
+          width={32}
+          height={32}
           alt=""
-          className="size-12 shrink-0 object-contain"
+          className="mt-3 ml-2 size-8 shrink-0 object-contain"
         />
       ) : (
-        icon
+        icon && (
+          <div className="mt-3 ml-2 size-8 shrink-0 [&>svg]:size-full">
+            {icon}
+          </div>
+        )
       )}
-      <div className="flex flex-col gap-1">
-        <span className="text-sm font-medium text-foreground">{label}</span>
-        <p className="text-xs text-card-foreground">{desc}</p>
+      <div className="min-w-0 flex-1 pt-3">
+        <span className="block truncate text-sm font-semibold text-foreground">
+          {label}
+        </span>
+        <p className="line-clamp-3 text-xs text-card-foreground">{desc}</p>
       </div>
     </>
   );
-  return href ? (
+  return href && !disabled ? (
     <Link href={href} className={cn(cardInfoCardClassNames, className)}>
       {content}
     </Link>
   ) : (
-    <div className={cn(cardInfoCardClassNames, className)}>{content}</div>
+    <div
+      aria-disabled={disabled || undefined}
+      className={cn(
+        cardInfoCardClassNames,
+        disabled &&
+          "opacity-40 hover:bg-card-transparent active:bg-card-transparent",
+        className,
+      )}
+    >
+      {content}
+    </div>
   );
 }
 export function InfoCards({
@@ -158,12 +180,11 @@ export function InfoCards({
   const grid = (
     <div
       {...props}
-      className={cn("grid gap-3", className)}
-      style={{
-        gridTemplateColumns:
-          "repeat(auto-fill, minmax(min(100%, 22.4rem), 22.4rem))",
-        ...style,
-      }}
+      className={cn(
+        "grid grid-cols-1 gap-3 min-[640px]:grid-cols-[repeat(auto-fill,minmax(min(100%,300px),300px))]",
+        className,
+      )}
+      style={style}
     >
       {cards.map((card) => (
         <InfoCard key={card.label} {...card} />

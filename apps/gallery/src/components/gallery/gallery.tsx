@@ -5,14 +5,13 @@ import { ScrollArea } from "@ofluent/ui/scroll-area";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Appearance } from "./appearance";
-import { catalog, pageHref } from "./catalog";
+import { allComponentCards } from "./component-cards";
 import { ComponentPage, DocsHeader } from "./component-page";
 import { InstallationPrompt } from "./documentation-sections";
 import { Elevation } from "./elevation";
 import { GalleryHome } from "./home";
 import { Iconography } from "./iconography";
 import { installationPrompt } from "./installation-prompt";
-import reference from "./reference-data.json";
 
 export function Gallery({ page = "home" }: { page?: string }) {
   return page === "iconography" ? (
@@ -35,16 +34,9 @@ export function Gallery({ page = "home" }: { page?: string }) {
         <div className="gallery-view pt-0">
           <DocsHeader title="All components" />
           <p className="mt-1 mb-6 text-sm text-muted-foreground">
-            Explore {catalog.length} Fluent component examples.
+            Explore {allComponentCards.length} Fluent components.
           </p>
-          <InfoCards
-            cards={catalog.map((item) => ({
-              label: item.title,
-              desc: item.description,
-              href: pageHref(item.id),
-              src: imageFor(item.title),
-            }))}
-          />
+          <InfoCards cards={allComponentCards} />
         </div>
       ) : ["introduction", "installation"].includes(page) ? (
         <Guide installation={page === "installation"} />
@@ -55,12 +47,6 @@ export function Gallery({ page = "home" }: { page?: string }) {
   );
 }
 
-function imageFor(title: string) {
-  const image = reference.collections
-    .flatMap((collection) => collection.cardsData)
-    .find((card) => card.label === title);
-  return image?.src;
-}
 function Guide({ installation }: { installation: boolean }) {
   return (
     <article className="gallery-view pt-0">

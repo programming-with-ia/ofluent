@@ -1,10 +1,19 @@
-# OFluent
+<p align="center">
+  <img src="apps/gallery/public/ofluent-logo.png" alt="OFluent logo" width="160" />
+</p>
+<h1 align="center">OFluent</h1>
 
-[Source repository](https://github.com/programming-with-ia/ofluent) · [Report a bug or request a component](https://github.com/programming-with-ia/ofluent/issues/new)
+<p align="center">
+  <a href="https://github.com/programming-with-ia/ofluent">Source repository</a> · <a href="https://github.com/programming-with-ia/ofluent/issues/new">Report a bug or request a component</a>
+</p>
 
-OFluent is an independent React component library inspired by WinUI 3 and the WinUI 3 Gallery. It is not affiliated with or endorsed by Microsoft.
+<p align="center">
+  OFluent is an independent React component library inspired by WinUI 3 and the WinUI 3 Gallery. It is not affiliated with or endorsed by Microsoft.
+</p>
 
-OFluent uses Base UI headless primitives, React components, and Tailwind CSS. It is currently under development. Copy components into your project using the coding-agent prompt on the Installation page.
+<p align="center">
+  OFluent uses Base UI headless primitives, React components, and Tailwind CSS. It is currently under development. Copy components into your project using the coding-agent prompt on the Installation page.
+</p>
 
 ## Websites and desktop apps
 

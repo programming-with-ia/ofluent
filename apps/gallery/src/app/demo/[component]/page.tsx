@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { pageIds } from "@/components/gallery/catalog";
 import { Gallery } from "@/components/gallery/gallery";
+import { LoadingCursor } from "@/components/gallery/loading-cursor";
 
 export function generateStaticParams() {
   return pageIds
@@ -12,13 +13,7 @@ export default function ComponentRoute({
   params,
 }: PageProps<"/demo/[component]">) {
   return (
-    <Suspense
-      fallback={
-        <output className="block p-6 text-sm text-muted-foreground">
-          Loading gallery…
-        </output>
-      }
-    >
+    <Suspense fallback={<LoadingCursor />}>
       <ComponentContent params={params} />
     </Suspense>
   );
